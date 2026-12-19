@@ -1,12 +1,13 @@
 ### Checklist PDF
 
-Builds print-ready A4 PDFs from the checklist markdown files: [publishing-checklist](../../Markdown/publishing-checklist.md) and its Russian copy [publishing-checklist-russian](../../Markdown/publishing-checklist-russian.md).
+Builds one print-ready A4 PDF per checklist file per language from `Checklists/`: 18 English and 18 Russian documents. The grammar is specified in [FORMAT.md](../../Documentation/FORMAT.md).
 
 | File | Purpose |
 | --- | --- |
-| `build.mjs` | Turns the markdown into a styled HTML page and prints it to PDF with headless Chrome or Edge |
+| `build.mjs` | Renders each checklist into a styled HTML page and prints it to PDF with headless Chrome or Edge |
+| `../Common/parse-checklist.mjs` | Shared parser, also used by the validator, so both tools read the same grammar |
 | `Assets/MirraGames.png` | Company logo on the cover, skipped with a warning if missing |
-| `Output/` | Generated HTML and PDF, ignored by git |
+| `Output/<Language>/` | Generated HTML and PDF, ignored by git |
 | `../../CHANGELOG.md` | The first version row of its table supplies the version on the cover, skipped with a warning if missing |
 
 ### Usage
@@ -17,32 +18,28 @@ Requires Node.js 18 or newer and Chrome or Edge 131 or newer, which added the pa
 node Tools/PrintPDF/build.mjs
 ```
 
-With no arguments it renders both checklists, English and Russian, into `Tools/PrintPDF/Output/`. Pass a markdown file, its language and an output folder to render something else:
+With no arguments it builds every `.md` file under `Checklists/English/` and `Checklists/Russian/`, including `Platforms/`, into `Tools/PrintPDF/Output/English/` and `Tools/PrintPDF/Output/Russian/`, 4 browsers at a time. Pass files to build only those; the language is detected from the file's own headings and tags, or forced with `--language`:
 
 ```bash
-node Tools/PrintPDF/build.mjs path/to/checklist.md --language ru --output path/to/output
+node Tools/PrintPDF/build.mjs Checklists/Russian/Platforms/poki.md --output path/to/output
+node Tools/PrintPDF/build.mjs path/to/checklist.md --language Russian --output path/to/output
 ```
+
+| Exit code | Meaning |
+| --- | --- |
+| `0` | Every document was built |
+| `1` | A document failed, no checklist was found, or no browser was found (HTML is still written) |
+| `2` | Unknown option or language |
+
+A grammar problem in a checklist prints a `Warning:` line with file, line, and rule, and the build continues. Run the [validator](../ValidateChecklists/README.md) first to get the full list.
+
+### What a document shows
+
+1. Cover: logo, title, lead, version, check and section counts, the `Checked on` date, a legend with the count per tag, and the section contents.
+2. Sections: one row per item with a checkbox, the item ID, the tag as a colored chip (`Required` red, `Recommended` blue, `Practice` grey), the text, and reference numbers that link to `Sources`.
+3. `Note:` and `Unity:` sub-lines under their item, in smaller type.
+4. `Good to know`, `Not documented`, and `Sources` with the printed URL and the `login required` and `in Russian` marks.
 
 ### Languages
 
-Text that the script adds itself, such as "How to read" and the check count, comes from `LANGUAGES` in `build.mjs`. It has `en` and `ru` today. The same table holds the words the script looks for in the markdown, so they must match it exactly:
-
-| Key | English | Russian |
-| --- | --- | --- |
-| `platformSpecific` | `**Platform-specific**` | `**Для отдельных площадок**` |
-| `automatable` | `**Can be automated**` | `**Можно автоматизировать**` |
-| `optional` | `(Optional)` | `(Опционально)` |
-| `markers` | `Auto test`, `Ask AI` | `Автотест`, `Спросить ИИ` |
-
-### Markdown it understands
-
-The script reads only the subset the checklists use:
-
-1. `# Title`, an intro paragraph and a numbered list for the cover page.
-2. A quote block before the first section, shown as a notice on the cover. A first line such as `> [!WARNING]` sets its kind, as in GitHub alerts.
-3. `## A. Section` headings, and a heading without a letter, such as `## Sources`, for a plain section. A trailing `(Optional)` becomes a chip.
-4. `- [ ] **A1.** Text` items, with an optional `**Platform, Platform:**` prefix that becomes colored tags. Each name must exist in `PLATFORMS` in `build.mjs`, which also sets the tag colors and the platforms shown on the cover.
-5. An automation marker in backticks between the number and the text, such as `Auto test` or `Ask AI`. Marked items belong under the `**Can be automated**` label, and the script warns when a marker and the label disagree.
-6. Indented `- Unity: hint` lines under an item.
-7. `**Label**` lines that group items, with an optional note in parentheses after them. The note `(Optional)` becomes a chip.
-8. A "Checked on" line in English or "Проверено" in Russian, whose date goes onto the cover.
+Text that the script adds itself, such as `How to read`, the legend, and the count words, comes from `STRINGS` in `build.mjs`. Words read from the checklist files, such as tags and section titles, come from `LANGUAGES` in `../Common/parse-checklist.mjs`. Both tables have `English` and `Russian`.

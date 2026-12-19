@@ -4,7 +4,7 @@
 
 `Tools/PrintPDF/build.mjs` parses the unified `2.x` grammar (bold IDs, automation markers, platform prefixes, `##` sections) and renders 2 documents. The new set is 36 documents in the per-file grammar, one PDF per checklist file per language (`Question 6`). `F1` runs in parallel with scopes `B`-`E` against the validator fixtures; `F2` waits for the real files and the `3.0.0` changelog row that supplies the cover version.
 
-- [ ] F1. Rewrite the builder for the per-file grammar (Depends on: A3 | Tier: Middle | Effort: High | Est: 60m)
+- [x] F1. Rewrite the builder for the per-file grammar (Depends on: A3 | Tier: Middle | Effort: High | Est: 60m)
   - Context: Reuses `Tools/Common/parse-checklist.mjs` so the builder and validator never disagree on grammar; print layout, fonts, and brand stay as in `2.x`.
   - Scope & Entry: `Scope: Tools/PrintPDF/`, `Entry: Tools/PrintPDF/build.mjs`, `Tools/PrintPDF/README.md`
   - Action: Replace the built-in parser with the shared one; discover every `.md` file under `Checklists/<Language>/`; write `Tools/PrintPDF/Output/<Language>/<name>.html` and `.pdf`; render the cover (brand, title, version from `CHANGELOG.md`, `Checked on` date, counts per tag, legend, section contents), tags as chips, reference numbers as links into `Sources`, `Note:` and `Unity:` hints, `Good to know`, and `Sources` with printed URLs; remove automation markers and the platform tag table.

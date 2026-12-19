@@ -1,7 +1,7 @@
 ### Platform Checklists 3.0.0 Plan
 
-- Status: In Progress (9/31 tasks complete | Next: C1)
-- Total Estimate: 14h 10m (Remaining: 10h 20m)
+- Status: In Progress (10/31 tasks complete | Next: C1)
+- Total Estimate: 14h 10m (Remaining: 9h 20m)
 - Execution Mode: Parallel waves via Coordinator (`A1`, `A2`, `A4` start together; `B1`-`B5` and `F1` run in parallel after `A`; `C1`-`C5` in parallel; user review at `C6`; `D1`-`D5` in parallel, then `E1`-`E5` in parallel)
 - Delivery: 1 PR (`refactor: platform lists` -> `A, B, C, D, E, F, G`)
 - Goal: Replace the unified Unity WebGL publishing checklist with one common checklist plus 17 independent platform checklists in English and Russian, where every sourced item carries a reference to an official page proven in a per-platform fact-check report, and unsourced experience rules are tagged `Practice`.
@@ -53,7 +53,7 @@
 | `C` | [c-fact-check-and-review.md](c-fact-check-and-review.md) | `Depends on: B1, B2, B3, B4, B5` | `Pending (0/6)` | `2h 45m` | 18 fact-check reports by independent Opus subagents, then the user review stop at `C6`. |
 | `D` | [d-english-checklists.md](d-english-checklists.md) | `Depends on: A3, C6` | `Pending (0/6)` | `3h 25m` | 18 English checklists from approved rows, then a consistency pass. |
 | `E` | [e-russian-checklists.md](e-russian-checklists.md) | `Depends on: D6` | `Pending (0/5)` | `1h 40m` | 18 Russian mirrors with parity checks. |
-| `F` | [f-pdf-builder.md](f-pdf-builder.md) | `Depends on: A3` | `Pending (0/2)` | `1h 25m` | Builder rewrite on the shared parser, then 36 PDFs and visual inspection. |
+| `F` | [f-pdf-builder.md](f-pdf-builder.md) | `Depends on: A3` | `In Progress (1/2)` | `1h 25m` | Builder rewrite on the shared parser, then 36 PDFs and visual inspection. |
 | `G` | [g-release-documentation.md](g-release-documentation.md) | `Depends on: D6` | `Pending (0/3)` | `1h 05m` | README hub, license, `3.0.0` changelog, final gates. |
 
 ### Notes
