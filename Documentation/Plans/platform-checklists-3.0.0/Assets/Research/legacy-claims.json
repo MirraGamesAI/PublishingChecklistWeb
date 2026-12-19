@@ -1,0 +1,1958 @@
+{
+ "source": "Markdown/publishing-checklist.md at 2.0.3",
+ "items": [
+  {
+   "id": "A1",
+   "section": "Build & performance",
+   "text": "A loading screen with progress shows at once.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A2",
+   "section": "Build & performance",
+   "text": "No splash or logo screens before the game, including Unity's if the license allows turning it off.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A3",
+   "section": "Build & performance",
+   "text": "The game runs in current Chrome, Edge, Firefox, Safari and Yandex Browser, on desktop and mobile.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A4",
+   "section": "Build & performance",
+   "text": "No crashes, freezes or error messages on rotate, resize, minimize, ads, or browser back and forward.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A5",
+   "section": "Build & performance",
+   "text": "Game speed and physics are the same at 60, 144 and 165 Hz.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A6",
+   "section": "Build & performance",
+   "text": "Initial download is 20 MB or less, as served (compressed).",
+   "hints": [
+    "Unity: Brotli compression, managed code stripping, optional content in Addressables."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "A7",
+   "section": "Build & performance",
+   "text": "Total build is 100 MB or less on disk, with at most 1,500 files and no file over 30 MB.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A8",
+   "section": "Build & performance",
+   "text": "`index.html` is at the archive root. File names use only Latin letters, digits, `_`, `-` and `.`.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A9",
+   "section": "Build & performance",
+   "text": "All files ship in the build and load by relative paths. No absolute URLs.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A10",
+   "section": "Build & performance",
+   "text": "The game runs on any domain: no sitelock or URL checks.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A11",
+   "section": "Build & performance",
+   "text": "The build loads on hosts that send no compression headers.",
+   "hints": [
+    "Unity: enable Decompression Fallback."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "A12",
+   "section": "Build & performance",
+   "text": "The platform SDK loads before any other script inside the iframe.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A13",
+   "section": "Build & performance",
+   "text": "The game still starts if the platform SDK fails to load, for example because of an ad blocker.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A14",
+   "section": "Build & performance",
+   "text": "The game is playable within 20 seconds (5 is the target).",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A15",
+   "section": "Build & performance",
+   "text": "No errors in the browser console.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A16",
+   "section": "Build & performance",
+   "text": "No Unity \"not supported on mobile\" warning.",
+   "hints": [
+    "Unity: remove the mobile check from the WebGL template."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "A17",
+   "section": "Build & performance",
+   "text": "Peak memory is 256 MB or less on mobile and 512 MB or less on desktop.",
+   "hints": [
+    "Unity: set Maximum Memory Size, and test on an iPhone first."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "A18",
+   "section": "Build & performance",
+   "text": "The page shows only the game: no default Unity template frame, logo or footer.",
+   "hints": [
+    "Unity: start from a minimal WebGL template, such as [DreamsTemplate](https://github.com/MirraGamesAI/DreamsTemplateWebGL)."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "A19",
+   "section": "Build & performance",
+   "text": "The game calls only the SDK features it actually uses.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A20",
+   "section": "Build & performance",
+   "text": "The page never reloads or navigates away during play.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "A21",
+   "section": "Build & performance",
+   "text": "No network requests except through the platform SDK.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables"
+   ]
+  },
+  {
+   "id": "A22",
+   "section": "Build & performance",
+   "text": "The platform's init event is sent at startup, or the game won't run.",
+   "hints": [],
+   "platforms": [
+    "vkontakte"
+   ]
+  },
+  {
+   "id": "A23",
+   "section": "Build & performance",
+   "text": "No third-party SDKs besides the GamePix and Xsolla ones.",
+   "hints": [],
+   "platforms": [
+    "gamepix"
+   ]
+  },
+  {
+   "id": "A24",
+   "section": "Build & performance",
+   "text": "The `<title>` text in `index.html` exactly matches the game title in the platform draft.",
+   "hints": [],
+   "platforms": [
+    "gamedistribution"
+   ]
+  },
+  {
+   "id": "B1",
+   "section": "Advertisement",
+   "text": "No home-made ad units or promo images in the game.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B2",
+   "section": "Advertisement",
+   "text": "The first ad shows only after the player has played.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B3",
+   "section": "Advertisement",
+   "text": "The game never asks players to click ads or rewards them for it.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B4",
+   "section": "Advertisement",
+   "text": "Input is blocked from the ad request until the ad closes. Gameplay and audio pause when the ad starts.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B5",
+   "section": "Advertisement",
+   "text": "After an ad during play, the game resumes only when the player taps or presses a key.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B6",
+   "section": "Advertisement",
+   "text": "If an ad fails or isn't available, the game continues normally, with no penalty.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B7",
+   "section": "Advertisement",
+   "text": "The game is fully playable with an ad blocker. Rewarded buttons with no ad behind them are hidden or disabled.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B8",
+   "section": "Advertisement",
+   "text": "Progress is kept when the player clicks an ad and comes back.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B9",
+   "section": "Advertisement",
+   "text": "Interstitials show only when the player continues into play after a break: Next level, Retry or Play.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B10",
+   "section": "Advertisement",
+   "text": "Games without levels show them at natural moments, such as a death or round end, never on a timer.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B11",
+   "section": "Advertisement",
+   "text": "Interstitials never show during active play, and never from menu, settings, shop or inventory buttons.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B12",
+   "section": "Advertisement",
+   "text": "A rewarded ad starts only from a button with a video icon that names the exact reward. The button is never green.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B13",
+   "section": "Advertisement",
+   "text": "The reward is a bonus. Every level can be finished without watching ads.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B14",
+   "section": "Advertisement",
+   "text": "The reward is given only after the ad completes, never after an error or early close, and it is shown clearly.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B15",
+   "section": "Advertisement",
+   "text": "One reward needs exactly one ad.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B16",
+   "section": "Advertisement",
+   "text": "No rewarded buttons during active play. A continue option shows at the same time, at least as large, next to or above the reward button.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B17",
+   "section": "Advertisement",
+   "text": "Rewarded offers are occasional: a revive at most once per attempt, and never right after an interstitial.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B18",
+   "section": "Advertisement",
+   "text": "The same reward can also be earned without ads, for example with coins.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B27",
+   "section": "Advertisement",
+   "text": "The reward is still given when the player leaves the ad open for a long time, such as 10 minutes, and closes it later.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B19",
+   "section": "Advertisement",
+   "text": "No in-game banners by default. Sticky banners are turned on in the platform console, not in the game.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B20",
+   "section": "Advertisement",
+   "text": "A preroll ad plays after the first press of Play.",
+   "hints": [],
+   "platforms": [
+    "gamedistribution"
+   ]
+  },
+  {
+   "id": "B21",
+   "section": "Advertisement",
+   "text": "In-game banners, if used, go only on non-gameplay screens that stay open 5+ seconds. Max 2 per screen, never over the UI, at least 20 px from buttons.",
+   "hints": [],
+   "platforms": [
+    "crazygames",
+    "gamedistribution"
+   ]
+  },
+  {
+   "id": "B22",
+   "section": "Advertisement",
+   "text": "No custom \"ad blocked\" messages: the platform shows its own.",
+   "hints": [],
+   "platforms": [
+    "poki"
+   ]
+  },
+  {
+   "id": "B28",
+   "section": "Advertisement",
+   "text": "Timer interstitials, if used, run only in real-time games with levels longer than 5 minutes or no levels. A 2-second countdown such as \"Ad in 2, 1\" shows first, with the game paused.",
+   "hints": [],
+   "platforms": [
+    "yandex-games"
+   ]
+  },
+  {
+   "id": "B29",
+   "section": "Advertisement",
+   "text": "In turn-based games such as puzzles, quizzes and merge games, interstitials can also show right after a player's move, with no countdown.",
+   "hints": [],
+   "platforms": [
+    "yandex-games"
+   ]
+  },
+  {
+   "id": "B23",
+   "section": "Advertisement",
+   "text": "Ads come only from the platform SDK, with no other ad networks.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B24",
+   "section": "Advertisement",
+   "text": "A cooldown in the game keeps interstitials at least 3 minutes apart. It is configurable per platform.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "B25",
+   "section": "Advertisement",
+   "text": "The interstitial cooldown can drop to 2 minutes.",
+   "hints": [],
+   "platforms": [
+    "gamedistribution"
+   ]
+  },
+  {
+   "id": "B26",
+   "section": "Advertisement",
+   "text": "The platform limits ad frequency itself, so the cooldown can drop to 0 and request an ad at every natural break.",
+   "hints": [],
+   "platforms": [
+    "yandex-games",
+    "crazygames",
+    "poki",
+    "lagged",
+    "wg-playground",
+    "playgama"
+   ]
+  },
+  {
+   "id": "C1",
+   "section": "In-app purchases (Optional)",
+   "text": "The game is complete and balanced with purchases turned off.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "C2",
+   "section": "In-app purchases (Optional)",
+   "text": "Where purchases aren't available, every trace of them is hidden: shop, offers, prices, paid-only content, \"remove ads\".",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "C3",
+   "section": "In-app purchases (Optional)",
+   "text": "Each product shows its price as a number plus the platform currency, both taken from the SDK.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "C4",
+   "section": "In-app purchases (Optional)",
+   "text": "A product's image, name and contents match exactly what the player gets.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "C5",
+   "section": "In-app purchases (Optional)",
+   "text": "The in-game product list matches the platform console, and inactive products are not shown.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "C6",
+   "section": "In-app purchases (Optional)",
+   "text": "Shop offers don't pop up before the player has played.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "C7",
+   "section": "In-app purchases (Optional)",
+   "text": "A failed or cancelled purchase grants nothing and leaves the game working.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "C8",
+   "section": "In-app purchases (Optional)",
+   "text": "No purchases.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables",
+    "gamedistribution",
+    "poki",
+    "coolmath-games"
+   ]
+  },
+  {
+   "id": "C9",
+   "section": "In-app purchases (Optional)",
+   "text": "No purchases on TV.",
+   "hints": [],
+   "platforms": [
+    "yandex-games"
+   ]
+  },
+  {
+   "id": "C10",
+   "section": "In-app purchases (Optional)",
+   "text": "Purchases are by invitation only, and progress is saved in the cloud, not only locally.",
+   "hints": [],
+   "platforms": [
+    "crazygames"
+   ]
+  },
+  {
+   "id": "C11",
+   "section": "In-app purchases (Optional)",
+   "text": "No second, premium-style currency next to the main one, such as gems next to coins.",
+   "hints": [],
+   "platforms": [
+    "poki"
+   ]
+  },
+  {
+   "id": "C12",
+   "section": "In-app purchases (Optional)",
+   "text": "Purchases go only through the platform SDK. No outside payment pages or stores.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "C13",
+   "section": "In-app purchases (Optional)",
+   "text": "Purchases that didn't finish are granted on the next launch.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "C14",
+   "section": "In-app purchases (Optional)",
+   "text": "Each purchase is granted exactly once, even if the restore runs again.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "C15",
+   "section": "In-app purchases (Optional)",
+   "text": "A purchase is saved right away, to the cloud where available.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D1",
+   "section": "User data",
+   "text": "Progress saves right after each meaningful action: level done, unlock, purchase.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D2",
+   "section": "User data",
+   "text": "Progress survives page refresh, rotation, ads and tab switching.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D3",
+   "section": "User data",
+   "text": "No personal data fields: age, email, location. Name input is allowed only with a profanity filter.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D4",
+   "section": "User data",
+   "text": "Guest play is the default, and no login is needed to start or play.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D5",
+   "section": "User data",
+   "text": "Login opens only when the player presses a button, with a short reason why.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D6",
+   "section": "User data",
+   "text": "Only the platform's own account is used. No Google, Facebook or email logins.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D7",
+   "section": "User data",
+   "text": "Guest progress carries over at login, and synced progress follows the player across devices.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D8",
+   "section": "User data",
+   "text": "No name or text input.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables"
+   ]
+  },
+  {
+   "id": "D9",
+   "section": "User data",
+   "text": "No login or account screens.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables",
+    "gamedistribution"
+   ]
+  },
+  {
+   "id": "D10",
+   "section": "User data",
+   "text": "If the game has accounts, players are signed in automatically and see their platform name and avatar.",
+   "hints": [],
+   "platforms": [
+    "crazygames"
+   ]
+  },
+  {
+   "id": "D11",
+   "section": "User data",
+   "text": "The \"uses cloud saves\" option is turned on in the draft.",
+   "hints": [],
+   "platforms": [
+    "yandex-games"
+   ]
+  },
+  {
+   "id": "D12",
+   "section": "User data",
+   "text": "All saves go through one save layer. It uses the platform's save API wherever one exists, and PlayerPrefs only where there is none.",
+   "hints": [
+    "Unity: one save interface with a backend per platform."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "D13",
+   "section": "User data",
+   "text": "The game loads saved data before play starts or anything is saved.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D14",
+   "section": "User data",
+   "text": "Saves are batched to at most one every 3 seconds.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D15",
+   "section": "User data",
+   "text": "Save data is 200 KB or less.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D16",
+   "section": "User data",
+   "text": "Saves from older versions load without errors.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D17",
+   "section": "User data",
+   "text": "A missing or broken save starts a fresh game instead of crashing.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D18",
+   "section": "User data",
+   "text": "Saves never crash the game when browser storage is blocked, such as in private mode.",
+   "hints": [
+    "Unity: wrap every storage call in try/catch."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "D19",
+   "section": "User data",
+   "text": "Players are identified by the platform user ID, never by username or local data.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "D20",
+   "section": "User data",
+   "text": "QA rejects any login, token, Xsolla or multiplayer call the game doesn't need.",
+   "hints": [],
+   "platforms": [
+    "crazygames"
+   ]
+  },
+  {
+   "id": "D21",
+   "section": "User data",
+   "text": "Progress is saved locally only. Server saves need a separate agreement with GameDistribution and must follow privacy laws.",
+   "hints": [],
+   "platforms": [
+    "gamedistribution"
+   ]
+  },
+  {
+   "id": "E1",
+   "section": "Analytics & events",
+   "text": "\"Game ready\" fires once, exactly when the player can first interact.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "E2",
+   "section": "Analytics & events",
+   "text": "\"Gameplay start\" fires when active play begins, on the player's first input. \"Gameplay stop\" fires on every state without active play: menu, pause, dialog, ad, level end, game over.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "E3",
+   "section": "Analytics & events",
+   "text": "Start and stop always alternate, never two of the same in a row, and no event fires while an ad shows.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "E4",
+   "section": "Analytics & events",
+   "text": "In-game loading between levels is reported with \"loading start\" and \"loading stop\" where the SDK supports them.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "E5",
+   "section": "Analytics & events",
+   "text": "No third-party analytics, trackers or cookies, such as Google Analytics, Firebase or Facebook Pixel.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "E6",
+   "section": "Analytics & events",
+   "text": "A missing or failing analytics SDK never blocks or crashes the game.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "E7",
+   "section": "Analytics & events",
+   "text": "Custom events, if any, go only through the platform SDK.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "E8",
+   "section": "Analytics & events",
+   "text": "\"First frame ready\" fires as soon as the loading screen shows.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables"
+   ]
+  },
+  {
+   "id": "E9",
+   "section": "Analytics & events",
+   "text": "The first \"gameplay start\" ends the download-size measurement, so lazy loading should continue after it.",
+   "hints": [],
+   "platforms": [
+    "crazygames"
+   ]
+  },
+  {
+   "id": "F1",
+   "section": "Controls",
+   "text": "On desktop, the whole game is playable with keyboard and mouse.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F2",
+   "section": "Controls",
+   "text": "On mobile, the whole game is playable with touch only.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F3",
+   "section": "Controls",
+   "text": "Every interaction works with both mouse and touch, on any device.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F4",
+   "section": "Controls",
+   "text": "Controls adapt to the device: touch controls on phones and tablets, keyboard and mouse on desktop.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F5",
+   "section": "Controls",
+   "text": "Hints match the device: no key names or icons on mobile, no touch controls or \"tap\" texts on desktop.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F6",
+   "section": "Controls",
+   "text": "Controls are explained in the game before or during the first play.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F7",
+   "section": "Controls",
+   "text": "Esc does nothing in the game: no pause, no menu, no cursor toggle.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F8",
+   "section": "Controls",
+   "text": "The cursor is locked only during gameplay that needs it. Tab shows and hides it, and menus and pause release it.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F9",
+   "section": "Controls",
+   "text": "If the browser releases the cursor (Esc, tab switch), the game shows a pause screen, and a click or Tab locks it again.",
+   "hints": [
+    "Unity: the browser always releases the lock on Esc, and ignores new lock requests for about a second afterwards."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "F10",
+   "section": "Controls",
+   "text": "Long press, right click and drag never select text, open the context menu or scroll the page.",
+   "hints": [
+    "Unity: `user-select: none` and `touch-action: none` on the canvas, and block `contextmenu` in the template."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "F11",
+   "section": "Controls",
+   "text": "Arrow keys and Space never scroll the page around the game.",
+   "hints": [
+    "Unity: keep `WebGLInput.captureAllKeyboardInput` turned on."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "F12",
+   "section": "Controls",
+   "text": "Tapping a text field on mobile opens the on-screen keyboard.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F13",
+   "section": "Controls",
+   "text": "No input lag, and no ignored input.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F14",
+   "section": "Controls",
+   "text": "Esc or Space pauses and resumes keyboard-controlled games.",
+   "hints": [],
+   "platforms": [
+    "poki"
+   ]
+  },
+  {
+   "id": "F15",
+   "section": "Controls",
+   "text": "The remote's arrow keys, OK and Back are enough to play the whole game on TV.",
+   "hints": [],
+   "platforms": [
+    "yandex-games"
+   ]
+  },
+  {
+   "id": "F16",
+   "section": "Controls",
+   "text": "Main screens work with one hand and need no scrolling. Strategy, RPG and similar genres are exempt.",
+   "hints": [],
+   "platforms": [
+    "yandex-games"
+   ]
+  },
+  {
+   "id": "F17",
+   "section": "Controls",
+   "text": "Controls and hints depend on the device type from the platform, not on touch support, because many laptops have touchscreens. Tablets get touch controls too.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F18",
+   "section": "Controls",
+   "text": "Every text that names a key, click or tap has a version for the other device.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F19",
+   "section": "Controls",
+   "text": "Key bindings use physical key positions, so WASD also works on AZERTY and other layouts.",
+   "hints": [
+    "Unity: Input System `Key` values are physical positions."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "F20",
+   "section": "Controls",
+   "text": "No game actions on browser or system shortcuts such as Ctrl/Cmd+W, Ctrl+R, F5, F11 or Alt+Tab.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F21",
+   "section": "Controls",
+   "text": "No vibration.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "F22",
+   "section": "Controls",
+   "text": "Esc key events are never blocked.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables"
+   ]
+  },
+  {
+   "id": "G1",
+   "section": "User interface",
+   "text": "The game fills the available area and adapts to resize and rotation without stretching.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G2",
+   "section": "User interface",
+   "text": "Each device type keeps its aspect ratio, centered, with a cover background or black bars filling the rest. On desktop the play area is never wider than 2:1.",
+   "hints": [
+    "Unity: a WebGL template such as [DreamsTemplate](https://github.com/MirraGamesAI/DreamsTemplateWebGL) handles this."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "G3",
+   "section": "User interface",
+   "text": "Nothing is cut off, overlapping or off-screen at any size, and nothing sits under a phone notch.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G4",
+   "section": "User interface",
+   "text": "Text and icons are readable at 640x360 and pixel ratio 1, and sharp at high pixel ratios.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G5",
+   "section": "User interface",
+   "text": "Buttons are big and spaced enough for fingers, so taps don't land on the wrong one.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G6",
+   "section": "User interface",
+   "text": "Every popup has a visible close button.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G7",
+   "section": "User interface",
+   "text": "Icons are drawn, not emoji, and universal: gear for settings, speaker for sound, globe for language.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G8",
+   "section": "User interface",
+   "text": "No fullscreen button.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G9",
+   "section": "User interface",
+   "text": "No exit or quit button.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G10",
+   "section": "User interface",
+   "text": "No browser scroll bars or pull-to-refresh. Scrolling inside the game is fine.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G11",
+   "section": "User interface",
+   "text": "Every visible button works on the current device. No placeholders, debug UI, FPS counters or test buttons.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G12",
+   "section": "User interface",
+   "text": "New players reach gameplay with one click at most.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G13",
+   "section": "User interface",
+   "text": "Complex mechanics get a short, visual tutorial at the start that players can skip.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G14",
+   "section": "User interface",
+   "text": "Cutscenes and intros can be skipped.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G15",
+   "section": "User interface",
+   "text": "The game tells the player clearly when all content is finished.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G16",
+   "section": "User interface",
+   "text": "The title in the game matches the title submitted to the platform.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G17",
+   "section": "User interface",
+   "text": "No icons that look like the platform's close, mute or menu buttons.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables"
+   ]
+  },
+  {
+   "id": "G18",
+   "section": "User interface",
+   "text": "No rotate overlay. The game stays playable at any aspect ratio, using black bars.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables",
+    "gamepix"
+   ]
+  },
+  {
+   "id": "G19",
+   "section": "User interface",
+   "text": "A \"rotate your device\" overlay shows when the device is in the wrong orientation. Yandex and CrazyGames show their own.",
+   "hints": [],
+   "platforms": [
+    "gamedistribution"
+   ]
+  },
+  {
+   "id": "G20",
+   "section": "User interface",
+   "text": "The desktop canvas is 16:9 and scales to 640x360, 836x470 and 1031x580.",
+   "hints": [],
+   "platforms": [
+    "poki"
+   ]
+  },
+  {
+   "id": "G21",
+   "section": "User interface",
+   "text": "Orientation is never locked in code. It is set in the platform console.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "G22",
+   "section": "User interface",
+   "text": "No browser popups such as alert, confirm or prompt.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "H1",
+   "section": "Localization",
+   "text": "The game starts in the detected language, with no language picker before play.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "H2",
+   "section": "Localization",
+   "text": "A manual language switch, if present, uses a globe icon and shows each language by its own name (English, \u0420\u0443\u0441\u0441\u043a\u0438\u0439).",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "H3",
+   "section": "Localization",
+   "text": "Text fits its space in every language. Russian runs about 30% longer than English.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "H12",
+   "section": "Localization",
+   "text": "The language is saved only when the player changes it in the game. Until then, it comes from the platform at every launch.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "H4",
+   "section": "Localization",
+   "text": "The whole interface is in Russian.",
+   "hints": [],
+   "platforms": [
+    "odnoklassniki"
+   ]
+  },
+  {
+   "id": "H5",
+   "section": "Localization",
+   "text": "English is included and is the fallback language.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "H6",
+   "section": "Localization",
+   "text": "Russian is included and used for players set to ru, be, kk, uk or uz.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "H7",
+   "section": "Localization",
+   "text": "The language comes from the platform first, then the system language, then English.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "H8",
+   "section": "Localization",
+   "text": "Every text in the game is translated, down to small labels and tooltips. Only decorative text that isn't needed to play, like graffiti or signs, may stay as it is.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "H9",
+   "section": "Localization",
+   "text": "Spelling and grammar are correct, and there is no profanity in any language.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "H10",
+   "section": "Localization",
+   "text": "Fonts contain every character of every supported language.",
+   "hints": [
+    "Unity: TextMeshPro atlases include Cyrillic, or use a fallback font."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "H11",
+   "section": "Localization",
+   "text": "The language comes from the platform, then English. The system language is never read.",
+   "hints": [
+    "Unity: in WebGL, `Application.systemLanguage` reads the browser language."
+   ],
+   "platforms": [
+    "youtube-playables",
+    "crazygames",
+    "playgama"
+   ]
+  },
+  {
+   "id": "I1",
+   "section": "Audio",
+   "text": "The game has music, sound effects and UI sounds.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "I2",
+   "section": "Audio",
+   "text": "Settings have separate music and sound effect toggles, and there is no \"mute all\" button.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "I3",
+   "section": "Audio",
+   "text": "Sound settings are saved and restored.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "I4",
+   "section": "Audio",
+   "text": "All audio stops whenever the game pauses (see J).",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "I5",
+   "section": "Audio",
+   "text": "The platform's mute and the device volume always win. When the platform mutes, nothing plays, and in-game toggles can't override it.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "I6",
+   "section": "Audio",
+   "text": "Volume is consistent, with no sudden loud sounds.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "I7",
+   "section": "Audio",
+   "text": "Audio comes back on iOS after a call or app switch.",
+   "hints": [
+    "Unity: on each tap, resume the audio context if iOS suspended it."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "I8",
+   "section": "Audio",
+   "text": "No system media player shows in the browser or on the lock screen.",
+   "hints": [
+    "Unity: set every audio clip to Decompress On Load."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "J1",
+   "section": "Pause",
+   "text": "The game pauses when the tab is hidden or minimized, an ad or purchase window opens, or the platform sends a pause event. Clicks outside the game frame don't pause it.",
+   "hints": [
+    "Unity: hidden tabs slow the game loop down, but audio keeps playing unless it is paused."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "J2",
+   "section": "Pause",
+   "text": "A pause button is available during gameplay.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "J3",
+   "section": "Pause",
+   "text": "After any automatic pause during play, the game shows a pause screen and resumes on the player's input.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "J4",
+   "section": "Pause",
+   "text": "One pause switch controls the whole game: gameplay, physics, timers, audio and input.",
+   "hints": [
+    "Unity: one controller owns `Time.timeScale` and `AudioListener.pause`, and nothing else writes them."
+   ],
+   "platforms": []
+  },
+  {
+   "id": "J5",
+   "section": "Pause",
+   "text": "Pause reasons stack, so the game resumes only after all of them end.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "J6",
+   "section": "Pause",
+   "text": "Progress saves when the tab is hidden or the platform pauses the game.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "J7",
+   "section": "Pause",
+   "text": "Only the platform's pause and resume events drive pausing, never the browser's tab-visibility API.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables"
+   ]
+  },
+  {
+   "id": "J8",
+   "section": "Pause",
+   "text": "On the platform's pause event, everything stops, rendering and network calls included.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables"
+   ]
+  },
+  {
+   "id": "K1",
+   "section": "Social interactions (Optional)",
+   "text": "Where a feature isn't available, its button and every mention of it are hidden.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "K2",
+   "section": "Social interactions (Optional)",
+   "text": "Share, rate and invite prompts never interrupt gameplay and show at most once per session.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "K3",
+   "section": "Social interactions (Optional)",
+   "text": "Platform dialogs for purchases, invites and sharing open only after a player action.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "K4",
+   "section": "Social interactions (Optional)",
+   "text": "No feature is locked behind sharing or inviting friends.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "K5",
+   "section": "Social interactions (Optional)",
+   "text": "Guests see a login button in place of leaderboards, never an error.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "K6",
+   "section": "Social interactions (Optional)",
+   "text": "The best score sent to a leaderboard matches the best score in the save.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "K7",
+   "section": "Social interactions (Optional)",
+   "text": "Leaderboards show platform names. Names typed in the game pass a profanity filter.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "K8",
+   "section": "Social interactions (Optional)",
+   "text": "No share buttons or share prompts.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables",
+    "gamedistribution",
+    "gamepix"
+   ]
+  },
+  {
+   "id": "K9",
+   "section": "Social interactions (Optional)",
+   "text": "No \"Rate us\" or \"More games\" buttons.",
+   "hints": [],
+   "platforms": [
+    "gamepix"
+   ]
+  },
+  {
+   "id": "K10",
+   "section": "Social interactions (Optional)",
+   "text": "Share, rate, leaderboards, achievements and invites use only the platform SDK.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "L1",
+   "section": "Multiplayer (Optional)",
+   "text": "A match starts within seconds even when nobody is online, thanks to bots or a solo mode.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "L2",
+   "section": "Multiplayer (Optional)",
+   "text": "Solo play is as easy to find as multiplayer.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "L3",
+   "section": "Multiplayer (Optional)",
+   "text": "Players see platform usernames, and any names they type pass a profanity filter.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "L4",
+   "section": "Multiplayer (Optional)",
+   "text": "Chat, if there is any, has a profanity filter and can be turned off in settings. Images and drawings players create are moderated too.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "L5",
+   "section": "Multiplayer (Optional)",
+   "text": "A lost connection shows a message with a reconnect option, and the game never freezes.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "L6",
+   "section": "Multiplayer (Optional)",
+   "text": "In online matches, a pause only stops this player's audio and input. The match goes on, and the player gets a pause screen on return.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "L7",
+   "section": "Multiplayer (Optional)",
+   "text": "No online multiplayer, because outside servers aren't allowed. Same-device multiplayer is fine.",
+   "hints": [],
+   "platforms": [
+    "youtube-playables"
+   ]
+  },
+  {
+   "id": "L8",
+   "section": "Multiplayer (Optional)",
+   "text": "Multiplayer is agreed with the platform before submission.",
+   "hints": [],
+   "platforms": [
+    "gamedistribution"
+   ]
+  },
+  {
+   "id": "L9",
+   "section": "Multiplayer (Optional)",
+   "text": "Rooms are reported to the SDK so friends can join, and Instant Multiplayer opens straight into a private room.",
+   "hints": [],
+   "platforms": [
+    "crazygames"
+   ]
+  },
+  {
+   "id": "L10",
+   "section": "Multiplayer (Optional)",
+   "text": "After a round, the same group plays on together without leaving the game.",
+   "hints": [],
+   "platforms": [
+    "crazygames"
+   ]
+  },
+  {
+   "id": "L11",
+   "section": "Multiplayer (Optional)",
+   "text": "No chat. Players express themselves with emoji only.",
+   "hints": [],
+   "platforms": [
+    "poki"
+   ]
+  },
+  {
+   "id": "L12",
+   "section": "Multiplayer (Optional)",
+   "text": "Chat, if any, uses only preset phrases and emoji reviewed by the platform.",
+   "hints": [],
+   "platforms": [
+    "coolmath-games"
+   ]
+  },
+  {
+   "id": "L13",
+   "section": "Multiplayer (Optional)",
+   "text": "Multiplayer servers are the only outside connection, and they use HTTPS and WSS.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "L14",
+   "section": "Multiplayer (Optional)",
+   "text": "Chat follows the platform's \"disable chat\" setting.",
+   "hints": [],
+   "platforms": [
+    "crazygames"
+   ]
+  },
+  {
+   "id": "L15",
+   "section": "Multiplayer (Optional)",
+   "text": "Game servers handle at least 2,000 players at once and 25,000 installs per hour.",
+   "hints": [],
+   "platforms": [
+    "odnoklassniki"
+   ]
+  },
+  {
+   "id": "M1",
+   "section": "Content & links",
+   "text": "Content is family-friendly and suits all ages, but the game isn't made or labeled for children.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M2",
+   "section": "Content & links",
+   "text": "No graphic violence or blood, sustained horror, or realistic violence toward animals, children or the elderly.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M3",
+   "section": "Content & links",
+   "text": "No politics, war, religion, black magic, fortune telling, gambling or cheating.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M4",
+   "section": "Content & links",
+   "text": "No drugs, alcohol, tobacco, sexual content or discrimination.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M5",
+   "section": "Content & links",
+   "text": "No real or photorealistic people: no photos, video or face scans, AI-generated included.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M6",
+   "section": "Content & links",
+   "text": "No interactive AI in the game. Assets generated with AI in advance are fine, with no watermarks or leftover prompt text.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M7",
+   "section": "Content & links",
+   "text": "No AI-made imitations of real places or events.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M8",
+   "section": "Content & links",
+   "text": "No real money, prizes, promo codes or tradable items. Rewards have value only inside the game.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M9",
+   "section": "Content & links",
+   "text": "No extra user agreements, terms or consent popups in the game.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M10",
+   "section": "Content & links",
+   "text": "Updates keep the same game. A different game is a new submission.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M11",
+   "section": "Content & links",
+   "text": "All code, art, music, fonts and names are original or licensed, with proof ready on request. No clones, reskins or barely changed templates.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M12",
+   "section": "Content & links",
+   "text": "No well-known names or trademarks in the title or the game.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M13",
+   "section": "Content & links",
+   "text": "No characters, models, textures or sounds copied from or imitating a known game, film or brand, such as Roblox avatars or Minecraft blocks and mobs.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M14",
+   "section": "Content & links",
+   "text": "No outgoing links of any kind: websites, social media, stores, other games, surveys, QR codes.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M15",
+   "section": "Content & links",
+   "text": "No studio logos, contact details or social handles. A credits screen is allowed only for license attributions.",
+   "hints": [],
+   "platforms": []
+  },
+  {
+   "id": "M16",
+   "section": "Content & links",
+   "text": "No violence or shooting at all.",
+   "hints": [],
+   "platforms": [
+    "coolmath-games"
+   ]
+  },
+  {
+   "id": "M17",
+   "section": "Content & links",
+   "text": "You can show which AI tools and prompts were used, on request.",
+   "hints": [],
+   "platforms": [
+    "poki"
+   ]
+  },
+  {
+   "id": "M18",
+   "section": "Content & links",
+   "text": "A studio logo, if used, appears only on the loading screen, and outgoing links open only through the SDK.",
+   "hints": [],
+   "platforms": [
+    "poki"
+   ]
+  },
+  {
+   "id": "M19",
+   "section": "Content & links",
+   "text": "Links to your own catalog games, if used, go only through the SDK, never during gameplay, and are clearly marked. None on TV.",
+   "hints": [],
+   "platforms": [
+    "yandex-games"
+   ]
+  },
+  {
+   "id": "M20",
+   "section": "Content & links",
+   "text": "A community link, if used, points only to a group for your Yandex games, with \"Yandex Games\" in its name and no outside links.",
+   "hints": [],
+   "platforms": [
+    "yandex-games"
+   ]
+  },
+  {
+   "id": "M21",
+   "section": "Content & links",
+   "text": "Discord or website links, and Steam or Epic links, if used, appear only in the main menu or at the end of a demo, and never as the main call to action.",
+   "hints": [],
+   "platforms": [
+    "crazygames"
+   ]
+  },
+  {
+   "id": "M22",
+   "section": "Content & links",
+   "text": "If the game collects personal data beyond the SDK, new players see a short privacy notice.",
+   "hints": [],
+   "platforms": [
+    "crazygames"
+   ]
+  },
+  {
+   "id": "M23",
+   "section": "Content & links",
+   "text": "Ads for your own OK games, if used, appear only in a closable window or a 760x60 box.",
+   "hints": [],
+   "platforms": [
+    "odnoklassniki"
+   ]
+  },
+  {
+   "id": "M24",
+   "section": "Content & links",
+   "text": "No mentions of the App Store, Google Play or other app stores.",
+   "hints": [],
+   "platforms": []
+  }
+ ],
+ "byPlatform": {
+  "coolmath-games": [
+   "C8",
+   "L12",
+   "M16"
+  ],
+  "crazygames": [
+   "B21",
+   "B26",
+   "C10",
+   "D10",
+   "D20",
+   "E9",
+   "H11",
+   "L9",
+   "L10",
+   "L14",
+   "M21",
+   "M22"
+  ],
+  "gamedistribution": [
+   "A24",
+   "B20",
+   "B21",
+   "B25",
+   "C8",
+   "D9",
+   "D21",
+   "G19",
+   "K8",
+   "L8"
+  ],
+  "gamepix": [
+   "A23",
+   "G18",
+   "K8",
+   "K9"
+  ],
+  "lagged": [
+   "B26"
+  ],
+  "odnoklassniki": [
+   "H4",
+   "L15",
+   "M23"
+  ],
+  "playgama": [
+   "B26",
+   "H11"
+  ],
+  "poki": [
+   "B22",
+   "B26",
+   "C8",
+   "C11",
+   "F14",
+   "G20",
+   "L11",
+   "M17",
+   "M18"
+  ],
+  "vkontakte": [
+   "A22"
+  ],
+  "wg-playground": [
+   "B26"
+  ],
+  "y8": [],
+  "yandex-games": [
+   "B28",
+   "B29",
+   "B26",
+   "C9",
+   "D11",
+   "F15",
+   "F16",
+   "M19",
+   "M20"
+  ],
+  "youtube-playables": [
+   "A21",
+   "C8",
+   "D8",
+   "D9",
+   "E8",
+   "F22",
+   "G17",
+   "G18",
+   "H11",
+   "J7",
+   "J8",
+   "K8",
+   "L7"
+  ]
+ },
+ "common": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5",
+  "A6",
+  "A7",
+  "A8",
+  "A9",
+  "A10",
+  "A11",
+  "A12",
+  "A13",
+  "A14",
+  "A15",
+  "A16",
+  "A17",
+  "A18",
+  "A19",
+  "A20",
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "B7",
+  "B8",
+  "B9",
+  "B10",
+  "B11",
+  "B12",
+  "B13",
+  "B14",
+  "B15",
+  "B16",
+  "B17",
+  "B18",
+  "B27",
+  "B19",
+  "B23",
+  "B24",
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C12",
+  "C13",
+  "C14",
+  "C15",
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D5",
+  "D6",
+  "D7",
+  "D12",
+  "D13",
+  "D14",
+  "D15",
+  "D16",
+  "D17",
+  "D18",
+  "D19",
+  "E1",
+  "E2",
+  "E3",
+  "E4",
+  "E5",
+  "E6",
+  "E7",
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9",
+  "F10",
+  "F11",
+  "F12",
+  "F13",
+  "F17",
+  "F18",
+  "F19",
+  "F20",
+  "F21",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5",
+  "G6",
+  "G7",
+  "G8",
+  "G9",
+  "G10",
+  "G11",
+  "G12",
+  "G13",
+  "G14",
+  "G15",
+  "G16",
+  "G21",
+  "G22",
+  "H1",
+  "H2",
+  "H3",
+  "H12",
+  "H5",
+  "H6",
+  "H7",
+  "H8",
+  "H9",
+  "H10",
+  "I1",
+  "I2",
+  "I3",
+  "I4",
+  "I5",
+  "I6",
+  "I7",
+  "I8",
+  "J1",
+  "J2",
+  "J3",
+  "J4",
+  "J5",
+  "J6",
+  "K1",
+  "K2",
+  "K3",
+  "K4",
+  "K5",
+  "K6",
+  "K7",
+  "K10",
+  "L1",
+  "L2",
+  "L3",
+  "L4",
+  "L5",
+  "L6",
+  "L13",
+  "M1",
+  "M2",
+  "M3",
+  "M4",
+  "M5",
+  "M6",
+  "M7",
+  "M8",
+  "M9",
+  "M10",
+  "M11",
+  "M12",
+  "M13",
+  "M14",
+  "M15",
+  "M24"
+ ]
+}

@@ -1,1 +1,5 @@
 .claude/
+Documentation/Plans/platform-checklists-3.0.0/Assets/Private/
+Documentation/Plans/platform-checklists-3.0.0/Assets/Research/*.json
+!Documentation/Plans/platform-checklists-3.0.0/Assets/Research/seed-urls.json
+!Documentation/Plans/platform-checklists-3.0.0/Assets/Research/legacy-claims.json
