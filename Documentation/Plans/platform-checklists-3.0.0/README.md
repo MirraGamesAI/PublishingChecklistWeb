@@ -1,7 +1,7 @@
 ### Platform Checklists 3.0.0 Plan
 
-- Status: In Progress (10/31 tasks complete | Next: C1)
-- Total Estimate: 14h 10m (Remaining: 9h 20m)
+- Status: In Progress (15/31 tasks complete | Next: C6)
+- Total Estimate: 14h 10m (Remaining: 6h 50m)
 - Execution Mode: Parallel waves via Coordinator (`A1`, `A2`, `A4` start together; `B1`-`B5` and `F1` run in parallel after `A`; `C1`-`C5` in parallel; user review at `C6`; `D1`-`D5` in parallel, then `E1`-`E5` in parallel)
 - Delivery: 1 PR (`refactor: platform lists` -> `A, B, C, D, E, F, G`)
 - Goal: Replace the unified Unity WebGL publishing checklist with one common checklist plus 17 independent platform checklists in English and Russian, where every sourced item carries a reference to an official page proven in a per-platform fact-check report, and unsourced experience rules are tagged `Practice`.
@@ -50,7 +50,7 @@
 | --- | --- | --- | --- | --- | --- |
 | `A` | [a-foundation-and-format.md](a-foundation-and-format.md) | `Independent` | `Complete (4/4)` | `1h 45m` | Source probe, format specification, shared parser and validator, `2.0.3` items re-keyed as claims. |
 | `B` | [b-source-research.md](b-source-research.md) | `Depends on: A1, A4` | `Complete (5/5)` | `2h 05m` | 18 research ledgers by Opus subagents in 5 batches. |
-| `C` | [c-fact-check-and-review.md](c-fact-check-and-review.md) | `Depends on: B1, B2, B3, B4, B5` | `Pending (0/6)` | `2h 45m` | 18 fact-check reports by independent Opus subagents, then the user review stop at `C6`. |
+| `C` | [c-fact-check-and-review.md](c-fact-check-and-review.md) | `Depends on: B1, B2, B3, B4, B5` | `In Progress (5/6)` | `2h 45m` | 18 fact-check reports by independent Opus subagents, then the user review stop at `C6`. |
 | `D` | [d-english-checklists.md](d-english-checklists.md) | `Depends on: A3, C6` | `Pending (0/6)` | `3h 25m` | 18 English checklists from approved rows, then a consistency pass. |
 | `E` | [e-russian-checklists.md](e-russian-checklists.md) | `Depends on: D6` | `Pending (0/5)` | `1h 40m` | 18 Russian mirrors with parity checks. |
 | `F` | [f-pdf-builder.md](f-pdf-builder.md) | `Depends on: A3` | `In Progress (1/2)` | `1h 25m` | Builder rewrite on the shared parser, then 36 PDFs and visual inspection. |
@@ -67,3 +67,4 @@
 7. Research wave result on 2026-12-19: 18 ledgers, 3251 claims, every public quote stored with its page text; `check_ledger.py` exits `0` on all 18. Ledgers hold verbatim quotes and stay git-ignored (`Assets/Research/*.json` except `seed-urls.json` and `legacy-claims.json`); committed reports and checklists paraphrase.
 8. Findings that change premises: GamePix publishes its guidelines and SDK guides at `partners.gamepix.com` without a login; Pikabu Games has its own SDK, Studio, and public offer at `games.pikabu.ru` beside the GamePush route; OK states that new games are created through VK Mini Apps, so `apiok.ru` governs published games.
 9. Fact-check wave: the Coordinator re-fetches every public source and tests every quote by script before 34 independent Opus verifiers judge the claims in parts of at most 134 claims; verdict files stay in `Assets/Private/Verify/`.
+10. Fact-check wave result on 2026-12-19: 3251 claims judged as 3034 `Verified`, 211 `Needs Qualification`, 6 `Contradicted`, 0 `Unverified`; 3206 public quotes found verbatim on re-fetched pages and 45 private-source claims checked against signed-in pages; verifiers added 335 rules the research missed, which are rechecked in `D6` before they ship. 18 reports pass `fact_check.py check --strict`.

@@ -11,31 +11,31 @@ Verdict mapping:
 3. `Contradicted`: the page states the opposite or a different value; the row quotes the page.
 4. `Unverified`: the page is unreachable or gated; the source joins `### Manual Download Queue`.
 
-- [ ] C1. Fact-check Yandex Games, CrazyGames, Poki, YouTube Playables (Depends on: B1 | Tier: Top | Effort: Extra | Est: 30m)
+- [x] C1. Fact-check Yandex Games, CrazyGames, Poki, YouTube Playables (Depends on: B1 | Tier: Top | Effort: Extra | Est: 30m)
   - Context: Largest ledgers; errors here would reach the most items.
   - Scope & Entry: `Scope: Documentation/FactChecks/`, `Entry: Documentation/FactChecks/yandex-games-fact-check.md` (new), `Documentation/FactChecks/crazygames-fact-check.md` (new), `Documentation/FactChecks/poki-fact-check.md` (new), `Documentation/FactChecks/youtube-playables-fact-check.md` (new)
   - Action: Dispatch 4 verifier subagents; each writes its report from the `fact-check` template with one ledger row per claim and returns the score, verdict counts, contradicted rows, and queue entries.
   - Verify: `fact_check.py check --strict` exits `0` on the 4 reports, and `clean_markdown.py check` plus `clean_text.py check` exit `0` on them.
 
-- [ ] C2. Fact-check GameDistribution, GamePix, Playgama, Kongregate (Depends on: B2 | Tier: Top | Effort: Extra | Est: 30m)
+- [x] C2. Fact-check GameDistribution, GamePix, Playgama, Kongregate (Depends on: B2 | Tier: Top | Effort: Extra | Est: 30m)
   - Context: Same contract as `C1` on the second batch, with one exception: the GamePix verifier cannot fetch private pages, so it checks each claim against the captured text in `Assets/Private/gamepix/`, and the report cites page titles and section names with `0` verbatim quotes.
   - Scope & Entry: `Scope: Documentation/FactChecks/`, `Entry: Documentation/FactChecks/gamedistribution-fact-check.md` (new), `Documentation/FactChecks/gamepix-fact-check.md` (new), `Documentation/FactChecks/playgama-fact-check.md` (new), `Documentation/FactChecks/kongregate-fact-check.md` (new)
   - Action: Dispatch 4 verifier subagents under the `C1` contract.
   - Verify: `fact_check.py check --strict` exits `0` on the 4 reports, and `clean_markdown.py check` plus `clean_text.py check` exit `0` on them.
 
-- [ ] C3. Fact-check VK, OK, Pikabu Games, Portal Games (Depends on: B3 | Tier: Top | Effort: Extra | Est: 30m)
+- [x] C3. Fact-check VK, OK, Pikabu Games, Portal Games (Depends on: B3 | Tier: Top | Effort: Extra | Est: 30m)
   - Context: Russian-language quotes stay in Russian in the evidence cell with an English claim; conflicting official statements become `Needs Qualification` rows that cite both pages.
   - Scope & Entry: `Scope: Documentation/FactChecks/`, `Entry: Documentation/FactChecks/vkontakte-fact-check.md` (new), `Documentation/FactChecks/odnoklassniki-fact-check.md` (new), `Documentation/FactChecks/pikabu-games-fact-check.md` (new), `Documentation/FactChecks/portal-games-fact-check.md` (new)
   - Action: Dispatch 4 verifier subagents under the `C1` contract.
   - Verify: `fact_check.py check --strict` exits `0` on the 4 reports, and `clean_markdown.py check` plus `clean_text.py check` exit `0` on them.
 
-- [ ] C4. Fact-check CoolMath Games, Y8, Lagged, WG Playground (Depends on: B4 | Tier: Top | Effort: Extra | Est: 30m)
+- [x] C4. Fact-check CoolMath Games, Y8, Lagged, WG Playground (Depends on: B4 | Tier: Top | Effort: Extra | Est: 30m)
   - Context: Short ledgers; the completeness pass matters most here because public pages are few.
   - Scope & Entry: `Scope: Documentation/FactChecks/`, `Entry: Documentation/FactChecks/coolmath-games-fact-check.md` (new), `Documentation/FactChecks/y8-fact-check.md` (new), `Documentation/FactChecks/lagged-fact-check.md` (new), `Documentation/FactChecks/wg-playground-fact-check.md` (new)
   - Action: Dispatch 4 verifier subagents under the `C1` contract.
   - Verify: `fact_check.py check --strict` exits `0` on the 4 reports, and `clean_markdown.py check` plus `clean_text.py check` exit `0` on them.
 
-- [ ] C5. Fact-check GameMonetize and common engineering sources (Depends on: B5 | Tier: Top | Effort: Extra | Est: 30m)
+- [x] C5. Fact-check GameMonetize and common engineering sources (Depends on: B5 | Tier: Top | Effort: Extra | Est: 30m)
   - Context: The `common` report verifies technical claims against Unity, MDN, specification, and browser vendor pages, with `Model / ID Match` set for Unity version-bound claims.
   - Scope & Entry: `Scope: Documentation/FactChecks/`, `Entry: Documentation/FactChecks/gamemonetize-fact-check.md` (new), `Documentation/FactChecks/common-fact-check.md` (new)
   - Action: Dispatch 2 verifier subagents under the `C1` contract.
