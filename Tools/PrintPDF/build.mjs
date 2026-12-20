@@ -231,8 +231,8 @@ code { font-family: "JetBrains Mono", Consolas, monospace; font-size: 0.86em; ba
 
 /* A minimum height keeps the contents at the page bottom, and lets an overlong cover flow onto a second page instead of overlapping the first section. */
 .cover { min-height: 262mm; display: flex; flex-direction: column; break-after: page; }
-/* The mark has transparent padding inside the image, so the negative margin lines its left edge up with the text. */
-.logo { display: block; width: 18mm; height: 18mm; margin: 0 0 5mm -3.3mm; }
+/* The logo is a full square tile, so its left edge already lines up with the text; the corners are rounded here. */
+.logo { display: block; width: 14mm; height: 14mm; margin: 0 0 6mm; border-radius: 3.2mm; }
 .brand { font-size: 8pt; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
 h1 { margin: 8px 0 12px; font-size: 27pt; line-height: 1.08; letter-spacing: -0.025em; color: var(--ink); font-weight: 700; max-width: 160mm; }
 .lead { margin: 0 0 6px; font-size: 10.5pt; line-height: 1.45; color: var(--body); max-width: 155mm; }
