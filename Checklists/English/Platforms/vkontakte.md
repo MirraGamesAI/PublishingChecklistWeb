@@ -62,7 +62,7 @@ Checked on 2026-12-19.
 - [ ] D19. `Required` No ad banners show on the onboarding screen. [1]
   - Note: `VKWebAppShowBannerAd` shows a banner at the top or bottom of the screen and `VKWebAppHideBannerAd` hides it. [1, 8]
 - [ ] D20. `Required` A banner's active area is at least 20 px from other functional elements, and at least 100 px from the functional area in a game that needs frequent taps. [1]
-- [ ] D21. `Required` A banner never covers a functional area needed to use the game and never restricts closing it. [1]
+- [ ] D21. `Required` A banner never covers a functional area needed to use the game and never restricts closing the game. [1]
 - [ ] D22. `Required` A banner never appears unexpectedly in an area the user was tapping for core functions. [1]
 - [ ] D23. `Required` Other game elements never cover the banner, and the banner and all its parts stay fully visible without blending with the background. [1]
 - [ ] D24. `Required` The banner is never altered to mislead users about where it leads. [1]

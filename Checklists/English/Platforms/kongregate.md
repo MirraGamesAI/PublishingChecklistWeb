@@ -80,7 +80,7 @@ Checked on 2026-12-19.
 
 - [ ] G1. `Recommended` The game UI responds to changes in canvas size and is designed around a minimum size. [20]
   - Note: a game whose max size is wider than the page layout opens in theater mode at full page width.
-- [ ] G2. `Recommended` A minimum game frame size set in the upload form's Iframe Settings is under 1100x700 px and, if at all possible, no more than 1150x750 px. [2]
+- [ ] G2. `Recommended` A minimum game frame size set in the upload form's Iframe Settings stays under 1100x700 px; if it has to be larger, it is no more than 1150x750 px. [2]
 - [ ] G3. `Recommended` For a portrait game, the minimum frame width set in Iframe Settings is at least 620 px. [2]
 - [ ] G4. `Recommended` Fullscreen starts only in response to a player action. [8]
 

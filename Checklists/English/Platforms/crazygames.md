@@ -141,8 +141,8 @@ Checked on 2026-12-19.
 - [ ] H10. `Required` In Basic Launch, a game that saves profiles or progress on its own back-end lets guests and logged-in CrazyGames users play as guests by default. [20]
 - [ ] H11. `Required` The only login option is Login with CrazyGames; external options such as Facebook, Google, or email are disabled. [20]
 - [ ] H12. `Required` A Login with CrazyGames button is never the main call to action. [20]
-  - Note: a guest login button fits best in the top right corner.
-- [ ] H13. `Required` A guest login button triggers the SDK auth prompt method. [20]
+  - Note: a login button for guests fits best in the top right corner.
+- [ ] H13. `Required` A login button for guests triggers the SDK auth prompt method. [20]
 - [ ] H14. `Required` The auth prompt is never triggered automatically. [20]
 - [ ] H15. `Required` Game accounts link by the unique `userId`, not by username. [20]
 - [ ] H16. `Required` A game that stores the CrazyGames username and avatar on its back-end updates them. [20]

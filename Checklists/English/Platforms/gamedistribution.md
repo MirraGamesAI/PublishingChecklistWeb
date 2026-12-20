@@ -69,7 +69,7 @@ Checked on 2026-12-19.
 ### F. Purchases (If used)
 
 - [ ] F1. `Required` In-game purchases, where present, are triggered correctly. [3]
-  - Note: the license agreement excludes third-party ads, in-game purchases, and data tracking software, and says in-game purchases may be offered in games on GD. [4]
+  - Note: the license agreement says a game includes no third-party ads, in-game purchases or data tracking software, and also says in-game purchases may be offered in games on GD. [4]
 - [ ] F2. `Required` For the Store API, the WebGL template `index.html` includes the GD SDK script with `GD_OPTIONS`. [22]
   - Note: the Store API covers items, currencies, cart, purchases, and user login. [23]
   - Unity: `GameDistribution.Instance.ExecuteStoreAction()` calls the Store API and works only in a WebGL build.
@@ -134,7 +134,7 @@ Checked on 2026-12-19.
 - [ ] N3. `Required` The game has no racial, discriminatory, or prejudicial content. [1]
 - [ ] N4. `Required` The game has no excessive violence. [1]
 - [ ] N5. `Required` AI-generated or manipulated image, audio, or video that resembles real persons, objects, places, or events and could pass as authentic is clearly labeled as artificial. [1]
-- [ ] N6. `Required` The developer has the legal right to all game content and can show proof of ownership for any content or IP that is not theirs. [1, 5, 26]
+- [ ] N6. `Required` The developer has the legal right to all game content, can show permission for content that is not theirs, and has proof of ownership for the IP used. [1, 5, 26]
 - [ ] N7. `Required` The game uses no copyrighted or registered trademarks, names, or visuals the developer does not own. [4]
 - [ ] N8. `Required` The game is not copied or stolen from an existing title. [1]
 - [ ] N9. `Required` The developer is ready to handle copyright complaints and remove content if needed. [1]

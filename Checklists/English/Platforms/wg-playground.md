@@ -126,7 +126,7 @@ Checked on 2026-12-19.
 - [ ] L7. `Required` The developer provides user support for the game, including community management. [5]
 - [ ] L8. `Required` The developer responds within 24 hours to defect or payment issues and within 48 hours to other issues. [5]
 - [ ] L9. `Required` Critical defects and exploits are fixed within 24 hours of a report. [5]
-  - Note: a critical defect unresolved after 48 hours can cost 0.5% of the revenue share per day.
+  - Note: a critical defect unresolved after 48 hours can bring a deduction of 0.5% from the revenue share for each day it stays unresolved.
 - [ ] L10. `Required` Non-payment issues and relevant defects are addressed within 72 hours of a report. [5]
 - [ ] L11. `Required` Minor defects are fixed within 2 weeks of a report. [5]
 

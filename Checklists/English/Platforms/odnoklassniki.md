@@ -42,7 +42,7 @@ Checked on 2026-12-19.
 - [ ] E1. `Required` All ads use the SDK the platform provides; third-party ad monetization and media ad systems are absent. [8]
   - Note: the formats are interstitial, rewarded, and banner.
 - [ ] E2. `Required` No mechanism imitates an ad display. [8]
-  - Note: breaking the ad rules can ban ad monetization or remove the game from the catalog, temporarily or permanently.
+  - Note: breaking the ad rules can bring a ban on ad monetization, or temporary or permanent removal of the game from the catalog.
 - [ ] E3. `Required` No ad shows in the first 30 seconds after the user installs the game. [8]
 - [ ] E4. `Required` No ad shows while the user is inactive in the game. [8]
 - [ ] E5. `Required` Interstitials never show during active gameplay; they show at natural transitions such as a level change or the end of a level. [8]

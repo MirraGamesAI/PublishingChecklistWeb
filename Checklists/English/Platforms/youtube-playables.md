@@ -223,7 +223,7 @@ Checked on 2026-12-19.
 
 - [ ] R1. `Recommended` The SDK integration is validated with the Playables Test Suite before submission. [22]
   - Note: the SDK does nothing when the game is served locally. [4]
-- [ ] R2. `Recommended` The preview checklist of the portal Test step is worked through. [14]
+- [ ] R2. `Recommended` In the portal Test step, the game is previewed and the checklist there is worked through. [14]
 - [ ] R3. `Recommended` The release is tested on desktop web, mobile web, YouTube for Android and YouTube for iOS. [14]
 - [ ] R4. `Recommended` The bundle gets a first check of file sizes, total size and file names with the Playables bundle analyzer. [1]
 - [ ] R5. `Recommended` Local testing overrides the `index.html` headers with the YouTube CSP. [9]

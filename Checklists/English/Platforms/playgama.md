@@ -18,7 +18,7 @@ Checked on 2026-12-19.
 
 ### B. Loading and performance
 
-- [ ] B1. `Recommended` The initial download is under 5 MB, and 20 MB at most. [6]
+- [ ] B1. `Recommended` The initial download aims for under 5 MB and is under 20 MB at most. [6]
   - Note: the performance targets in this section are guidelines, not moderation limits.
 - [ ] B2. `Recommended` The first playable frame appears in under 5 seconds, and never after more than 10 seconds. [6]
 - [ ] B3. `Recommended` On mobile, memory use stays under 300-500 MB. [6]
@@ -299,7 +299,7 @@ Checked on 2026-12-19.
 - Requirements apply on Playgama and partner portals; partners can be excluded in the Distribution list. [32, 33]
 - No accounts on partner sites are needed; Playgama creates partner IDs such as the GameDistribution one and adds them to the build. [8]
 - Partners include Xiaomi, Facebook, Playhop/Yandex, GameDistribution, Telegram, Y8, Lagged and MSN, with a monthly reach of 450M+. [36]
-- Partner MSN publishes only 2-4 games per partner a month and Samsung 5; publishing to TikTok is paused. [34]
+- MSN publishes only 2-4 games from each of its partners a month, and Samsung only 5; publishing to TikTok is paused. [34]
 - The Bridge decides when an interstitial shows, including the delay before the first ad and the interval. [2, 36]
 - Repeated non-compliant submissions can restrict the account for 7 or 28 calendar days. [10]
 - Publishing on Playgama and partner platforms is free. [9]

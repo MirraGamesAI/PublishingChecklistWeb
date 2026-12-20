@@ -113,7 +113,7 @@ Checked on 2026-12-19.
 - [ ] H5. `Required` A game with story or level progression, records, or endless play saves progress. [24]
 - [ ] H6. `Required` In a game with progress, progress saves right after each player action or with a save button, and survives a page refresh and a mobile orientation change. [1, 19]
   - Note: any other save method is described in the draft's developer note. [19]
-- [ ] H7. `Required` Progress is not saved only as leaderboard scores. [19]
+- [ ] H7. `Required` The player's scores are not saved only on the leaderboard. [19]
 - [ ] H8. `Required` Progress is kept after the player opens an ad and comes back. [1, 3]
 - [ ] H9. `Required` Browser storage (localStorage, IndexedDB) holds progress only in simple games without in-app purchases. [19]
 - [ ] H10. `Required` `player.setData()` stores 200 KB or less per player, and `player.setStats()` 10 KB or less of numeric data. [25]

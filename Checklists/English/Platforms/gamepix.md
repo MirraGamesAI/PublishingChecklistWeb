@@ -192,7 +192,7 @@ Checked on 2026-12-19.
 
 ### Good to know
 
-- A game already in the GamePix catalog may not be approved. [2]
+- A submitted game that is already in the GamePix catalog can be refused approval. [2]
 - With Allow Distribution on, the game is also distributed on third-party sites for extra revenue; without it, only on gamepix.com. [2]
 - GamePix provides a dashboard to monitor game performance and earnings. [2]
 - Unauthorized websites may still embed the game in an iframe without permission. [2]
