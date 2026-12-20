@@ -1,4 +1,4 @@
-### About PublishingChecklistWebGL
+### About PublishingChecklistWeb
 
 Fact-checked publishing checklists for Unity WebGL games on 17 web game platforms, plus one common checklist. Every requirement cites the official page it comes from, in English and Russian.
 
