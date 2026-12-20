@@ -4,7 +4,7 @@ Grammar of every file under `Checklists/`. `Tools/Common/parse-checklist.mjs` im
 
 ### Files
 
-- `Checklists/English/common.md`: general web and Unity WebGL rules that hold on every platform.
+- `Checklists/English/common.md`: engine and browser rules for any Unity WebGL game, rules that most platforms state and none contradicts, and engineering practice.
 - `Checklists/English/Platforms/<key>.md`: one platform, complete on its own official sources. Values are never merged, averaged, or aligned across platforms.
 - `Checklists/Russian/`: the same tree, mirrored item for item.
 - `Documentation/FactChecks/<key>-fact-check.md`: the proof behind every sourced line of `<key>.md`, with `common` as the key of the common checklist.
@@ -74,6 +74,14 @@ A sub-line may end with references. A `Practice` item and its sub-lines carry 0 
 - `### Not documented`: plain bullets with 0 references. Each names a topic to confirm with the platform manager.
 - `### Sources`: `<Number>. [<Title>](<https URL>)`, numbered from 1 without gaps, each URL once, each entry referenced at least once. An optional note follows in parentheses: `login required` for a page behind a sign-in, `in Russian` for a page with no English version, or both separated by a comma.
 
+### Common checklist
+
+`common.md` holds only what applies on every platform, in 3 kinds of lines. A value that differs per platform never appears in it.
+
+1. Engine and browser rules, sourced from the Unity Manual, web specifications, and browser vendor documentation. `Required` marks a hard technical limit or a failure the source documents; `Recommended` marks what the source advises.
+2. Cross-platform rules, stated by at least 9 of the 17 platforms and contradicted by none. The item cites the page of every platform counted, and its first sub-line is `Note: stated by <N> of 17 platforms, mandatory on <M>.` The tag is `Required` when `M` is 9 or more, otherwise `Recommended`.
+3. `Practice` rules: engineering practice that no source states.
+
 ### Section titles
 
 | English | Russian |
@@ -102,7 +110,7 @@ A checklist uses any subset in any order. A new title is added to this table and
 
 ### Provenance
 
-1. Sources are official only: the platform's documentation, help center, policy files, terms, and SDK repositories. `common.md` cites engine and browser primary sources.
+1. Sources are official only: the platform's documentation, help center, policy files, terms, and SDK repositories. `common.md` cites engine and browser primary sources and, for a cross-platform rule, the official page of every platform counted.
 2. Every `Required` item, `Recommended` item, and fact maps to 1 or more rows of the `### Claim Verification Ledger` in the platform's fact-check report, each with the verdict `Verified` or `Needs Qualification`. A `Contradicted` or `Unverified` row backs nothing.
 3. The report section `### Checklist Mapping` holds the map: a 2-column table of `Item` (an item ID, or `Fact <N>` for the N-th fact) and `Claims` (ledger IDs).
 4. Each source a line cites appears as a URL in the evidence of a claim mapped to that line.
@@ -122,6 +130,7 @@ English is the fact-checked master. The Russian file keeps the same sections, it
 | `Practice` | `Практика` |
 | `(If used)` | `(Если есть)` |
 | `Note:` | `Примечание:` |
+| `Note: stated by <N> of 17 platforms, mandatory on <M>.` | `Примечание: указано на <N> из 17 площадок, обязательно на <M>.` |
 | `Unity:` | `Unity:` |
 | `### Good to know` | `### Полезно знать` |
 | `### Not documented` | `### Не описано в документации` |
