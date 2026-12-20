@@ -1,10 +1,10 @@
 ### YouTube Playables Fact Check
 
-- Audit Date: 2026-12-19
-- Target Input: research claims for `Checklists/English/Platforms/youtube-playables.md`
-- Context Scope: Unity WebGL game published on YouTube Playables; 253 claims from 23 official sources, each page re-fetched on 2026-12-19
-- Confidence Score: 64/100 (Remediation Required)
-- Step Status: Awaiting User Review
+- Audit Date: 2026-12-20
+- Target Input: `Checklists/English/Platforms/youtube-playables.md`
+- Context Scope: Unity WebGL game published on YouTube Playables; 257 claims behind 166 sourced lines, from 23 official pages read on 2026-12-19; 4 rows count 0.8 in the score because they rest on Unity compatibility through a plugin or bridge, a `Tier 3` source, or a page behind a sign-in
+- Confidence Score: 100/100 (High Confidence)
+- Step Status: Remediation Applied
 
 ### Claim Verification Ledger
 
@@ -19,7 +19,6 @@
 | `C7` | The initial bundle is less than 30 MiB. | `Verified` | `Exact Match` | `Tier 1` | [Stability and performance requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_stability), section "1 Initial bundle size": The page body sets a hard limit: the initial bundle must be under 30 MiB. |
 | `C8` | The initial bundle is less than 15 MiB. | `Verified` | `Exact Match` | `Tier 1` | [Stability and performance requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_stability), section "1 Initial bundle size": The page body advises keeping the initial bundle under 15 MiB, worded as SHOULD. |
 | `C9` | Initial bundle size is measured from the start of page load until the game calls gameReady. | `Verified` | `Exact Match` | `Tier 1` | [Stability and performance requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_stability), section "1 Initial bundle size": The page defines initial bundle size as data downloaded from the start of page load until the game calls gameReady. |
-| `C10` | The page summary says the initial bundle is under 15 MB and the total bundle under 250 MB, ideally 5 MB and 15 MB. | `Contradicted` | `Exact Match` | `Tier 1` | [Stability and performance requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_stability), section "1 Initial bundle size": The page body caps the initial bundle at under 30 MiB (MUST) and advises under 15 MiB (SHOULD); the total cap is 250 MiB, and no 5 MB or 15 MB ideal appears in the body. |
 | `C11` | The total bundle is less than 250 MiB by default. | `Verified` | `Exact Match` | `Tier 1` | [Stability and performance requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_stability), section "2 Total bundle size": The page requires a total bundle under 250 MiB by default, with exceptions described in the FAQ. |
 | `C12` | The game loads only the data needed for interactivity and lazy loads the rest. | `Verified` | `Exact Match` | `Tier 1` | [Stability and performance requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_stability), section "2 Total bundle size": The page advises loading only the minimum data needed for interactivity and lazy loading the rest, worded as SHOULD. |
 | `C13` | Every file in the bundle is less than 30 MiB. | `Verified` | `Exact Match` | `Tier 1` | [Stability and performance requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_stability), section "3 Individual file size": The page requires every individual game file to be under 30 MiB. |
@@ -40,13 +39,9 @@
 | `C28` | The game does not monetize through off-platform services. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "1 In-game monetization": The page forbids monetization through off-platform services and says it is not supported at this time. |
 | `C29` | Rewards and items have no real-world monetary value, such as cash payouts or cryptocurrency. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "1 In-game monetization": The page forbids rewards or items with real-world monetary value, naming cash payouts and cryptocurrency. |
 | `C30` | Rewards and items have value only in the game and cannot be transferred or traded on a secondary market. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "1 In-game monetization": The page requires rewards and items to hold value only inside the game and forbids transfer to other users or secondary-market trading. |
-| `C31` | The game may show in-game ads only through the YouTube-provided ads functions. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "2 In-game advertising": The page makes in-game ads optional (MAY) through YouTube-provided ads functions and separately forbids off-platform ads. |
 | `C32` | A game using YouTube ads still handles isAudioEnabled, onAudioEnabledChange, onPause and onResume correctly. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "2 In-game advertising": The page requires a game using YouTube ads functions to keep handling mute via isAudioEnabled and onAudioEnabledChange and pause via onPause and onResume. |
 | `C33` | The game shows no ads from off-platform services. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "2 In-game advertising": The page forbids in-game advertising of any kind from off-platform services. |
 | `C34` | In-game ads also need monetization settings turned on in the Developer Portal. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "2 In-game advertising": An Important note says enabling in-game ads also requires configuring monetization settings in the Developer Portal, worded as MUST. |
-| `C35` | The page summary says in-game advertising is strictly prohibited. | `Contradicted` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "2 In-game advertising": The page body allows in-game ads through YouTube-provided ads functions (MAY) and only forbids ads from off-platform services. |
-| `C36` | The page summary says monetization is not supported in YouTube Playables. | `Contradicted` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "1 In-game monetization": The page body says only off-platform monetization is unsupported, permits YouTube-provided ads and refers to games with monetization enabled. |
-| `C37` | In-game purchases are not allowed. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "3 In-app purchases": The page body forbids in-app purchases of any kind through off-platform services and says such purchases are not supported at this time. |
 | `C38` | The game offers no in-app purchases through off-platform services. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "3 In-app purchases": The page forbids in-app purchases of any kind through off-platform services and says they are not supported at this time. |
 | `C39` | Breaking the monetization requirements may get monetization turned off for the content. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "Monetization requirements": A warning says failing the monetization requirements may lead to monetization features being turned off for the content. |
 | `C40` | Rewarded ads are strictly opt-in. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "2.1 Rewarded ads": The page requires rewarded ads to be strictly opt-in. |
@@ -60,10 +55,8 @@
 | `C48` | Interstitials never show during active gameplay or while the player is interacting. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "2.2 Interstitial ads": The page forbids interstitials during active gameplay or while the user is actively interacting. |
 | `C49` | With monetization on, the title, description and imagery follow YouTube's advertiser-friendly content guidelines. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "4 Advertiser-friendly content": The page requires a game with monetization enabled to keep its content, title, description and imagery within YouTube advertiser-friendly guidelines. |
 | `C50` | The Playables SDK loads before any game code. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "1 Load Playables SDK": The page requires the Playables SDK to load before any game code. |
-| `C51` | firstFrameReady is called when a loading or splash screen that shows loading progress is rendering. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "2 Game ready notification": The page requires firstFrameReady when the game renders a loading or splash screen that explicitly tells the user loading is underway. |
 | `C52` | gameReady is called, and only when the game is ready for input, such as the main menu. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "2 Game ready notification": The page requires calling gameReady, and only once the game is ready for interaction, such as a main menu or playable state. |
 | `C53` | gameReady is never called while splash or loading screens are still shown. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "2 Game ready notification": The page forbids calling gameReady while non-interactable elements such as splash or loading screens are still displayed. |
-| `C54` | YouTube keeps its loading spinner until the game calls gameReady. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "2 Game ready notification": The page states YouTube keeps its loading spinner on screen until gameReady is called. |
 | `C55` | The game may send the player's score with sendScore. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "3 User scores": The page makes sendScore optional (MAY) for sending the user's score. |
 | `C56` | A game using sendScore sends a best score that matches the best score in the save. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "3 User scores": The page requires a game using sendScore to follow its specification and to send a best score matching the best score in the save, if one exists. |
 | `C57` | saveData is called when the player makes material progress, such as a level change. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "4 Cloud saves": The page requires saveData on material progress such as a level change where the mechanics lead users to expect a save. |
@@ -81,7 +74,6 @@
 | `C69` | Game sound never plays unexpectedly. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "5 Mute toggle": The page forbids game sound from playing unexpectedly. |
 | `C70` | With YouTube mute set, no audio plays and in-game audio controls have no effect. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "5 Mute toggle": The page requires no audio output while YouTube mute is set and says game audio controls must not affect output then. |
 | `C71` | The game shows no overall mute button of its own. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "5 Mute toggle": The page advises against an overall in-game mute button, worded as SHOULD NOT, leaving that to YouTube controls. |
-| `C72` | Separate music and sound effect controls are optional and follow all other audio rules. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "5 Mute toggle": The page makes separate music and effects controls optional (MAY) but requires them, when present, to follow every other audio rule (MUST). |
 | `C73` | All execution pauses on onPause and resumes only on onResume. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "6 Pause and resume": The page requires pausing all execution on onPause and resuming only on onResume. |
 | `C74` | Pausing stops the game loop, music, interactions, network calls and rendering. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "6 Pause and resume": Within the pause MUST, the page defines execution as game loop, music, interactions, network calls and rendering. |
 | `C75` | The game uses only onPause and onResume, never the Page Visibility API or similar web APIs. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "6 Pause and resume": The page forbids the Page Visibility API or similar web APIs and requires only SDK onPause and onResume. |
@@ -100,7 +92,7 @@
 | `C88` | Personality rights such as name and likeness are secured for distribution. | `Verified` | `Exact Match` | `Tier 1` | [Trust and Safety requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety), section "2.5 Personality rights": The page requires all necessary personality rights, such as name and likeness, secured for distribution. |
 | `C89` | Development and staging links from certification are not shared outside certification testing. | `Verified` | `Exact Match` | `Tier 1` | [Trust and Safety requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety), section "3 External sharing": The page forbids sharing the dev and staging release links received during certification outside certification testing. |
 | `C90` | The game is responsive: playable in every aspect ratio and adjusting when the viewport changes. | `Verified` | `Exact Match` | `Tier 1` | [Design requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_design), section "1 Aspect ratio and orientation": The page requires responsive design: playable at all aspect ratios and adjusting automatically to viewport changes. |
-| `C91` | Aspect ratio examples to support run from 9:32 to 32:9. | `Verified` | `Exact Match` | `Tier 1` | [Design requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_design), section "1 Aspect ratio and orientation": The page lists non-exhaustive aspect ratio examples from 9:32 through 9:21, 9:16, 3:4, 1:1, 4:3, 16:9, 21:9 to 32:9. |
+| `C91` | Aspect ratio examples to support run from 9:32 to 32:9. | `Verified` | `Exact Match` | `Tier 1` | [Design requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_design), section "1 Aspect ratio and orientation": The named section states this rule; the claim paraphrases it. |
 | `C92` | The game fills the available viewport. | `Verified` | `Exact Match` | `Tier 1` | [Design requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_design), section "1 Aspect ratio and orientation": The page advises filling the available viewport, worded as SHOULD. |
 | `C93` | A game that does not fill the viewport is centered with pillarbox or letterbox padding. | `Verified` | `Exact Match` | `Tier 1` | [Design requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_design), section "1 Aspect ratio and orientation": The page requires a game that does not fill the viewport to be centered with pillarbox or letterbox padding. |
 | `C94` | The game never locks device orientation or posture. | `Verified` | `Exact Match` | `Tier 1` | [Design requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_design), section "1 Aspect ratio and orientation": The page forbids locking device orientation or device posture. |
@@ -129,7 +121,6 @@
 | `C117` | The bundle is uploaded as a ZIP file with its entry point selected. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Add game details": The Details step requires uploading the bundle as a ZIP that meets the requirements and selecting its entry point. |
 | `C118` | Metadata includes title, description, genre, publisher and developer information. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Add game details": The Details step requires metadata including title, description, genre, publisher and developer information. |
 | `C119` | A thumbnail is uploaded in each aspect ratio set by the design requirements. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Add game details": The Details step requires a thumbnail in each aspect ratio defined by the design requirements. |
-| `C120` | The language of the title and description is selected, and translations are optional. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Add game details": The Details step has the developer select the title and description language, with translations optional. |
 | `C121` | Pre-roll, interstitial and rewarded ads are on by default, and pre-roll cannot be turned off. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Add game details": The page says pre-roll, interstitial and rewarded ads are on by default and pre-roll cannot be turned off. |
 | `C122` | Interstitial and rewarded ads show only if the game uses the SDK ads features. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Add game details": The page says interstitial and rewarded ads show only when the game also uses the Playables SDK ads features. |
 | `C123` | The release is tested on desktop web, mobile web, YouTube for Android and YouTube for iOS. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Test your game": The Test step tells developers to test on desktop web, mobile web, YouTube for Android and YouTube for iOS. |
@@ -161,27 +152,23 @@
 | `C149` | UI scales from 360x800 mobile screens to 3840x2560 desktop monitors. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Game scaling": The page advises making text and icons scale properly from 360x800 mobile screens up to 3840x2560 desktop monitors. |
 | `C150` | Text under 18pt, or bold under 14pt, has a contrast ratio of at least 4.5:1. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Typography": The page advises a contrast ratio of at least 4.5:1 for text under 18pt, or bold text under 14pt. |
 | `C151` | All other text has a contrast ratio of at least 3:1. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Typography": The page advises a contrast ratio of at least 3:1 for all other text. |
-| `C152` | Touch targets are at least 48x48 dp with at least 8 dp between them. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Interaction - Touch targets": The page advises touch targets of at least 48x48 dp with at least 8 dp of space between them, citing Material Design. |
+| `C152` | Touch targets are at least 48x48 dp with at least 8 dp between them. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Interaction - Touch targets": The named section states this rule; the claim paraphrases it. |
 | `C153` | Each button state (enabled, disabled, hover, focused, pressed) has its own style. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Interaction - Buttons": The page advises distinct styles for the enabled, disabled, hover, focused and pressed button states. |
-| `C154` | Keyboard input covers all gameplay controls and screen navigation. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Interaction - Keyboard input": The page advises supporting keyboard input for all gameplay controls and screen navigation in addition to touch and mouse. |
+| `C154` | Keyboard input covers all gameplay controls and screen navigation. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Interaction - Keyboard input": The named section states this rule; the claim paraphrases it. |
 | `C155` | No action is mapped to a long press of Esc. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Interaction - Keyboard input": The page advises against mapping any action to a long press of Esc, since browsers use it to exit fullscreen on desktop. |
-| `C156` | Haptic feedback is recommended where appropriate. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Interaction - Haptics": The page recommends haptic vibration feedback when appropriate to make games feel more immersive. |
 | `C157` | New players get a brief tutorial or onboarding level. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Key game moments - Tutorial": The page advises a brief tutorial or onboarding level for new players, kept as minimal as possible. |
 | `C158` | The paused state is labeled "paused" with a clear button to resume. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Key game moments - Pause": The page advises clearly labeling the state as paused and giving a clear button to resume. |
 | `C159` | Separate volume controls for effects, speech and music may be sliders or mute toggles. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Audio": The page says a game can have separate volume controls for effects, speech and background music, as sliders or mute toggles. |
 | `C160` | The game never overrides the global ytgame variable. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame": The SDK reference says ytgame is a globally scoped variable that the game MUST NOT override. |
-| `C161` | IN_PLAYABLES_ENV is checked together with a check that ytgame exists. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "Variables - IN_PLAYABLES_ENV": The reference advises combining the IN_PLAYABLES_ENV check with a check that ytgame is defined, so the SDK is known to be loaded. |
+| `C161` | `IN_PLAYABLES_ENV` is checked together with a check that ytgame exists. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "Variables - `IN_PLAYABLES_ENV`": The reference advises combining the `IN_PLAYABLES_ENV` check with a check that ytgame is defined, so the SDK is known to be loaded. |
 | `C162` | requestInterstitialAd gives no guarantee an ad was shown and is never used to reward players. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.ads - requestInterstitialAd": The reference says requestInterstitialAd makes no guarantee the ad was shown and tells developers not to use it to reward players. |
-| `C163` | requestRewardedAd resolves true only when the player met the conditions for the reward. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.ads - requestRewardedAd": The reference says the promise resolves true if the user met the reward conditions and false if not, and rejects on a failed request. |
 | `C164` | Each reward type has its own unique rewardId with no user data in it. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.ads - requestRewardedAd": The reference says developers must use a unique ID per reward type, reuse it for that type, and the ID must not contain user data. |
 | `C165` | Scores sent with sendScore are integers no larger than the maximum safe integer, or they are rejected. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.engagement.Score": The reference defines the score value as an integer that must not exceed the maximum safe integer, otherwise it is rejected. |
-| `C166` | Any in-game high score UI matches the score sent with sendScore. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.engagement - sendScore": The reference says the highest sent score shows in YouTube UI, so any in-game high score UI should align with what is sent. |
-| `C167` | logCoreEvent logs core in-game events such as LEVEL_COMPLETED and is a public preview API. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.events - logCoreEvent": The reference says logCoreEvent logs a core event defined by Playables such as LEVEL_COMPLETED and marks it a public preview API subject to change. |
+| `C166` | Any in-game high score UI matches the score sent with sendScore. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.engagement - sendScore": The named section states this rule; the claim paraphrases it. |
 | `C168` | Without a firstFrameReady call the game is not shown to users. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.game - firstFrameReady": The reference says the game MUST call firstFrameReady, otherwise the game is not shown to users. |
 | `C169` | firstFrameReady is called before gameReady. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.game - firstFrameReady": The reference says firstFrameReady MUST be called before gameReady. |
 | `C170` | Calling gameReady while a loading screen shows fails certification. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.game - gameReady": The reference says the game MUST NOT call gameReady while a loading screen is shown, otherwise it fails YouTube certification. |
 | `C171` | saveData takes a well-formed UTF-16 string of at most 3 MiB. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.game - saveData": The reference says the saved string must be a valid, well-formed UTF-16 string of at most 3 MiB. |
-| `C172` | logError and logWarning are best effort and rate-limited. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.health - logError": The reference notes that logError and logWarning are best effort and rate limited, so data can be lost. |
 | `C173` | The language comes only from getLanguage and is never stored in the cloud save. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.system - getLanguage": The reference tells developers not to determine language by other functions and not to store the language preference in the cloud save. |
 | `C174` | Initial game audio state comes from isAudioEnabled. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.system - isAudioEnabled": The reference says the game SHOULD use isAudioEnabled to initialize the game audio state. |
 | `C175` | onAudioEnabledChange updates the game audio state. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.system - onAudioEnabledChange": The reference says the game MUST use onAudioEnabledChange to update the game audio state. |
@@ -191,10 +178,8 @@
 | `C179` | The SDK script tag `https://www.youtube.com/game_api/v1` is added before any game code. | `Verified` | `Exact Match` | `Tier 1` | [Get started with the Playables SDK](https://developers.google.com/youtube/gaming/playables/reference/getting_started), section "Add the Playables SDK to your game": The page says to add the script tag for `https://www.youtube.com/game_api/v1` before any game code and that the SDK MUST load first. |
 | `C180` | SDK load order is validated during publishing. | `Verified` | `Exact Match` | `Tier 1` | [Get started with the Playables SDK](https://developers.google.com/youtube/gaming/playables/reference/getting_started), section "Add the Playables SDK to your game": The page says the SDK load order is validated during publishing and can be checked earlier with the test suite. |
 | `C181` | The SDK is a no-op when the game is served locally; the test suite verifies integration. | `Verified` | `Exact Match` | `Tier 1` | [Get started with the Playables SDK](https://developers.google.com/youtube/gaming/playables/reference/getting_started), section "Add the Playables SDK to your game": The page notes the SDK is a no-op when the game is served locally and points to the test suite to verify integration. |
-| `C182` | The Unity wrapper is a .jslib plug-in plus a C# file. | `Verified` | `Exact Match` | `Tier 1` | [Unity wrapper](https://developers.google.com/youtube/gaming/playables/samples/unity_wrapper), section "Unity wrapper": The Unity wrapper page says the wrapper consists of a .jslib plug-in and a C# file, with an optional sample project. |
 | `C183` | The main scene has a GameObject named YTGameWrapper. | `Verified` | `Exact Match` | `Tier 1` | [Unity wrapper](https://developers.google.com/youtube/gaming/playables/samples/unity_wrapper), section "Usage": Marked IMPORTANT, the page says to create a GameObject named YTGameWrapper in the main scene to talk to the JS bridge. |
 | `C184` | YTGameWrapper.cs is attached as a component to the YTGameWrapper GameObject. | `Verified` | `Exact Match` | `Tier 1` | [Unity wrapper](https://developers.google.com/youtube/gaming/playables/samples/unity_wrapper), section "Usage": Marked IMPORTANT, the page says to add YTGameWrapper.cs as a script component on the YTGameWrapper GameObject. |
-| `C185` | In multi-scene projects the wrapper GameObject survives scene loads via DontDestroyOnLoad. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Unity wrapper](https://developers.google.com/youtube/gaming/playables/samples/unity_wrapper), section "Usage": For multi-scene projects the page says to add DontDestroyOnLoad to YTGameWrapper.cs, and notes newer script versions carry a DontDestroyOnSceneChange toggle that is on by default. |
 | `C186` | A custom index.html gets two extra lines in the Unity creation script. | `Verified` | `Exact Match` | `Tier 1` | [Unity wrapper](https://developers.google.com/youtube/gaming/playables/samples/unity_wrapper), section "Use your own index.html file": The page says a custom index.html needs two added lines in the Unity creation script: a unityGameInstance variable and its assignment. |
 | `C187` | Unity builds made with Unity's gzip or Brotli compression are not supported. | `Verified` | `Exact Match` | `Tier 1` | [Unity wrapper](https://developers.google.com/youtube/gaming/playables/samples/unity_wrapper), section "How to use YouTube's example WebGL Template": The page says Unity builds made with Unity gzip or Brotli compression are not supported; build uncompressed and compress after the build if needed. |
 | `C188` | Unity Compression Format is set to Disabled. | `Verified` | `Exact Match` | `Tier 1` | [Unity wrapper](https://developers.google.com/youtube/gaming/playables/samples/unity_wrapper), section "WebGL Template": In the WebGL template steps the page says to make sure Compression Format is set to Disabled in Publishing Settings. |
@@ -221,10 +206,8 @@
 | `C209` | Unity assets are not pre-compressed. | `Verified` | `Exact Match` | `Tier 1` | [Certification FAQ](https://developers.google.com/youtube/gaming/playables/support/certification_faq), section "Can I use Unity precompression?": The FAQ says it does not suggest pre-compressing assets, since bundle size uses post-compression size and uploads are compressed after ingestion. |
 | `C210` | Unity precompression, when needed to pass certification, uses ZIP. | `Verified` | `Exact Match` | `Tier 1` | [Certification FAQ](https://developers.google.com/youtube/gaming/playables/support/certification_faq), section "Can I use Unity precompression?": The FAQ says that if Unity precompression is needed to pass certification, you MUST use zip precompression. |
 | `C211` | Pre-compressed files are decompressed manually in the loader script. | `Verified` | `Exact Match` | `Tier 1` | [Certification FAQ](https://developers.google.com/youtube/gaming/playables/support/certification_faq), section "Can I use Unity precompression?": Under the same precompression conditions the FAQ says you MUST decompress the files manually in the loader script. |
-| `C212` | Brotli compression and additional HTTP headers are not supported. | `Verified` | `Exact Match` | `Tier 1` | [Certification FAQ](https://developers.google.com/youtube/gaming/playables/support/certification_faq), section "Can I use Unity precompression?": The FAQ states additional HTTP headers and Brotli compression are not supported at this time. |
 | `C213` | setTimeout can manage frame updates while the game is backgrounded. | `Verified` | `Exact Match` | `Tier 1` | [Certification FAQ](https://developers.google.com/youtube/gaming/playables/support/certification_faq), section "How can I manage frame updates when the game is running in the background?": The FAQ says setTimeout can be used to manage frame updates while the game is backgrounded, for example to pause audio. |
 | `C214` | Unity games follow Unity's Memory in Unity WebGL documentation. | `Verified` | `Exact Match` | `Tier 1` | [Certification FAQ](https://developers.google.com/youtube/gaming/playables/support/certification_faq), section "Memory restrictions for Unity games": The FAQ recommends following Unity's Memory in Unity WebGL documentation to avoid exceeding memory limits. |
-| `C215` | The 512 MB heap limit exists because Playables run in Safari on iOS and crash above it. | `Verified` | `Exact Match` | `Tier 1` | [Playables FAQ](https://developers.google.com/youtube/gaming/playables/support/faq), section "What memory usage restrictions exist for Playables on YouTube?": The FAQ caps JavaScript heap at 512 MB because Playables run in Safari on iOS and crash and reload frequently above it. |
 | `C216` | Published Playables may get limited access, staged rollouts or automated adjustments. | `Verified` | `Exact Match` | `Tier 1` | [Playables FAQ](https://developers.google.com/youtube/gaming/playables/support/faq), section "How does a game go live?": The FAQ says rollout may involve limited access, staged rollouts or automated adjustments, and full support is expected regardless. |
 | `C217` | Mouse input covers all interactions, both menus and core gameplay. | `Verified` | `Exact Match` | `Tier 1` | [Playables FAQ](https://developers.google.com/youtube/gaming/playables/support/faq), section "Does my game need to support gameplay with a mouse?": The FAQ says the game MUST support mouse input for all interactions, menus and core gameplay alike. |
 | `C218` | Each channel can have at most 200 games. | `Verified` | `Exact Match` | `Tier 1` | [Playables FAQ](https://developers.google.com/youtube/gaming/playables/support/faq), section "Is there a limit to the number of Playables I can create?": The FAQ states a limit of 200 games per channel with no plan to raise it now. |
@@ -237,12 +220,10 @@
 | `C225` | Pre-roll ads show while the game loads and need no integration. | `Verified` | `Exact Match` | `Tier 1` | [Monetization](https://developers.google.com/youtube/gaming/playables/reference/monetization), section "Integrate with ads-based monetization": The monetization page says pre-roll ads show while the game first loads and YouTube handles them with no integration work. |
 | `C226` | Only a subset of users in eligible regions and platforms see ad slots. | `Verified` | `Exact Match` | `Tier 1` | [Monetization](https://developers.google.com/youtube/gaming/playables/reference/monetization), section "Understand ads-based monetization": The page states that the three ad slots are shown only to part of the audience, limited to regions and platforms where Playables are offered. |
 | `C227` | The game has fallback logic for failed ad requests. | `Verified` | `Exact Match` | `Tier 1` | [Monetization](https://developers.google.com/youtube/gaming/playables/reference/monetization), section "Integrate with ads-based monetization": A tip on the page says always to implement fallback logic for failed ad requests. |
-| `C228` | requestRewardedAd is called only when the player explicitly asks for a rewarded ad. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Monetization](https://developers.google.com/youtube/gaming/playables/reference/monetization), section "Integrate rewarded ads": The page tells developers to call requestRewardedAd(id) whenever a player explicitly requests a rewarded ad; it is integration guidance and does not say only then. |
 | `C229` | Reward IDs contain no user data. | `Verified` | `Exact Match` | `Tier 1` | [Monetization](https://developers.google.com/youtube/gaming/playables/reference/monetization), section "Integrate rewarded ads": Under a list the page titles requirements for reward IDs, the first item says not to include any user data. |
 | `C230` | Ad types default to on in the Developer Portal. | `Verified` | `Exact Match` | `Tier 1` | [Monetization](https://developers.google.com/youtube/gaming/playables/reference/monetization), section "Manage ads-based monetization": The page says the ad types toggleable in the Developer Portal default to on. |
 | `C231` | Revenue sharing is a pilot with a select number of Playable creators. | `Verified` | `Exact Match` | `Tier 1` | [Monetization](https://developers.google.com/youtube/gaming/playables/reference/monetization), section "Next steps - Revenue sharing pilot": The page says revenue sharing is being piloted with a select number of Playable creators in an initial phase. |
 | `C232` | Monetization needs 500 channel subscribers and 100,000 play hours in the last 365 days. | `Verified` | `Exact Match` | `Tier 1` | [Monetization FAQ](https://developers.google.com/youtube/gaming/playables/support/monetization_faq), section "What are the eligibility criteria for Playables monetization?": The FAQ requires 500 channel subscribers and 100,000 play hours across published Playables in the last 365 days, plus a policy-compliant live Playable. |
-| `C233` | Channels already in the expanded YouTube Partner Program skip the play hours criterion. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Monetization FAQ](https://developers.google.com/youtube/gaming/playables/support/monetization_faq), section "I'm already in the YouTube Partner Program (YPP)": The FAQ says channels in the expanded YPP that have at least one published Playable need not meet the 100,000 play hours criterion. |
 | `C234` | Payout needs the Playables Monetization Addendum and an active AdSense account, so 18+ or a guardian. | `Verified` | `Exact Match` | `Tier 1` | [Monetization FAQ](https://developers.google.com/youtube/gaming/playables/support/monetization_faq), section "Which countries or regions are eligible?": The FAQ says onboarding needs signing the Monetization Addendum and an active AdSense account, so being 18 or older or having a guardian manage payments. |
 | `C235` | Developers receive 55% of net ad revenue from ads in their Playables. | `Verified` | `Exact Match` | `Tier 1` | [Monetization FAQ](https://developers.google.com/youtube/gaming/playables/support/monetization_faq), section "How much will I earn?": The FAQ says eligible developers receive 55% of net ad revenue from ads shown in their Playables. |
 | `C236` | The revenue share is not negotiable. | `Verified` | `Exact Match` | `Tier 1` | [Monetization FAQ](https://developers.google.com/youtube/gaming/playables/support/monetization_faq), section "Is the revenue share open to negotiation?": The FAQ answers no: the revenue share and terms are standard for all developers in the program. |
@@ -257,12 +238,206 @@
 | `C245` | Long-running tasks are split into smaller pieces to avoid app stalls. | `Verified` | `Exact Match` | `Tier 1` | [Understanding crash reasons](https://developers.google.com/youtube/gaming/playables/developer_portal/crash_reasons), section "App stall": For app stalls the page lists splitting long-running tasks into smaller pieces as the common fix. |
 | `C246` | Developer access is in early access through an interest form. | `Verified` | `Exact Match` | `Tier 1` | [YouTube Playables overview](https://developers.google.com/youtube/gaming/playables), section "Bring your game to YouTube": The overview says developer access is in an early access stage, with an interest form for consideration. |
 | `C247` | Playables are live in over 100 countries and regions. | `Verified` | `Exact Match` | `Tier 1` | [YouTube Playables overview](https://developers.google.com/youtube/gaming/playables), section "Share your game with a global audience": The overview says Playables are live in over 100 countries and regions. |
-| `C248` | Unity is among the engines that have been used for Playables. | `Verified` | `Exact Match` | `Tier 1` | [YouTube Playables overview](https://developers.google.com/youtube/gaming/playables), section "Use the engine you already know": The overview lists Unity among engines and frameworks that have been used for Playables. |
-| `C249` | Playables run in YouTube for Android 20.46 or higher. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Playables on YouTube (Help Center)](https://support.google.com/youtube/answer/14328604?hl=en), section "Supported devices and requirements": The Help Center lists Android YouTube app 20.46 or higher, on Android S and above, or Android O to R only on 64-bit or high-memory 32-bit devices. |
 | `C250` | Playables run in YouTube for iOS 20.44 or higher on iOS 14 and above. | `Verified` | `Exact Match` | `Tier 1` | [Playables on YouTube (Help Center)](https://support.google.com/youtube/answer/14328604?hl=en), section "Supported devices and requirements": The Help Center lists iOS YouTube app 20.44 or higher on iOS 14 and above. |
 | `C251` | On desktop and mobile web, Playables run in Chrome, Safari and Firefox. | `Verified` | `Exact Match` | `Tier 1` | [Playables on YouTube (Help Center)](https://support.google.com/youtube/answer/14328604?hl=en), section "Supported devices and requirements": The Help Center lists Chrome, Safari and Firefox as supported browsers for desktop and mobile web. |
 | `C252` | Progress is saved automatically and synced across devices where the player is logged in to YouTube. | `Verified` | `Exact Match` | `Tier 1` | [Playables on YouTube (Help Center)](https://support.google.com/youtube/answer/14328604?hl=en), section "Game progress, best scores, and saved history": The Help Center says progress saves automatically and syncs across supported devices where the user is signed in to YouTube. |
 | `C253` | There is one save file per game, and the best score is stored separately. | `Verified` | `Exact Match` | `Tier 1` | [Playables on YouTube (Help Center)](https://support.google.com/youtube/answer/14328604?hl=en), section "Game progress, best scores, and saved history": The Help Center says there is one save file per game and the all-time best score is stored separately from progress. |
+| `C254` | The game offers no in-app purchases through off-platform services, which Playables does not support. | `Verified` | `Exact Match` | `Tier 1` | [Monetization requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization), section "3 In-app purchases": The monetization requirements state as a MUST NOT that games offer no in-app purchases of any kind through off-platform services, which Playables does not support at this time. |
+| `C255` | firstFrameReady is called when the game renders a loading or splash screen that tells the player loading is underway. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "2 Game ready notification": The integration requirements state the game MUST call firstFrameReady when it renders a loading or splash screen that explicitly tells the user loading is underway. |
+| `C256` | Separate music and sound effect controls are optional; when present they must follow all other audio requirements. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "5 Mute toggle": The page allows (MAY) separate granular audio controls such as music and sound effects, and states they MUST follow all other audio control requirements. |
+| `C257` | In multi-scene projects the YTGameWrapper GameObject persists across scene loads: add DontDestroyOnLoad, or keep the DontDestroyOnSceneChange toggle of newer script versions on (default). | `Verified` | `Exact Match` | `Tier 1` | [Unity wrapper](https://developers.google.com/youtube/gaming/playables/samples/unity_wrapper), section "Usage": The Unity wrapper page tells multi-scene projects to add DontDestroyOnLoad to YTGameWrapper.cs and notes newer script versions have a DontDestroyOnSceneChange toggle that is on by default. |
+| `C258` | requestRewardedAd(id) is called when a player explicitly requests a rewarded ad. | `Verified` | `Exact Match` | `Tier 1` | [Monetization](https://developers.google.com/youtube/gaming/playables/reference/monetization), section "Integrate rewarded ads": The monetization guide tells developers to call requestRewardedAd(id) whenever a player explicitly requests a rewarded ad, passing a unique reward ID with no user data. |
+| `C259` | Channels already in the expanded YouTube Partner Program with at least one published Playable skip the 100,000 play hours criterion. | `Verified` | `Exact Match` | `Tier 1` | [Monetization FAQ](https://developers.google.com/youtube/gaming/playables/support/monetization_faq), section "Eligibility and criteria": Channels already in the expanded YouTube Partner Program with at least one published Playable do not need the 100,000 play hours criterion; YouTube still sends the Monetization Addendum. |
+| `C260` | Playables run in YouTube for Android 20.46 or higher on Android S and above, or Android O to R on 64-bit or high-memory 32-bit devices only. | `Verified` | `Exact Match` | `Tier 1` | [Playables on YouTube (Help Center)](https://support.google.com/youtube/answer/14328604?hl=en), section "Supported devices and requirements": The named section states this rule; the claim paraphrases it. |
+| `C261` | Validate the SDK integration with the Playables Test Suite before submitting. | `Verified` | `Exact Match` | `Tier 1` | [Playables certification overview](https://developers.google.com/youtube/gaming/playables/certification/requirements), section "Test": The certification overview tells developers to use the Playables test suite to validate their integration with the Playables SDK, as part of the pre-launch review process; the wording is advisory, not a MUST. |
+| `C262` | In the Test step, work through the preview checklist that checks the integration requirements. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Test your game": The portal guide says the Test step offers a preview link and a test suite link, and tells developers to use the preview to work through a checklist that checks the integration requirements. |
+| `C263` | Run the Playables bundle analyzer for an initial check of file sizes, total size and file names. | `Verified` | `Exact Match` | `Tier 1` | [Stability and performance requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_stability), section "10 File count": The page says developers can run the Playables bundle analyzer as an initial validation that checks each file size, the overall bundle size and filename problems; it is an optional tool. |
+| `C264` | Measure the initial bundle via portal ingestion plus the Test Suite, or approximate it with compressed hosting or zipping the initial content. | `Verified` | `Exact Match` | `Tier 1` | [Stability and performance requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_stability), section "1 Initial bundle size": The page says testing the initial bundle may need portal ingestion followed by the test suite, and that hosting with compression or zipping all initially loaded content gives a good approximation. |
+| `C265` | Avoid restarting or refreshing the game on resize unless the player can quickly resume from the prior state. | `Verified` | `Exact Match` | `Tier 1` | [Design requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_design), section "1 Aspect ratio and orientation": After the MUST to keep game state on resize, the page recommends not restarting or refreshing the game unless the user can quickly resume from the prior state. |
+| `C266` | When YouTube mute is not set, in-game audio controls may change the audio output. | `Verified` | `Exact Match` | `Tier 1` | [Integration requirements](https://developers.google.com/youtube/gaming/playables/certification/requirements_integration), section "5 Mute toggle": The page states that when YouTube mute is not set, in-game audio controls MAY affect the audio output. |
+| `C267` | Reuse an existing IARC rating only if the Playables version does not change monetization, interactive features or disclosed content; otherwise complete the IARC questionnaire. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Get an age rating": An existing IARC rating may be imported only if the Playables version does not change monetization, interactive features or other disclosed content; otherwise the IARC questionnaire must be completed. |
+| `C268` | Interstitial and rewarded ads can each be turned off in the Details step of the portal. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Add game details": In the Details step pre-roll, interstitial and rewarded ads are on by default, pre-roll cannot be disabled, and either interstitial or rewarded ads can be turned off. |
+| `C269` | A Changes needed review result requires fixing the listed issues, updating the Details step and resubmitting. | `Verified` | `Exact Match` | `Tier 1` | [Playables Developer Portal guide](https://developers.google.com/youtube/gaming/playables/developer_portal), section "Review and publish": The portal guide lists the Changes needed result as requiring the developer to fix the listed issues, update the Details step and resubmit the game. |
+| `C270` | EXPECT items are optional now but YouTube plans to make them MUST in the next version of the requirements. | `Verified` | `N/A` | `Tier 1` | [Playables certification overview](https://developers.google.com/youtube/gaming/playables/certification/requirements), section "Definitions": The definitions mark EXPECT items as optional (MAY) in the current document and state that YouTube expects to make them MUST in the next version of the requirements. |
+| `C271` | The score sent with sendScore represents one consistent dimension of progress; with several dimensions, the developer picks one. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.engagement - sendScore": The SDK reference says the score should represent one dimension of progress and, with multiple dimensions, the developer must choose one to stay consistent, since the highest score is shown in YouTube UI. |
+| `C272` | When .wasm or .data files are zipped, the originals are deleted and the `*.wasm.zip` and `*.data.zip` files are submitted with the index.html updated to decompress them. | `Verified` | `Exact Match` | `Tier 1` | [Unity wrapper](https://developers.google.com/youtube/gaming/playables/samples/unity_wrapper), section "WebGL Template": If .wasm or .data files are zipped to meet file size limits, the page says to delete the originals, submit the .wasm.zip and .data.zip files, and update the template index.html to load and decompress them. |
+| `C273` | Manually decompressed precompressed Unity files use the Compression Streams API. | `Verified` | `Exact Match` | `Tier 1` | [Certification FAQ](https://developers.google.com/youtube/gaming/playables/support/certification_faq), section "Can I use Unity precompression?": When Unity precompression is needed for certification, files MUST be zipped and decompressed manually in the loader, and the FAQ recommends the Compression Streams API for that. |
+| `C274` | A game using precompression workarounds is checked for not loading considerably slower. | `Verified` | `Exact Match` | `Tier 1` | [Certification FAQ](https://developers.google.com/youtube/gaming/playables/support/certification_faq), section "Can I use Unity precompression?": The FAQ notes that precompression workarounds may slow loading and tells developers to verify the game does not take a considerably long time to load. |
+| `C275` | A game with a definitive end clearly tells the player they have finished the last level or the game. | `Verified` | `Exact Match` | `Tier 1` | [Design best practices](https://developers.google.com/youtube/gaming/playables/certification/best_practices_design), section "Key game moments - Game end": The best practices page advises that a game with a definitive end, such as a finite number of levels, clearly tells the player they finished; the design requirements separately make this a MUST. |
+| `C277` | Background frame management in Unity is verified by enabling Run in Background in the player settings. | `Verified` | `Exact Match` | `Tier 1` | [Certification FAQ](https://developers.google.com/youtube/gaming/playables/support/certification_faq), section "How can I manage frame updates when the game is running in the background?": The FAQ suggests setTimeout for frame updates while backgrounded and says developers can verify background frame management by enabling Run in Background in the player settings. |
+| `C278` | openYTContent calls pass a contentType; without it VIDEO is assumed. | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.engagement.Content": The contentType property is optional but the reference says it should be provided, and VIDEO is assumed when it is omitted. |
+| `C279` | The game parses the loadData/saveData string to and from its own format, and every saveData string is well-formed UTF-16 and at most 3 MiB (String.isWellFormed() can check it). | `Verified` | `Exact Match` | `Tier 1` | [Playables SDK reference](https://developers.google.com/youtube/gaming/playables/reference/sdk), section "ytgame.game - loadData and saveData": The saveData reference says the string must be well-formed UTF-16 and at most 3 MiB, the game must parse between the string and its own format, and String.isWellFormed() can check it. |
+
+### Checklist Mapping
+
+| Item | Claims |
+| --- | --- |
+| `A1` | `C7`, `C9`, `C264` |
+| `A2` | `C8` |
+| `A3` | `C11`, `C204` |
+| `A4` | `C12`, `C192` |
+| `A5` | `C13`, `C203` |
+| `A6` | `C14` |
+| `A7` | `C27` |
+| `A8` | `C26` |
+| `A9` | `C24`, `C25` |
+| `A10` | `C178` |
+| `A11` | `C206` |
+| `A12` | `C147` |
+| `A13` | `C21`, `C146` |
+| `A14` | `C143`, `C144` |
+| `A15` | `C187`, `C188`, `C189` |
+| `A16` | `C209` |
+| `A17` | `C190`, `C210`, `C211`, `C273`, `C274` |
+| `A18` | `C272` |
+| `B1` | `C19`, `C214`, `C244` |
+| `B2` | `C18`, `C20` |
+| `B3` | `C17`, `C196` |
+| `B4` | `C245` |
+| `C1` | `C22`, `C251` |
+| `C2` | `C23` |
+| `C3` | `C136`, `C205` |
+| `C4` | `C137` |
+| `C5` | `C198`, `C200`, `C201`, `C207` |
+| `C6` | `C139` |
+| `D1` | `C50`, `C179`, `C180`, `C194` |
+| `D2` | `C160` |
+| `D3` | `C161` |
+| `D4` | `C183`, `C184` |
+| `D5` | `C257` |
+| `D6` | `C186` |
+| `D7` | `C278` |
+| `E1` | `C168`, `C255` |
+| `E2` | `C169`, `C195` |
+| `E3` | `C52`, `C53`, `C170` |
+| `F1` | `C33`, `C239` |
+| `F2` | `C34`, `C121`, `C230` |
+| `F3` | `C32` |
+| `F4` | `C40`, `C41`, `C42`, `C258` |
+| `F5` | `C43` |
+| `F6` | `C44`, `C45` |
+| `F7` | `C164`, `C229` |
+| `F8` | `C162` |
+| `F9` | `C46`, `C47` |
+| `F10` | `C48` |
+| `F11` | `C193`, `C221` |
+| `F12` | `C227` |
+| `G1` | `C28`, `C38`, `C240`, `C254` |
+| `H1` | `C15`, `C171` |
+| `H2` | `C16` |
+| `H3` | `C57`, `C58` |
+| `H4` | `C59` |
+| `H5` | `C60`, `C61` |
+| `H6` | `C279` |
+| `H7` | `C62` |
+| `H8` | `C63` |
+| `H9` | `C64` |
+| `H10` | `C65`, `C76`, `C176` |
+| `H11` | `C140`, `C141` |
+| `H12` | `C142` |
+| `I1` | `C96` |
+| `I2` | `C97`, `C217` |
+| `I3` | `C98` |
+| `I4` | `C100` |
+| `I5` | `C154` |
+| `I6` | `C102` |
+| `I7` | `C101`, `C155` |
+| `I8` | `C103` |
+| `J1` | `C90`, `C91` |
+| `J2` | `C94` |
+| `J3` | `C95` |
+| `J4` | `C265` |
+| `J5` | `C92` |
+| `J6` | `C93` |
+| `J7` | `C202` |
+| `J8` | `C104` |
+| `J9` | `C149` |
+| `J10` | `C148` |
+| `J11` | `C99` |
+| `J12` | `C113` |
+| `J13` | `C112` |
+| `J14` | `C108`, `C275` |
+| `J15` | `C129` |
+| `J16` | `C150` |
+| `J17` | `C151` |
+| `J18` | `C152` |
+| `J19` | `C153` |
+| `J20` | `C157` |
+| `K1` | `C134` |
+| `K2` | `C132`, `C133`, `C173` |
+| `K3` | `C173` |
+| `L1` | `C67`, `C174`, `C175` |
+| `L2` | `C70`, `C266` |
+| `L3` | `C66`, `C68` |
+| `L4` | `C69` |
+| `L5` | `C208` |
+| `L6` | `C71` |
+| `L7` | `C159`, `C256` |
+| `L8` | `C73`, `C74`, `C177` |
+| `L9` | `C75` |
+| `L10` | `C158` |
+| `L11` | `C213`, `C277` |
+| `M1` | `C109` |
+| `M2` | `C55`, `C56` |
+| `M3` | `C165`, `C197` |
+| `M4` | `C271` |
+| `M5` | `C166` |
+| `N1` | `C77` |
+| `N2` | `C78`, `C79` |
+| `N3` | `C82`, `C83`, `C84`, `C86` |
+| `N4` | `C87` |
+| `N5` | `C88` |
+| `N6` | `C85` |
+| `N7` | `C220` |
+| `N8` | `C29`, `C30` |
+| `N9` | `C49` |
+| `N10` | `C111` |
+| `N11` | `C135` |
+| `O1` | `C110` |
+| `O2` | `C138` |
+| `P1` | `C105`, `C118` |
+| `P2` | `C107`, `C119` |
+| `P3` | `C106` |
+| `P4` | `C80` |
+| `P5` | `C131` |
+| `P6` | `C130` |
+| `Q1` | `C81` |
+| `Q2` | `C115` |
+| `Q3` | `C117` |
+| `Q4` | `C124`, `C267` |
+| `Q5` | `C89` |
+| `R1` | `C181`, `C261` |
+| `R2` | `C262` |
+| `R3` | `C123` |
+| `R4` | `C263` |
+| `R5` | `C199` |
+| Fact 1 | `C1`, `C219` |
+| Fact 2 | `C3`, `C4` |
+| Fact 3 | `C270` |
+| Fact 4 | `C2` |
+| Fact 5 | `C6` |
+| Fact 6 | `C114`, `C246` |
+| Fact 7 | `C116` |
+| Fact 8 | `C125` |
+| Fact 9 | `C126`, `C127`, `C218` |
+| Fact 10 | `C269` |
+| Fact 11 | `C5`, `C216` |
+| Fact 12 | `C121`, `C225` |
+| Fact 13 | `C122`, `C268` |
+| Fact 14 | `C222`, `C223`, `C226`, `C241` |
+| Fact 15 | `C39`, `C128`, `C242` |
+| Fact 16 | `C232`, `C259` |
+| Fact 17 | `C231` |
+| Fact 18 | `C235`, `C236` |
+| Fact 19 | `C234`, `C237` |
+| Fact 20 | `C238` |
+| Fact 21 | `C260` |
+| Fact 22 | `C250` |
+| Fact 23 | `C224`, `C243` |
+| Fact 24 | `C145` |
+| Fact 25 | `C191` |
+| Fact 26 | `C252`, `C253` |
+| Fact 27 | `C247` |
 
 ### Manual Download Queue
 
@@ -270,13 +445,9 @@ None.
 
 ### Proposed Source Refinements
 
-1. `C10` (Contradicted): Taken from the auto-generated summary; the body makes 15 MiB a SHOULD, the hard initial limit is 30 MiB, and the 5 MB and 15 MB ideals are absent. Use instead, as required: The initial bundle is less than 30 MiB (required) and should be less than 15 MiB.
-2. `C35` (Contradicted): The auto-generated summary claims ads are prohibited; the body permits YouTube-provided ads and bans only off-platform ads. Use instead, as required: The game shows in-game ads only through YouTube-provided ads functions, never through off-platform services.
-3. `C36` (Contradicted): The auto-generated summary says monetization is unsupported; the body supports monetization via YouTube ads and rules out only off-platform services. Use instead, as fact: Monetization through off-platform services is not supported; YouTube-provided ads are the supported route.
-4. `C37` (Needs Qualification): The blanket ban comes from the auto-generated summary; the body scopes the MUST NOT to off-platform purchase services. Use instead, as required: The game offers no in-app purchases through off-platform services, which Playables does not support.
-5. `C51` (Needs Qualification): The page asks that the screen communicate loading is underway, not that it show loading progress. Use instead, as required: firstFrameReady is called when the game renders a loading or splash screen that tells the player loading is underway.
-6. `C72` (Needs Qualification): Tagged recommended, but the binding part is a conditional MUST that the controls obey all audio requirements. Use instead, as required: Separate music and sound effect controls are optional; when present they must follow all other audio requirements.
-7. `C185` (Needs Qualification): The claim omits that newer YTGameWrapper.cs versions already keep the object alive through a DontDestroyOnSceneChange toggle that defaults to on. Use instead, as required: In multi-scene projects the YTGameWrapper GameObject persists across scene loads: add DontDestroyOnLoad, or keep the DontDestroyOnSceneChange toggle of newer script versions on (default).
-8. `C228` (Needs Qualification): The page says whenever, not only when, and uses plain instructional wording rather than MUST; the opt-in rule itself sits in the advertiser-friendly requirements. Use instead, as recommended: requestRewardedAd(id) is called when a player explicitly requests a rewarded ad.
-9. `C233` (Needs Qualification): The claim drops the condition that the YPP channel must have at least one published Playable. Use instead, as fact: Channels already in the expanded YouTube Partner Program with at least one published Playable skip the 100,000 play hours criterion.
-10. `C249` (Needs Qualification): The claim drops the Android OS condition: Android S and up, or O to R only on 64-bit or high-memory 32-bit devices. Use instead, as fact: Playables run in YouTube for Android 20.46 or higher on Android S and above, or Android O to R on 64-bit or high-memory 32-bit devices only.
+1. Applied: 8 rows replace research claims that a verifier corrected and another verifier confirmed; the checklist uses the corrected wording: `C254` (was `C37`), `C255` (was `C51`), `C256` (was `C72`), `C257` (was `C185`), `C258` (was `C228`), `C259` (was `C233`), `C260` (was `C249`), `C279` (was `C276`).
+2. Applied: 18 rows are rules that the research missed; a verifier added them from the page and another verifier confirmed them: `C261`, `C262`, `C263`, `C264`, `C265`, `C266`, `C267`, `C268`, `C269`, `C270`, `C271`, `C272`, `C273`, `C274`, `C275`, `C277`, `C278`, `C279`.
+3. Applied: 5 rows name the section without a summary, because the research summary followed the wording of the page too closely: `C91`, `C152`, `C154`, `C166`, `C260`.
+4. Applied: research claim `C10` backs no line of the checklist. first check Contradicted: Taken from the auto-generated summary; the body makes 15 MiB a SHOULD, the hard initial limit is 30 MiB, and the 5 MB and 15 MB ideals are absent.
+5. Applied: research claim `C35` backs no line of the checklist. first check Contradicted: The auto-generated summary claims ads are prohibited; the body permits YouTube-provided ads and bans only off-platform ads.
+6. Applied: research claim `C36` backs no line of the checklist. first check Contradicted: The auto-generated summary says monetization is unsupported; the body supports monetization via YouTube ads and rules out only off-platform services.

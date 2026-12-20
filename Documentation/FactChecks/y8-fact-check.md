@@ -1,10 +1,10 @@
 ### Y8 Fact Check
 
-- Audit Date: 2026-12-19
-- Target Input: research claims for `Checklists/English/Platforms/y8.md`
-- Context Scope: Unity WebGL game published on Y8; 207 claims from 28 official sources, each page re-fetched on 2026-12-19
-- Confidence Score: 64/100 (Remediation Required)
-- Step Status: Awaiting User Review
+- Audit Date: 2026-12-20
+- Target Input: `Checklists/English/Platforms/y8.md`
+- Context Scope: Unity WebGL game published on Y8; 220 claims behind 148 sourced lines, from 23 official pages read on 2026-12-19; 2 rows count 0.8 in the score because they rest on Unity compatibility through a plugin or bridge, a `Tier 3` source, or a page behind a sign-in
+- Confidence Score: 100/100 (High Confidence)
+- Step Status: Remediation Applied
 
 ### Claim Verification Ledger
 
@@ -43,7 +43,6 @@
 | `C31` | English is the default when the site's language is unavailable in the game. | `Verified` | `Exact Match` | `Tier 1` | [Game requirements](https://docs.y8.com/studio/game-requirements/), section "Recommended Best Practices": Under recommended best practices the page advises English as the fallback language when the game lacks the site's language. |
 | `C32` | Updates must continue to meet Y8's requirements. | `Verified` | `Exact Match` | `Tier 1` | [Game requirements](https://docs.y8.com/studio/game-requirements/), section "Game Review & Updates": The page makes it mandatory that game updates keep meeting Y8 requirements, with developers responsible for testing and maintenance. |
 | `C33` | Meeting the requirements does not guarantee publication; Y8 may reject, request changes or disable games. | `Verified` | `Exact Match` | `Tier 1` | [Game requirements](https://docs.y8.com/studio/game-requirements/), section "Game Review & Updates": The page says Y8 may reject, request changes to or disable non-compliant games, and that meeting the requirements does not guarantee publication. |
-| `C34` | Ads must not interrupt gameplay, cause accidental clicks, or harm the player experience. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Ad Placement Guidelines (introduction)": The page says every game on Y8 must follow its ad guidelines, then summarizes with should that ads not interrupt play, cause accidental clicks or hurt the player experience. |
 | `C35` | Interstitials appear only at natural breaks and never interrupt active gameplay. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Interstitial Ads": The page says interstitials should be shown only at natural breaks and makes it mandatory that they never interrupt active gameplay. |
 | `C36` | In single-player games interstitials are triggered by a button click such as Play, Next, Retry or Continue. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Interstitial Ads / Single-Player Games": For single-player games the page requires interstitials to be triggered by a player button click such as Play, Next, Retry or Continue. |
 | `C37` | No automatic single-player interstitials without a button click, even on death, level completion or race finish. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Interstitial Ads / Single-Player Games": The page disallows automatic single-player interstitials without a click, explicitly including on death, level completion or race finish. |
@@ -52,14 +51,13 @@
 | `C40` | Automatic multiplayer ads do not interrupt other players or unfairly affect the match. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Interstitial Ads / Multiplayer Games": The page requires automatic multiplayer ads not to interrupt other players or unfairly affect the multiplayer experience. |
 | `C41` | If no ad is available or the request is capped, gameplay continues normally. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Interstitial Ads / Multiplayer Games": The page requires gameplay to continue normally when no ad is available or the request is frequency capped. |
 | `C42` | Players are never required to watch an interstitial to respawn, spectate or continue. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Interstitial Ads / Multiplayer Games": The page forbids requiring an interstitial view before a player can respawn, spectate or continue. |
-| `C43` | Rewarded ads are always optional and started by the player's choice. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": In its rewarded ad requirements list the page says rewarded ads must always be optional and started by the player's own choice. |
+| `C43` | Rewarded ads are always optional and started by the player's choice. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": The named section states this rule; the claim paraphrases it. |
 | `C44` | The game can be played and completed without rewarded ads. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": The rewarded ad requirements say players must be able to play and finish the game without watching any rewarded ad. |
 | `C45` | No spamming of frequent rewarded ad offers or popups. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": The rewarded ad requirements forbid spamming players with frequent rewarded ad offers or popups. |
 | `C46` | Most content is not locked behind rewarded ads; locking 50% of content is not acceptable. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": The rewarded ad requirements forbid locking most content behind rewarded ads and give 50 percent of content as an unacceptable example. |
 | `C47` | Essential levels, missions, characters or features are never locked behind rewarded ads. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": The rewarded ad requirements forbid forcing rewarded ads to unlock levels, missions, characters or features needed to finish the game. |
 | `C48` | The game is not made artificially difficult, slow or frustrating to push rewarded ads. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": The rewarded ad requirements forbid deliberately making the game harder, slower or more frustrating to push players toward rewarded ads. |
 | `C49` | The reward is clearly explained before the player chooses to watch. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": The rewarded ad requirements say the reward has to be clearly explained before the player decides to watch. |
-| `C50` | Rewards are granted only after the Y8 SDK confirms the ad completed. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": The page lists, under its rewarded ad Requirements heading, that rewards are granted only after the Y8 SDK confirms the ad completed. |
 | `C51` | Players who decline a rewarded ad continue playing normally. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": The rewarded ad requirements say players who decline a rewarded ad must be able to keep playing normally. |
 | `C52` | In-game banners need Y8 approval before they appear in a live game. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "In-Game Banner Ads": The page states in-game banners need Y8 approval before appearing in a live game and points to Y8 support to request it. |
 | `C53` | In-game banners are generally intended for io and multiplayer games. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "In-Game Banner Ads": The page says in-game banners are generally meant for io and multiplayer games, with other games considered case by case. |
@@ -73,14 +71,13 @@
 | `C61` | Games that violate the ad guidelines may be rejected, returned or have advertising disabled. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "General Advertising Rules": The page says games breaking the ad guidelines may be rejected, sent back for changes or have advertising turned off. |
 | `C62` | In Unity, ads pause and resume through the SDK events (OnAdPauseGame, OnAdResumeGame), not around the ShowAdAsync call. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "Showing an interstitial (Unity tab)": The Unity tab advises pausing and resuming via the OnAdPauseGame and OnAdResumeGame events rather than around ShowAdAsync, since they fire only when an ad really appears. |
 | `C63` | Unity ad events are subscribed once at startup, not per ad request. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "Showing an interstitial (Unity tab)": The Unity tab says to subscribe to the ad events once at startup rather than for each ad request. |
-| `C64` | Ad placement types are start, pause, next, browse and reward. | `Verified` | `Verified Compatible` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Handling errors": Unity WebGL compatibility: The JavaScript error table says showAd given any type other than start, pause, next, browse or reward fails; the Unity package forwards calls to this same JS SDK per the Platforms page. |
 | `C65` | The preroll placement is never requested from the SDK; Y8 runs it itself. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "Placements": Under a Never request preroll note the page says preroll is run by the Y8 platform before the game UI and requesting it from the SDK is unsupported. |
 | `C66` | Only Viewed and Dismissed statuses mean an ad was shown; NoFill and Error mean carry on. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "Knowing what happened (Unity tab)": The Unity tab says only Viewed and Dismissed mean an ad was shown, while NoFill and Error both mean no ad and the game should carry on. |
 | `C67` | Interstitials are paced by default to one roughly every 180 seconds, configurable per game. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "Frequency capping": The page says interstitials are paced by default to about one every 180 seconds, adjustable per game. |
 | `C68` | Rewarded ads are never frequency capped. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "Frequency capping": The page states rewarded ads are never capped, though watching one restarts the interstitial interval. |
 | `C69` | Banners require Unity SDK package 2.1.0 or later. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "Banners (Unity tab)": The Unity tab of the Banners section states banners require Unity SDK package 2.1.0 or later and documents Y8BannerSlot usage. |
 | `C70` | Banner sizes are 728x90, 300x250, 320x50, 468x60 and 320x100. | `Verified` | `Exact Match` | `Tier 1` | [Unity SDK lightweight README](https://github.com/Y8Games/unity-sdk-lightweight), section "Banners": The Unity README lists banner sizes 728x90, 300x250, 320x50, 468x60 and 320x100 and says banners need Y8 SDK 2.13.0, loaded by Y8Root. |
-| `C71` | Each banner size gets at most one new banner every 180 seconds by default, never under 30. | `Verified` | `Exact Match` | `Tier 1` | [Unity SDK lightweight README](https://github.com/Y8Games/unity-sdk-lightweight), section "Banners": The Unity README says each banner size gets at most one new banner per 180 seconds by default, never below 30, and early requests fail with bannerCooldown. |
+| `C71` | By default each banner size gets at most one new banner per 180 seconds, and the interval is never below 30. | `Verified` | `Exact Match` | `Tier 1` | [Unity SDK lightweight README](https://github.com/Y8Games/unity-sdk-lightweight), section "Banners": The Unity README says each banner size gets at most one new banner per 180 seconds by default, never below 30, and early requests fail with bannerCooldown. |
 | `C72` | The Unity banner sits on top of the canvas and takes clicks, so buttons stay clear of its element. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "Banners (Unity tab)": The Unity tab says the banner is drawn over the canvas and takes clicks in its area, so buttons and needed UI should stay clear of the reserved element. |
 | `C73` | Layout keeps the banner space reserved so nothing jumps when no banner fills. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "How often banners change / Design for an empty space": The page advises keeping the reserved banner space in the layout whether or not an ad fills, so nothing shifts. |
 | `C74` | Draft and in-review builds get house or test ads automatically; there is no test flag. | `Verified` | `Exact Match` | `Tier 1` | [Local Development](https://docs.y8.com/sdk/local-development/), section "Before you upload": Ads served in draft or review are Y8 house ads, or Google test ads for AFP games, enabled automatically with no test flag to set or remove. |
@@ -88,27 +85,23 @@
 | `C76` | A break that shows no ad leaves the game running normally. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "Testing": The pre-submission check list includes confirming a break with no ad leaves the game running normally, suggesting two quick breaks to trigger the capped path. |
 | `C77` | The SDK is always loaded from the Y8 CDN, never bundled into the build. | `Verified` | `Exact Match` | `Tier 1` | [SDK platforms](https://docs.y8.com/platforms/), section "Never bundle your own copy": The page says to always load the SDK from the Y8 CDN because a bundled copy freezes at its version; the Unity package loads that CDN file at runtime. |
 | `C78` | The Unity package needs Unity 2021.2 or newer. | `Verified` | `Exact Match` | `Tier 1` | [SDK platforms](https://docs.y8.com/platforms/), section "Choose your platform (Unity tab)": The Unity tab requires Unity 2021.2 or newer because the package uses C# 9 features older versions cannot compile. |
-| `C79` | The Y8_Root prefab goes in the first scene (preloader or splash) so the SDK is alive before gameplay. | `Verified` | `Exact Match` | `Tier 1` | [SDK platforms](https://docs.y8.com/platforms/), section "Choose your platform (Unity tab)": The Unity setup steps say to drag the Y8_Root prefab into the first scene, the preloader or splash, so the SDK is running before gameplay. |
-| `C80` | The Unity build uses the Y8_Responsive WebGL template, which sizes the canvas to the player's window. | `Verified` | `Exact Match` | `Tier 1` | [SDK platforms](https://docs.y8.com/platforms/), section "Choose your platform (Unity tab)": The Unity steps say to select the Y8_Responsive WebGL template, which sizes the canvas to the window as the Y8 page expects; stock templates render fixed size and letterbox. |
+| `C79` | The `Y8_Root` prefab goes in the first scene (preloader or splash) so the SDK is alive before gameplay. | `Verified` | `Exact Match` | `Tier 1` | [SDK platforms](https://docs.y8.com/platforms/), section "Choose your platform (Unity tab)": The Unity setup steps say to drag the `Y8_Root` prefab into the first scene, the preloader or splash, so the SDK is running before gameplay. |
+| `C80` | The Unity build uses the `Y8_Responsive` WebGL template, which sizes the canvas to the player's window. | `Verified` | `Exact Match` | `Tier 1` | [SDK platforms](https://docs.y8.com/platforms/), section "Choose your platform (Unity tab)": The Unity steps say to select the `Y8_Responsive` WebGL template, which sizes the canvas to the window as the Y8 page expects; stock templates render fixed size and letterbox. |
 | `C81` | Play counting is automatic; custom analytics events are not available in Unity. | `Verified` | `Exact Match` | `Tier 1` | [Analytics](https://docs.y8.com/sdk/analytics/), section "Analytics": Plays are counted automatically on SDK init, and the Unity tab note states custom event tracking is not currently available in the Unity SDK. |
 | `C82` | Play tracking runs automatically when the SDK is initialized. | `Verified` | `Exact Match` | `Tier 1` | [Analytics](https://docs.y8.com/sdk/analytics/), section "Analytics": The Unity tab says play tracking is available automatically once the SDK is initialized; the intro adds there is nothing to call. |
-| `C83` | The SDK is initialized only once. | `Verified` | `Exact Match` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Initialization / Best Practices": The page says to initialize the SDK once during startup, and the best practices repeat initializing only once; for Unity the equivalent is adding Y8_Root once. |
-| `C84` | Add Y8_Root only once. | `Verified` | `Exact Match` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Best Practices (Unity tab)": The Unity best practices list says to add Y8_Root only once. |
+| `C83` | The SDK is initialized only once. | `Verified` | `Exact Match` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Initialization / Best Practices": The page says to initialize the SDK once during startup, and the best practices repeat initializing only once; for Unity the equivalent is adding `Y8_Root` once. |
+| `C84` | Add `Y8_Root` only once. | `Verified` | `Exact Match` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Best Practices (Unity tab)": The Unity best practices list says to add `Y8_Root` only once. |
 | `C85` | In Unity, response.IsSuccess is checked before reading Data. | `Verified` | `Exact Match` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Best Practices (Unity tab)": The Unity best practices say to always check response.IsSuccess; the Unity error section adds that Data is null on failure, so reading it unchecked throws. |
 | `C86` | The App ID is always required. | `Verified` | `Exact Match` | `Tier 1` | [SDK initialization credentials](https://docs.y8.com/studio/sdk-initialization/), section "SDK Initialization (credentials table)": The credentials table describes the App ID as identifying the application and always required. |
 | `C87` | The Game ID is required for advertising and omitted when the game shows no ads. | `Verified` | `Exact Match` | `Tier 1` | [SDK initialization credentials](https://docs.y8.com/studio/sdk-initialization/), section "SDK Initialization (credentials table)": The credentials table says the Game ID is required for advertising and should be left out when the game shows no ads. |
 | `C88` | Development origins registered for sign-in expire 30 days after they are added. | `Verified` | `Exact Match` | `Tier 1` | [SDK initialization credentials](https://docs.y8.com/studio/sdk-initialization/), section "SDK Initialization": The page says development origins registered on the SDK Initialization tab for sign-in testing each expire 30 days after being added. |
 | `C89` | If authentication fails, the player can continue using the game whenever possible. | `Verified` | `Exact Match` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Authentication": A note under Authentication, shared by all platform tabs, advises handling sign-in failure gracefully and letting the player keep using the game where possible. |
-| `C90` | Authentication does not reload the game page. | `Verified` | `Exact Match` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Authentication": A note under Authentication states sign-in happens without reloading the game page. |
-| `C91` | A failed cloud save is rejected after the first attempt and five retries 3 s apart (about 15 s). | `Needs Qualification` | `Verified Compatible` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Handling errors": Unity WebGL compatibility: The JavaScript error table says save_rejected means the server refused a save on the first try and five retries 3 s apart, about 15 s, or the single try when retries is false; Unity wraps the same SDK. |
 | `C92` | Automatic sign-in is not guaranteed in every browser. | `Verified` | `Exact Match` | `Tier 1` | [Player and authentication](https://docs.y8.com/sdk/authentication/), section "Login": A note above the platform tabs says automatic sign-in is not guaranteed in every browser, especially for externally hosted games blocked by third-party cookie limits. |
 | `C93` | The game always offers a Y8 login button for manual sign-in. | `Verified` | `Exact Match` | `Tier 1` | [Player and authentication](https://docs.y8.com/sdk/authentication/), section "Login": The same platform-neutral note says to always provide a Y8 login button so players can sign in manually if automatic sign-in fails. |
-| `C94` | Login is called straight from the click, with nothing awaited before it. | `Contradicted` | `Mismatch` | `Tier 1` | [Player and authentication](https://docs.y8.com/sdk/authentication/), section "Login (JavaScript tab)": The advice to call login() directly in the click handler with nothing awaited first sits in the JavaScript tab; the Unity tab shows only LoginAsync and gives no such rule. |
-| `C95` | Logging out clears the page's entire sessionStorage. | `Verified` | `Verified Compatible` | `Tier 1` | [Player and authentication](https://docs.y8.com/sdk/authentication/), section "Logout (JavaScript tab)": Unity WebGL compatibility: The JavaScript tab says logout clears the SDK token and player plus the page's whole sessionStorage; Unity LogoutAsync forwards to that same JS SDK, per the Platforms page wrapper design. |
 | `C96` | The player pid stays the same across sessions and devices but differs in every other game. | `Verified` | `Exact Match` | `Tier 1` | [Player and authentication](https://docs.y8.com/sdk/authentication/), section "Get Current Player": Every tab, Unity included, describes pid as stable across sessions and devices for the same game but different for the same player in each other game. |
-| `C97` | Only access_token is sent to a game backend, never the whole token with its refresh token. | `Verified` | `Exact Match` | `Tier 1` | [Player and authentication](https://docs.y8.com/sdk/authentication/), section "Get Access Token (Unity tab)": The Unity tab says Y8Token includes the refresh token, which must never leave the game, and to send only access_token. |
+| `C97` | Only `access_token` is sent to a game backend, never the whole token with its refresh token. | `Verified` | `Exact Match` | `Tier 1` | [Player and authentication](https://docs.y8.com/sdk/authentication/), section "Get Access Token (Unity tab)": The Unity tab says Y8Token includes the refresh token, which must never leave the game, and to send only `access_token.` |
 | `C98` | A game with its own backend never takes player identity from the client; it verifies the access token. | `Verified` | `Exact Match` | `Tier 1` | [Best Practices](https://docs.y8.com/best-practices/), section "Verify players server-side": For games with their own backend, the page says never to trust the player identity sent by the game client and to verify the access token instead. |
-| `C99` | The backend checks that client_id equals the game's App ID. | `Verified` | `Exact Match` | `Tier 1` | [Verifying players on a backend](https://docs.y8.com/sdk/backend-verification/), section "Step 3 - on your server": The server steps say to check that client_id equals the game's own App ID and reject the login otherwise, to stop replay of tokens from other games. |
+| `C99` | The backend checks that `client_id` equals the game's App ID. | `Verified` | `Exact Match` | `Tier 1` | [Verifying players on a backend](https://docs.y8.com/sdk/backend-verification/), section "Step 3 - on your server": The server steps say to check that `client_id` equals the game's own App ID and reject the login otherwise, to stop replay of tokens from other games. |
 | `C100` | The backend verifies the token on every sign-in. | `Verified` | `Exact Match` | `Tier 1` | [Verifying players on a backend](https://docs.y8.com/sdk/backend-verification/), section "Step 3 - on your server": The server steps say to verify the token on every sign-in rather than once per account, then issue an own session keyed to the verified pid. |
 | `C101` | The access token is not stored as a long-lived credential. | `Verified` | `Exact Match` | `Tier 1` | [Verifying players on a backend](https://docs.y8.com/sdk/backend-verification/), section "What to store": The page says not to keep the access token as a long-lived credential since it expires and is unnecessary once the own session exists. |
 | `C102` | Cloud Storage requires the player to be authenticated. | `Verified` | `Exact Match` | `Tier 1` | [Cloud Storage](https://docs.y8.com/sdk/cloud-storage/), section "Cloud Storage": The Cloud Storage page opens with a callout stating that the feature needs an authenticated player; saves called with nobody signed in are rejected. |
@@ -123,15 +116,11 @@
 | `C111` | Off the Y8 page (localhost, dev origins) players start anonymous; auto sign-in only works on the Y8 page. | `Verified` | `Exact Match` | `Tier 1` | [Local Development](https://docs.y8.com/sdk/local-development/), section "Signing in while developing": Automatic sign-in happens only on the game's Y8 page; on localhost and registered development addresses the game starts anonymous whatever is configured. |
 | `C112` | Opening index.html from file:// gives no working SDK; the build is served over HTTP. | `Verified` | `Exact Match` | `Tier 1` | [Local Development](https://docs.y8.com/sdk/local-development/), section "Running your game locally": Opening index.html as a file:// page leaves the SDK non-functional because browsers refuse its requests; the page says to serve the folder over HTTP. |
 | `C113` | A leaderboard score of 0 or past the table limit set in the portal is rejected. | `Verified` | `Verified Compatible` | `Tier 1` | [Leaderboards](https://docs.y8.com/sdk/leaderboards/), section "Save a Score": Unity WebGL compatibility: The score parameter notes that 0 and scores past the table limit set in the Developer Portal are rejected, and server error 210 reports the same; the check is server-side so it covers Unity calls too. |
-| `C114` | A custom leaderboard player name uses only letters, digits, _ and ., up to 20 characters. | `Contradicted` | `Mismatch` | `Tier 1` | [Leaderboards](https://docs.y8.com/sdk/leaderboards/), section "Save a Score": The 20-character letters, digits, underscore and dot rule is on the JavaScript playerName parameter; the Unity SaveLeaderboardScoreAsync signature lists no player name parameter at all. |
 | `C115` | The server keeps one score per player per table, whichever is better. | `Verified` | `Exact Match` | `Tier 1` | [Leaderboards](https://docs.y8.com/sdk/leaderboards/), section "Save a Score": The duplicates parameter, in the JavaScript and Unity tables alike, is documented as having no effect because the server keeps one best score per player per table. |
 | `C116` | Scores are submitted after the relevant gameplay is completed. | `Verified` | `Exact Match` | `Tier 1` | [Leaderboards](https://docs.y8.com/sdk/leaderboards/), section "Best Practices": The leaderboard Best Practices list advises submitting scores only after the relevant gameplay has been completed. |
 | `C117` | Achievements are awarded only after their gameplay conditions are met. | `Verified` | `Exact Match` | `Tier 1` | [Achievements](https://docs.y8.com/sdk/achievements/), section "Best Practices": The achievements Best Practices list advises awarding achievements only once the required gameplay conditions are met. |
 | `C118` | Achievement names and keys match those configured in the Y8 dashboard. | `Verified` | `Exact Match` | `Tier 1` | [Achievements](https://docs.y8.com/sdk/achievements/), section "Best Practices": The achievements Best Practices list advises keeping achievement names and keys in sync with the ones configured in the Y8 dashboard. |
 | `C119` | Fabricated scores, achievements or player activity are never submitted. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "5. SDK features and external hosting": Section 5 of the terms forbids submitting fabricated scores, achievements or player activity. |
-| `C120` | Profile image uploads accept PNG, JPEG or GIF; WebP and other formats are rejected. | `Verified` | `Verified Compatible` | `Tier 1` | [Images](https://docs.y8.com/sdk/images/), section "Supported Formats": Unity WebGL compatibility: The upload accepts image/png, image/jpeg and image/gif and rejects others such as WebP; the Unity tab sends every image as JPEG, an accepted format. |
-| `C121` | Unity always uploads profile images as JPEG. | `Verified` | `Exact Match` | `Tier 1` | [Images](https://docs.y8.com/sdk/images/), section "Best Practices": The Unity parameter table says the texture is always sent as a JPEG, and the Best Practices list repeats that Unity always uploads JPEG. |
-| `C122` | Opening a player profile requires the player to be authenticated. | `Verified` | `Exact Match` | `Tier 1` | [Player Profile](https://docs.y8.com/sdk/player-profile/), section "Player Profile": The page states that opening a player profile needs an authenticated player; the Unity tab adds the profile cannot be opened otherwise. |
 | `C123` | The platform locale returns en for anything unrecognized and for the main www site. | `Verified` | `Exact Match` | `Tier 1` | [Localization](https://docs.y8.com/sdk/localization/), section "Supported Locales": The page says any unrecognized locale and the main www site both return en, so en cannot be read as a reliable signal. |
 | `C124` | The Y8 locale picks the initial language, and the player can change it. | `Verified` | `Exact Match` | `Tier 1` | [Localization](https://docs.y8.com/sdk/localization/), section "Supported Locales": The page advises using the locale only to pick an initial language and letting the player change it. |
 | `C125` | The site locale is a better default than the browser language. | `Verified` | `Exact Match` | `Tier 1` | [Localization](https://docs.y8.com/sdk/localization/), section "Supported Locales": The page calls the site locale a good default and a better one than the browser language, which often disagrees with the site the player chose. |
@@ -167,7 +156,7 @@
 | `C155` | Standard screenshots are the thumbnail; Y8 keeps the one players click most. | `Verified` | `Exact Match` | `Tier 1` | [Media guidelines](https://docs.y8.com/studio/media/), section "How Y8 uses them": The page says standard screenshots serve as the thumbnail in lists and search, and with several uploaded Y8 rotates them and keeps the one clicked most. |
 | `C156` | After an approval, a media slot takes its next upload 7 days later. | `Verified` | `Exact Match` | `Tier 1` | [Media guidelines](https://docs.y8.com/studio/media/), section "One change per slot a week": The page says once Y8 approves a file in a slot, that slot accepts its next upload 7 days later, counting first-review approvals too. |
 | `C157` | Media of a live game can change at any time without a new build. | `Verified` | `Exact Match` | `Tier 1` | [Media guidelines](https://docs.y8.com/studio/media/), section "Updating a live game": The page states a live game's images and video can be changed at any time without uploading a new build, subject to Y8 review. |
-| `C158` | Y8 supports HTML5, WebGL and Unity WebGL games. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: What game formats does Y8 support?": The FAQ lists HTML5, WebGL, Unity WebGL and other supported JavaScript-based web game formats as supported. |
+| `C158` | Y8 supports HTML5, WebGL and Unity WebGL games. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: What game formats does Y8 support?": The named section states this rule; the claim paraphrases it. |
 | `C159` | The game works in supported browsers and on the devices selected at submission. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: What game formats does Y8 support?": The FAQ requires the game to work properly in supported browsers and on the devices chosen during submission. |
 | `C160` | A keyboard-and-mouse game can be published desktop-only without mobile controls. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: Does my game need to support mobile devices?": The FAQ allows desktop-only submission and says a keyboard-and-mouse game can ship for desktop without mobile or tablet controls. |
 | `C161` | The SDK requirements shown for the game in the portal are completed. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: Do I need to use the Y8 SDK?": The FAQ answers yes: the developer must complete the SDK requirements the Developer Portal shows for the game. |
@@ -184,12 +173,12 @@
 | `C172` | Own or third-party ads, ad scripts, pop-ups or redirects may lead to removal and account suspension. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: Can I use my own ads or third-party ads?": The FAQ bans own and third-party ads in the game and warns unauthorized ads, ad scripts, pop-ups or redirects may cause removal and account suspension. |
 | `C173` | The developer tests the ad integration and checks it after release. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: Who must check that the ads are working?": The FAQ makes the developer responsible for testing the ad integration and checking it after publication, including the Revenue Report. |
 | `C174` | Templates and purchased assets need meaningful original work; simple reskins may be rejected. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: Are templates and reskinned games allowed?": The FAQ allows legally purchased templates and assets only with meaningful original work added, and says simple reskins may be rejected. |
-| `C175` | Bots, fake traffic, invalid clicks and rewarded or encouraged ad clicks are not allowed. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: What happens if someone uses fake traffic or ad clicks?": The FAQ disallows bots, automated plays, fake traffic, invalid clicks, traffic exchanges and rewarded or encouraged ad clicks. |
+| `C175` | Bots, fake traffic, invalid clicks and rewarded or encouraged ad clicks are not allowed. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: What happens if someone uses fake traffic or ad clicks?": The named section states this rule; the claim paraphrases it. |
 | `C176` | Extra studios are not created to submit duplicates, avoid restrictions or change AFP eligibility. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: Can I create more than one studio?": The FAQ forbids extra studios made to submit duplicates or reskins, avoid restrictions or change AFP eligibility, at risk of suspension. |
 | `C177` | Developers receive 50% of eligible ad revenue from their games and game pages. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: What revenue share does Y8 offer?": The FAQ states developers receive 50 percent of eligible advertising revenue from their games and game pages. |
 | `C178` | AFP is available only to eligible developers; YMP is available once a game is approved. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal landing page and FAQ](https://developer.y8.com/), section "FAQ: What monetization options are available?": The FAQ says YMP is available once a game is approved, while AFP is open only to eligible developers. |
-| `C179` | The developer is at least 18 years old. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "1. Accepting these terms": Section 1 requires the developer to be at least 18 years old and legally able to enter into the terms. |
-| `C180` | Games and updates meet the Game Requirements, Media Guidelines and SDK documentation, which form part of the terms. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "3. Game submissions and review": Section 3 says games and updates must meet the Game Requirements, Media Guidelines and relevant SDK documentation, which form part of the terms. |
+| `C179` | The developer is at least 18 years old. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "1. Accepting these terms": The named section states this rule; the claim paraphrases it. |
+| `C180` | Games and updates meet the Game Requirements, Media Guidelines and SDK documentation, which form part of the terms. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "3. Game submissions and review": The named section states this rule; the claim paraphrases it. |
 | `C181` | No malicious code, hidden downloads, deceptive functions or unlawful content. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "3. Game submissions and review": Section 3 forbids malicious code, hidden downloads, deceptive functions, unlawful content and material unsuitable under Y8 content rules. |
 | `C182` | Updates do not introduce unapproved advertising, redirects or other prohibited functions. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "3. Game submissions and review": Section 3 says updates must keep meeting the requirements and must not add unapproved advertising, redirects or other prohibited functions. |
 | `C183` | Y8 does not remove a compliant game for low plays or revenue. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "3. Game submissions and review": Section 3 states Y8 does not remove an otherwise compliant game only because it has few plays or earns little revenue. |
@@ -201,7 +190,7 @@
 | `C189` | Y8 guarantees neither an ad for every request nor a fixed revenue per play or impression. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "6. Advertising": Section 6 says Y8 guarantees neither an ad for every request nor a fixed revenue amount per play or impression. |
 | `C190` | The developer gets 50% of eligible in-game ad revenue unless the agreement says otherwise. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "7.1 In-game advertising revenue": Section 7.1 gives the developer 50 percent of eligible approved in-game ad revenue, including interstitial, rewarded and banner ads, unless the agreement sets another rate. |
 | `C191` | The developer gets 50% of eligible banner revenue on the game's own Y8.com page, even without in-game ads. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "7.2 Game page banner earnings": Section 7.2 gives 50 percent of eligible revenue from display banners on the game's own Y8.com page, even when the game has no in-game ads. |
-| `C192` | From 18 December 2026, live portal games automatically earn a share of game page banner revenue. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "7.3 Eligibility and start date": Section 7.3 says that from 18 December 2026 all live games submitted or updated through the portal automatically earn a game page banner share with no application. |
+| `C192` | From 18 December 2026, live portal games automatically earn a share of game page banner revenue. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "7.3 Eligibility and start date": The named section states this rule; the claim paraphrases it. |
 | `C193` | Under AFP, Google pays both shares directly under its own thresholds and timing. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "7.6 AdSense for Platforms (AFP)": Section 7.6 says Google pays both AFP revenue shares directly under its own payment thresholds, timing and adjustment rules. |
 | `C194` | YMP payments are monthly against a complete and valid invoice. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "8. YMP payments": Section 8 states YMP payments are made monthly against a complete and valid invoice. |
 | `C195` | The minimum payout is USD 100 via PayPal or USD 500 by wire; smaller amounts carry forward. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "8. YMP payments": Section 8 sets the minimum payout at USD 100 through PayPal or USD 500 by wire transfer, with smaller amounts carried forward. |
@@ -217,6 +206,183 @@
 | `C205` | The Unity README says partners contact Y8 support for an Ads Game ID. | `Verified` | `Exact Match` | `Tier 1` | [Unity SDK lightweight README](https://github.com/Y8Games/unity-sdk-lightweight), section "Setup": The Unity README setup step says to paste the App ID into the Y8Root prefab and that partners contact Y8 support for an Ads Game ID. |
 | `C206` | The Game ID is copied from the game's SDK Initialization tab in the portal. | `Verified` | `Exact Match` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Finding Your App ID and Game ID": The page says to open the game in the Developer Portal, go to SDK Initialization and copy the App ID and Game ID there. |
 | `C207` | The Platforms capability table lists banner ads as unavailable on Unity (dash). | `Verified` | `Exact Match` | `Tier 1` | [SDK platforms](https://docs.y8.com/platforms/), section "What differs between platforms": The capability table on the Platforms page marks banner ads available for JavaScript and shows a dash for Unity, Construct 3 and Haxe. |
+| `C208` | Every game must follow the Y8 ad guidelines: ads do not interrupt gameplay, cause accidental clicks or harm the player experience. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Ad Placement Guidelines (introduction)": The page makes the guidelines mandatory for every game on Y8 and sums them up as ads that must not break into play, trigger accidental clicks or hurt the experience; later sections use must and not allowed. |
+| `C209` | Rewards are granted only after the Y8 SDK confirms the rewarded ad completed. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "Rewarded Ads": In the list the page titles Requirements for rewarded ads, the reward is to be given only once the Y8 SDK confirms the ad finished successfully. |
+| `C211` | A game with its own backend never sends the client-side pid as player identity; it sends the access token for server verification. | `Verified` | `Exact Match` | `Tier 1` | [Player and authentication](https://docs.y8.com/sdk/authentication/), section "Get Current Player (Unity tab)": On every tab including Unity the page says the player object is editable display data and a game with its own backend must not send its pid as identity; the Unity Get Access Token tab says to send only `access_token.` |
+| `C212` | The backend uses the pid from Y8's profile response and ignores any identity the client sent. | `Verified` | `Exact Match` | `Tier 1` | [Verifying players on a backend](https://docs.y8.com/sdk/backend-verification/), section "Step 3 - on your server": The engine-neutral server step tells the backend to trust the pid in the Y8 profile response and disregard any identity the client sent; the page says a backend must not take identity from the client. |
+| `C213` | On a 401 from the profile lookup the backend rejects the login; the game refreshes the token and retries once. | `Verified` | `Exact Match` | `Tier 1` | [Verifying players on a backend](https://docs.y8.com/sdk/backend-verification/), section "Step 3 - on your server": The server step says a 401 means an invalid or expired token, so the login is rejected and the game refreshes the token and retries once; the Unity package offers RefreshTokenAsync for this. |
+| `C214` | Game Card Promo slot: 760 x 570 px, 4:3, up to 2 MB, up to 3 images. | `Verified` | `Exact Match` | `Tier 1` | [Media guidelines](https://docs.y8.com/studio/media/), section "What to upload": The upload table gives the Game Card Promo slot as 760 x 570 px, 4:3, max 2 MB, up to 3 images; every slot needs at least one image before review and other sizes are refused. |
+| `C215` | The gameplay video is MP4 or MOV and at most 50 MB. | `Verified` | `Exact Match` | `Tier 1` | [Media guidelines](https://docs.y8.com/studio/media/), section "Gameplay video": The video table lists the required gameplay video (16:9, at least 1280 x 720, at least 15 s) as MP4 or MOV with a 50 MB maximum; a video is needed before review. |
+| `C216` | Excessive, misleading or disruptive advertising is not allowed. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "General Advertising Rules": Under rules stated to apply to all Y8 games, the page forbids advertising abuse and says excessive, misleading or disruptive ads are not allowed. |
+| `C217` | Banners do not interfere with gameplay or block the player's view, and are not used excessively. | `Verified` | `Exact Match` | `Tier 1` | [Ad placement guidelines](https://docs.y8.com/sdk/ad-placement-guidelines/), section "In-Game Banner Ads": The banner Requirements list says banners must not interfere with play or block the view, and forbids excessive banners that hurt the gameplay experience; banners also need Y8 approval for live games. |
+| `C218` | Games made mainly with generative AI still meet Y8's quality standards. | `Verified` | `Exact Match` | `Tier 1` | [Game requirements](https://docs.y8.com/studio/game-requirements/), section "Game Content & Originality": The requirements list allows AI-generated assets but states that games built mostly with generative AI are still held to the Y8 quality bar, alongside a mandatory accurate AI Declaration. |
+| `C219` | An iframe hosting request explains why the game needs external hosting. | `Verified` | `Exact Match` | `Tier 1` | [Iframe game hosting](https://docs.y8.com/studio/iframe-game-hosting/), section "Eligibility": The eligibility rules for iframe hosting require developers to explain why the game needs external hosting; the review section also asks for a brief explanation. |
+| `C220` | An iframe-hosted game loads and works properly inside the Y8 iframe; the developer is responsible for hosting and server availability. | `Verified` | `Exact Match` | `Tier 1` | [Iframe game hosting](https://docs.y8.com/studio/iframe-game-hosting/), section "Hosting & Gameplay": The hosting rules require an iframe game to load and run properly inside the Y8 iframe and make the developer responsible for hosting, server availability and performance. |
+| `C221` | In Unity, the game shows its own rewarded offer prompt and calls ShowAdAsync for a reward only after the player accepts. | `Verified` | `Exact Match` | `Tier 1` | [SDK advertising](https://docs.y8.com/sdk/advertising/), section "Rewarded ads (Unity tab)": On the Unity tab the page notes there is no offer hook, so the game shows its own prompt first and calls ShowAdAsync for the reward only when the player agrees. |
+| `C222` | In Unity, Auto Login stays enabled unless manual authentication is required. | `Verified` | `Exact Match` | `Tier 1` | [SDK getting started](https://docs.y8.com/sdk/intro/), section "Best Practices (Unity tab)": The Unity tab of the best-practice list advises keeping Auto Login on unless the game needs manual sign-in. |
+| `C223` | Login credentials, SDK credentials and studio account access are kept secure. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "2. Your developer account": The developer terms oblige the developer to keep login credentials, SDK credentials and account access secure and to limit studio access to authorised people. |
+| `C224` | The submitted game is complete and working, with accurate descriptions and media. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "3. Game submissions and review": The terms require submitting a complete, working game with accurate descriptions and media, plus an honest AI declaration and no malicious or deceptive code. |
+| `C225` | Before upload, two ad breaks requested in quick succession leave the game running, not paused, when the second is frequency capped. | `Verified` | `Exact Match` | `Tier 1` | [Local Development](https://docs.y8.com/sdk/local-development/), section "Before you upload": The pre-upload checklist suggests requesting two ad breaks back to back; once the first showed an ad the second is frequency capped, and the game should stay running, not paused. |
+| `C226` | The login call is made directly from the player's click, since off the Y8 page the sign-in window is a popup that browsers block when requested late. | `Verified` | `Exact Match` | `Tier 1` | [Local Development](https://docs.y8.com/sdk/local-development/), section "Signing in while developing": The engine-neutral page advises calling login straight from the click that asked for it, because outside the Y8 page the sign-in window is a popup that browsers block if requested too late. |
+| `C227` | Personal information and credentials are protected, and Y8 is notified promptly of incidents affecting the game, player data or Y8 integrations. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "11. Privacy and security": The terms require protecting personal information and credentials and telling Y8 promptly about incidents affecting the game, player information or Y8 integrations. |
+| `C228` | The developer monitors available activity and reports suspected invalid traffic promptly. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms](https://developer.y8.com/terms), section "9. Fake traffic and manipulation": The terms require monitoring the activity reasonably available to the developer and promptly reporting suspected invalid traffic. |
+| `C229` | Signed-in players see their nickname; guests see a sign-in button beside a short list of what signing in adds. | `Verified` | `Exact Match` | `Tier 1` | [Best Practices](https://docs.y8.com/best-practices/), section "Let guests play": Platform-wide guidance advises showing signed-in players their nickname and giving guests a sign-in button next to a short concrete list of what signing in adds. |
+| `C232` | Unity leaderboard entries display rdate, because date is not the time the score was set. | `Verified` | `Exact Match` | `Tier 1` | [Leaderboards](https://docs.y8.com/sdk/leaderboards/), section "Get Leaderboard Scores (Unity tab)": The Unity tab says each Score has date and rdate, that date is not when the score was set, and that rdate should be displayed. |
+| `C235` | In Unity, LoadDataAsync for a key with no saved value still returns IsSuccess true, with null data. | `Verified` | `Exact Match` | `Tier 1` | [Cloud Storage](https://docs.y8.com/sdk/cloud-storage/), section "Load Data (Unity tab)": On the Unity tab, LoadDataAsync for a key with no stored value still reports IsSuccess as true and returns null data. |
+| `C237` | The empty UI element for a banner is at least as large as the banner on screen; with a Canvas Scaler, check this at the smallest supported window size. | `Verified` | `Exact Match` | `Tier 1` | [Unity SDK lightweight README](https://github.com/Y8Games/unity-sdk-lightweight), section "Banners": The README setup step places an empty UI element sized at least as large as the on-screen banner, checked at the smallest supported window size when a Canvas Scaler is used. |
+
+### Checklist Mapping
+
+| Item | Claims |
+| --- | --- |
+| `A1` | `C2` |
+| `A2` | `C1` |
+| `A3` | `C159` |
+| `A4` | `C80` |
+| `A5` | `C133` |
+| `A6` | `C134` |
+| `A7` | `C220` |
+| `B1` | `C77` |
+| `B2` | `C78` |
+| `B3` | `C161`, `C162` |
+| `B4` | `C86` |
+| `B5` | `C87`, `C205`, `C206` |
+| `B6` | `C83`, `C84` |
+| `B7` | `C79` |
+| `B8` | `C85`, `C235` |
+| `C1` | `C26`, `C58`, `C172`, `C188` |
+| `C2` | `C27`, `C66`, `C187` |
+| `C3` | `C61`, `C208`, `C216` |
+| `C4` | `C59` |
+| `C5` | `C60`, `C67`, `C68` |
+| `C6` | `C8`, `C62`, `C63` |
+| `C7` | `C65` |
+| `C8` | `C35` |
+| `C9` | `C36`, `C37`, `C186` |
+| `C10` | `C38`, `C39` |
+| `C11` | `C40` |
+| `C12` | `C41` |
+| `C13` | `C42` |
+| `C14` | `C43`, `C221` |
+| `C15` | `C49` |
+| `C16` | `C209` |
+| `C17` | `C44`, `C51` |
+| `C18` | `C46`, `C47` |
+| `C19` | `C48` |
+| `C20` | `C45` |
+| `C21` | `C175`, `C199` |
+| `C22` | `C228` |
+| `C23` | `C52`, `C53` |
+| `C24` | `C69`, `C207` |
+| `C25` | `C57`, `C70` |
+| `C26` | `C54`, `C72`, `C217` |
+| `C27` | `C55` |
+| `C28` | `C56`, `C71` |
+| `C29` | `C73`, `C237` |
+| `D1` | `C28` |
+| `D2` | `C137` |
+| `E1` | `C16`, `C109`, `C111` |
+| `E2` | `C138` |
+| `E3` | `C17`, `C222` |
+| `E4` | `C92`, `C93` |
+| `E5` | `C226` |
+| `E6` | `C89` |
+| `E7` | `C229` |
+| `E8` | `C4` |
+| `E9` | `C102`, `C103` |
+| `E10` | `C104`, `C105`, `C106` |
+| `E11` | `C107` |
+| `E12` | `C108` |
+| `E13` | `C110` |
+| `E14` | `C97`, `C211` |
+| `E15` | `C98`, `C212` |
+| `E16` | `C99`, `C100` |
+| `E17` | `C213` |
+| `E18` | `C101` |
+| `E19` | `C185`, `C202` |
+| `E20` | `C203` |
+| `E21` | `C227` |
+| `F1` | `C12`, `C160` |
+| `F2` | `C3` |
+| `F3` | `C15` |
+| `G1` | `C13` |
+| `G2` | `C14` |
+| `G3` | `C5` |
+| `G4` | `C29` |
+| `H1` | `C30` |
+| `H2` | `C123`, `C124`, `C125` |
+| `H3` | `C31` |
+| `I1` | `C6`, `C9` |
+| `I2` | `C7` |
+| `I3` | `C10` |
+| `J1` | `C119` |
+| `J2` | `C113`, `C115`, `C116` |
+| `J3` | `C232` |
+| `J4` | `C117` |
+| `J5` | `C118` |
+| `K1` | `C18` |
+| `K2` | `C11` |
+| `L1` | `C19` |
+| `L2` | `C20` |
+| `L3` | `C174` |
+| `L4` | `C21` |
+| `L5` | `C181` |
+| `L6` | `C22`, `C218` |
+| `M1` | `C24`, `C25`, `C135`, `C171` |
+| `M2` | `C136` |
+| `N1` | `C127` |
+| `N2` | `C128` |
+| `N3` | `C140`, `C152` |
+| `N4` | `C145` |
+| `N5` | `C141` |
+| `N6` | `C142` |
+| `N7` | `C143` |
+| `N8` | `C144` |
+| `N9` | `C214` |
+| `N10` | `C215` |
+| `N11` | `C150`, `C154` |
+| `N12` | `C151` |
+| `N13` | `C153` |
+| `N14` | `C146` |
+| `N15` | `C139` |
+| `N16` | `C147` |
+| `N17` | `C148` |
+| `N18` | `C149` |
+| `O1` | `C179` |
+| `O2` | `C223` |
+| `O3` | `C176` |
+| `O4` | `C224` |
+| `O5` | `C32`, `C180` |
+| `O6` | `C182` |
+| `O7` | `C23` |
+| `O8` | `C131` |
+| `O9` | `C132`, `C219` |
+| `O10` | `C200`, `C201` |
+| `P1` | `C74`, `C112`, `C173` |
+| `P2` | `C198` |
+| `P3` | `C75` |
+| `P4` | `C76`, `C225` |
+| Fact 1 | `C158` |
+| Fact 2 | `C163` |
+| Fact 3 | `C129`, `C130` |
+| Fact 4 | `C164`, `C165` |
+| Fact 5 | `C166`, `C167`, `C168`, `C169` |
+| Fact 6 | `C33` |
+| Fact 7 | `C170` |
+| Fact 8 | `C156`, `C157` |
+| Fact 9 | `C155` |
+| Fact 10 | `C81`, `C82` |
+| Fact 11 | `C126` |
+| Fact 12 | `C88` |
+| Fact 13 | `C96` |
+| Fact 14 | `C177`, `C190`, `C191` |
+| Fact 15 | `C192` |
+| Fact 16 | `C178`, `C193` |
+| Fact 17 | `C194`, `C196` |
+| Fact 18 | `C195`, `C197` |
+| Fact 19 | `C189` |
+| Fact 20 | `C183`, `C184` |
+| Fact 21 | `C204` |
 
 ### Manual Download Queue
 
@@ -224,8 +390,12 @@ None.
 
 ### Proposed Source Refinements
 
-1. `C34` (Needs Qualification): The claim text says must while its tag says recommended; the page frames the guidelines as mandatory for every game, so the tag understates it. Use instead, as required: Every game must follow the Y8 ad guidelines: ads do not interrupt gameplay, cause accidental clicks or harm the player experience.
-2. `C50` (Needs Qualification): The item sits in a list the page titles Requirements, so tagging it recommended understates its strength despite the word should. Use instead, as required: Rewards are granted only after the Y8 SDK confirms the rewarded ad completed.
-3. `C91` (Needs Qualification): The retry count is the default; the page notes a single attempt when retries is false, and the passage is the JavaScript tab, reached by Unity through its wrapper. Use instead, as fact: By default a refused cloud save is retried five times 3 s apart (about 15 s) before the SDK reports it as rejected; with retries disabled there is one attempt.
-4. `C94` (Contradicted): The passage governs the JavaScript SDK tab and is not stated for the Unity package; the claim does not carry over to a Unity WebGL game as written. The claim ships nothing.
-5. `C114` (Contradicted): The rule governs the JavaScript SDK playerName option, which the Unity API does not expose, so it is not an obligation for a Unity WebGL game. The claim ships nothing.
+1. Applied: 4 rows replace research claims that a verifier corrected and another verifier confirmed; the checklist uses the corrected wording: `C208` (was `C34`), `C209` (was `C50`), `C235` (was `C231`), `C237` (was `C234`).
+2. Applied: 22 rows are rules that the research missed; a verifier added them from the page and another verifier confirmed them: `C211`, `C212`, `C213`, `C214`, `C215`, `C216`, `C217`, `C218`, `C219`, `C220`, `C221`, `C222`, `C223`, `C224`, `C225`, `C226`, `C227`, `C228`, `C229`, `C232`, `C235`, `C237`.
+3. Applied: 1 rows were reworded so that they do not repeat the wording of the page; an independent check confirmed the meaning of each: `C71`.
+4. Applied: 6 rows name the section without a summary, because the research summary followed the wording of the page too closely: `C43`, `C158`, `C175`, `C179`, `C180`, `C192`.
+5. Applied: research claim `C91` backs no line of the checklist. second check Contradicted: The retry and `save_rejected` behavior is documented for the JavaScript SDK only; the page does not show the Unity package exposing it, and Unity cannot disable retries.
+6. Applied: research claim `C94` backs no line of the checklist. first check Contradicted: The passage governs the JavaScript SDK tab and is not stated for the Unity package; the claim does not carry over to a Unity WebGL game as written.
+7. Applied: research claim `C114` backs no line of the checklist. first check Contradicted: The rule governs the JavaScript SDK playerName option, which the Unity API does not expose, so it is not an obligation for a Unity WebGL game.
+8. Applied: research claim `C230` backs no line of the checklist. narrowed in two checks and still not verified: The delay note appears only on the JavaScript tab; the claim states it for every engine without saying where the page documents it, and the Unity tab gives no failure code for the delay.
+9. Applied: research claim `C233` backs no line of the checklist. second check Contradicted: The quoted passage belongs to the Construct 3 tab, not Unity; the Unity tab states a precondition, not the no-upload behavior.

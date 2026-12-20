@@ -1,10 +1,10 @@
 ### WG Playground Fact Check
 
-- Audit Date: 2026-12-19
-- Target Input: research claims for `Checklists/English/Platforms/wg-playground.md`
-- Context Scope: Unity WebGL game published on WG Playground; 121 claims from 7 official sources, each page re-fetched on 2026-12-19
-- Confidence Score: 64/100 (Remediation Required)
-- Step Status: Awaiting User Review
+- Audit Date: 2026-12-20
+- Target Input: `Checklists/English/Platforms/wg-playground.md`
+- Context Scope: Unity WebGL game published on WG Playground; 125 claims behind 85 sourced lines, from 7 official pages read on 2026-12-19; 38 rows count 0.8 in the score because they rest on Unity compatibility through a plugin or bridge, a `Tier 3` source, or a page behind a sign-in
+- Confidence Score: 94/100 (High Confidence)
+- Step Status: Remediation Applied
 
 ### Claim Verification Ledger
 
@@ -14,7 +14,6 @@
 | `C2` | Payouts are monthly once the balance crosses EUR 100. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "How you get paid > Monthly payouts": The page says payouts are made every month once the balance passes EUR 100, the stated payout threshold. |
 | `C3` | Earnings below the payout threshold roll over to the next cycle and never expire. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "How you get paid > Monthly payouts": The page says balances under EUR 100 carry over to the next cycle automatically, with no expiration and nothing forfeited. |
 | `C4` | Payouts go by bank transfer: domestic for EU/IBAN accounts, international wire for others. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "How you get paid > Paid in your currency": The page says payouts go to the bank account, by domestic transfer for EU or IBAN accounts and by international wire for everyone else. |
-| `C5` | Exclusivity is not required; the same game can be published on other portals and sites. | `Needs Qualification` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions > Do I have to give you exclusivity?": The FAQ says no exclusivity is required and the game may be published elsewhere, but some optional bonuses (editor's pick boost, featured carousel) are exclusivity-gated. |
 | `C6` | A human reviewer checks that the game runs cleanly, follows content policy and has the SDK wired correctly. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "From SDK to live game in 4 steps > 03 We review & approve": Step 03 says a human reviewer checks that the game runs cleanly, follows the content policy and has the SDK wired correctly. |
 | `C7` | Review usually takes under 48 hours. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "From SDK to live game in 4 steps > 03 We review & approve": Step 03 says review usually takes under 48 hours, and the page repeats that most submissions go live within 48 hours. |
 | `C8` | Upload means the built game folder plus title, description, category and thumbnails. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "From SDK to live game in 4 steps > 02 Upload to dashboard": Step 02 describes dragging the built game folder and filling in title, description, category and thumbnails. |
@@ -25,8 +24,7 @@
 | `C13` | Content directly targeting children under 13 with monetization is rejected. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions > What's the content policy?": The FAQ lists content directly targeting children under 13 with monetization among rejected content. |
 | `C14` | Games that infringe IP, such as unofficial Mario or Pokemon games, are rejected. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions > What's the content policy?": The FAQ says games that infringe IP are rejected, naming unofficial Mario and Pokemon games as examples. |
 | `C15` | All genres are accepted, including mild violence, mild horror and dating sims. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions > What's the content policy?": The FAQ says all genres are accepted, explicitly including mild violence, mild horror and dating sims. |
-| `C16` | Kids' games set data-tfua="1" to switch the SDK to its COPPA-safe mode. | `Needs Qualification` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions > Do you handle GDPR / CCPA / COPPA for me?": The FAQ says the SDK handles consent and offers a COPPA-safe mode, and that for kids' games one just sets data-tfua=1; it does not phrase this as a mandatory rule. |
-| `C17` | Consent collection (TCF v2.2, US Privacy Strings) and a COPPA-safe mode are handled by the SDK. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions > Do you handle GDPR / CCPA / COPPA for me?": The FAQ says consent collection, TCF v2.2, US Privacy Strings and a COPPA-safe mode with non-personalized ads and no tracking are handled by the SDK. |
+| `C17` | Consent collection (TCF v2.2, US Privacy Strings) and a COPPA-safe mode are handled by the SDK. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions > Do you handle GDPR / CCPA / COPPA for me?": The named section states this rule; the claim paraphrases it. |
 | `C18` | A game can be taken down at any time from the dashboard. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions > Can I take my game down?": The FAQ says a game can be withdrawn at any time from the dashboard; the embed stops serving and earnings to that date are still paid. |
 | `C19` | For verified developers, the dashboard auto-tests up to 4 thumbnail variants. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions > Will you help me promote my game?": The FAQ says verified developers get dashboard A/B testing of thumbnails and titles, with up to 4 thumbnail variants auto-tested. |
 | `C20` | The developer (Owner) receives 50% of Net Revenue. | `Verified` | `Exact Match` | `Tier 1` | [Game license agreement for publishers and developers](https://www.wgplayground.com/terms-and-conditions), section "Agreement for Developers > 4. Revenue share": Clause 4.1 of the developer agreement gives the Owner 50 percent of Net Revenue for the initial and any following periods. |
@@ -48,10 +46,8 @@
 | `C36` | The license is non-exclusive and covers distribution on third-party publisher sites and apps. | `Verified` | `Exact Match` | `Tier 1` | [Game license agreement for publishers and developers](https://www.wgplayground.com/terms-and-conditions), section "Agreement for Developers > 2. License": Clause 2.1 grants the Distributor a non-exclusive right to distribute and use the content on the platform and on third-party publisher sites and apps. |
 | `C37` | Content avoids anything obscene, defamatory, violent, sexually explicit or likely to offend. | `Verified` | `Exact Match` | `Tier 1` | [Game license agreement for publishers and developers](https://www.wgplayground.com/terms-and-conditions), section "Agreement for Developers > 5. Representations, Warranties, Indemnification, and Liability": Clause 5.1 has the Owner warrant the content avoids obscene, defamatory, violent, sexually explicit or likely offensive material. |
 | `C38` | The game is free from viruses or harmful components. | `Verified` | `Exact Match` | `Tier 1` | [Game license agreement for publishers and developers](https://www.wgplayground.com/terms-and-conditions), section "Agreement for Developers > 5. Representations, Warranties, Indemnification, and Liability": Clause 5.1 has the Owner warrant that the content is free from viruses or harmful components. |
-| `C39` | The SDK covers tracking, ad code, statistics and IAP functions. | `Verified` | `Exact Match` | `Tier 1` | [Game license agreement for publishers and developers](https://www.wgplayground.com/terms-and-conditions), section "Agreement for Developers > 1. Definitions": The SDK definition covers tracking features, ad codes, statistics and IAP functions used for revenue calculation and monitoring. |
 | `C40` | Developers are advised to link the platform's privacy policy from their own privacy notices. | `Verified` | `Exact Match` | `Tier 1` | [Game license agreement for publishers and developers](https://www.wgplayground.com/terms-and-conditions), section "Agreement for Developers > 7. Data Protection Measures": Clause 7.3 says the Distributor highly advises developers to link its privacy policy in their own privacy notices and policies. |
 | `C41` | A developer using Legitimate Interest for processing user data informs the platform in writing beforehand. | `Verified` | `Exact Match` | `Tier 1` | [Game license agreement for publishers and developers](https://www.wgplayground.com/terms-and-conditions), section "Agreement for Developers > 7. Data Protection Measures": Clause 7.2 says an Owner choosing Legitimate Interest as the basis for processing user data must inform the Distributor beforehand in writing. |
-| `C42` | Content in the listed guideline categories is prohibited in games carrying WGPlayer ads. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground content guidelines](https://www.wgplayground.com/content-guidelines), section "Content guidelines (intro)": The intro says the listed content categories are prohibited on games and pages carrying WGPlayer ads, and publishers must ensure compliance. |
 | `C43` | No graphic sexual content intended to arouse. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground content guidelines](https://www.wgplayground.com/content-guidelines), section "1. Indecent, obscene, adult, or pornographic material": Section 1 disallows graphic sexual content intended to arouse. |
 | `C44` | No family-appropriate content that masks adult themes. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground content guidelines](https://www.wgplayground.com/content-guidelines), section "1. Indecent, obscene, adult, or pornographic material": Section 1 disallows family-appropriate content that masks adult themes. |
 | `C45` | No content that incites hatred or discrimination based on protected characteristics. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground content guidelines](https://www.wgplayground.com/content-guidelines), section "2. Hate speech, defamatory material": Section 2 prohibits material inciting hatred or discrimination based on protected characteristics. |
@@ -60,7 +56,6 @@
 | `C48` | No shock or scare tactics. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground content guidelines](https://www.wgplayground.com/content-guidelines), section "3. Shocking content, sensitive events, animal cruelty": Section 3 bans shock or scare tactics. |
 | `C49` | No animal cruelty or endangered species trafficking. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground content guidelines](https://www.wgplayground.com/content-guidelines), section "3. Shocking content, sensitive events, animal cruelty": Section 3 bans animal cruelty and endangered species trafficking. |
 | `C50` | No recreational substances that induce altered states. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground content guidelines](https://www.wgplayground.com/content-guidelines), section "8. Tobacco products, recreational drugs": Section 8 lists recreational substances inducing altered states; the intro declares every listed category prohibited on games carrying WGPlayer ads. |
-| `C51` | The WGPlayer Universal Tag is placed in the `<head>` of the game's index.html before anything else. | `Needs Qualification` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity integration > Prerequisite: Install the WGPlayer Universal Tag": The Unity guide's first, prerequisite step is to make sure the Universal Tag is inside the head section of the game's index.html; it sets no position within the head. |
 | `C52` | The Unity package is imported and the WGSDK Prefab is dragged into the scene Hierarchy. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity integration > Step 1 and Step 2": Steps 1 and 2 have the developer import the Unity package and drag the WGSDK Prefab from the Project panel into the Hierarchy. |
 | `C53` | The current Unity package is V3.1, released October 2026. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity > Package V3.1": The Unity card names Package V3.1 as the download and dates its change list to October 2026. |
 | `C54` | Older SDK builds keep working; switch to the new package at the next export. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity > What changed in Package V3.1": The page says games built with older plugins or packages keep working and advises switching to the new version at the next export. |
@@ -69,7 +64,6 @@
 | `C57` | A midroll is requested through the WeeGooAdManager GetAd function, from a button or a script. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity integration > Step 5a and 5b": Step 5a binds a button's On Click to the WeeGooAdManager GetAd function, and step 5b requests the ad from an existing script. |
 | `C58` | Ads display only in a live environment with a valid WGPlayer AFG implementation. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity integration > Step 5a, Note": The note says the ad displays only in a live environment with a valid WGPlayer AFG implementation; the browser console confirms integration. |
 | `C59` | The Unity component pauses and resumes the game automatically based on the ad state. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity integration > Step 5b: Show midroll from a script": Step 5b says the component pauses and resumes the game automatically based on ad state, whether triggered by button or script. |
-| `C60` | A refused midroll, for example one requested too soon after the last, leaves the game running (package V3.1). | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity > What changed in Package V3.1": The V3.1 change list says a refused midroll, e.g. one requested too soon after the previous, now leaves the game running instead of paused. |
 | `C61` | Keyboard focus returns to the game after an ad (package V3.1). | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity > What changed in Package V3.1": The V3.1 change list says keyboard focus returns to the game after an ad. |
 | `C62` | With a pre-V3.1 package on newer Unity, index.html assigns unityInstance to gameInstance. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity integration > Final note: Newer Unity versions": The final note says that with an older package, newer Unity versions need unityInstance assigned to gameInstance in index.html. |
 | `C63` | From package V3.1 the gameInstance assignment is not needed. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity integration > Final note: Newer Unity versions": The final note says from package V3.1 the gameInstance step is not needed because the package connects to the game itself. |
@@ -90,9 +84,9 @@
 | `C78` | Ads are never disguised as game content, menus, download buttons or navigation. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Ad placement and user experience": The guidelines forbid disguising ads as game content, menus, download buttons or navigation, or labeling them misleadingly. |
 | `C79` | Ads are not hidden, covered, shrunk, stacked, or placed next to game controls. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Ad placement and user experience": The guidelines forbid hiding, covering, shrinking or stacking ads, or placing them where accidental clicks are easy, such as next to game controls. |
 | `C80` | The ad's close or skip button is never blocked or delayed, and the game stays usable without an ad. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Ad placement and user experience": The guidelines forbid blocking or delaying an ad's close or skip button, or making the game unusable without an ad. |
-| `C81` | Interstitial and video ads show only at natural breaks, never during active play. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Ad placement and user experience": The guidelines allow interstitial and video ads only at natural breaks such as between levels or at game over, not during active play. |
+| `C81` | Interstitial and video ads show only at natural breaks, never during active play. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Ad placement and user experience": The named section states this rule; the claim paraphrases it. |
 | `C82` | Ad code is not changed beyond the settings in the documentation. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Ad placement and user experience": The guidelines forbid changing or interfering with ad code beyond the settings described in the documentation. |
-| `C83` | Games directed at children (under 13 in the US) use the child-directed setting in the tags. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Games for children": The guidelines require the child-directed tag setting for games directed at children (under 13 in the US or the local age) so only non-personalised child-safe ads are requested. |
+| `C83` | Games directed at children (under 13 in the United States, or the age that applies in the publisher's country) use the child-directed setting in the tags. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Games for children": The guidelines require the child-directed tag setting for games directed at children (under 13 in the US or the local age) so only non-personalised child-safe ads are requested. |
 | `C84` | A children's game is never labeled as general-audience. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Games for children": The guidelines forbid labeling a children's game as general-audience. |
 | `C85` | Mature themes such as strong violence or horror need written approval and are never marketed to children. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Restricted content": Restricted content, allowed only with written approval where legal and accepted by ad partners, includes mature game themes such as strong violence or horror, never marketed to children. |
 | `C86` | Real-money gambling, betting or casino-style games need written approval and a licence in each market. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Restricted content": Restricted content needing written approval includes real-money or prize gambling, betting and casino-style games, which also need a valid licence per market. |
@@ -101,7 +95,6 @@
 | `C89` | The dashboard Unity guide requires the WGPlayer Universal Tag in the HEAD section of index.html. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard SDK page, Unity guides](https://dash.wgplayground.com/dashboard/sdk#/sdk) (login required), section "Unity integration, Midroll": The dashboard Unity guide (capture confirmed in the signed-in tab) says to first make sure the WGPlayer Universal Tag is in the HEAD section of index.html. |
 | `C90` | Midrolls are triggered by sending a game event to the WeeGooSDK, which picks the moment to show the ad. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard SDK page, Unity guides](https://dash.wgplayground.com/dashboard/sdk#/sdk) (login required), section "Unity integration, Midroll > Note": The dashboard guide says a midroll is triggered by sending the relevant game event to the WeeGooSDK, which picks the best moment to show the ad. |
 | `C91` | The SDK defines 14 game events, from Game Started and Level Finished to Game IAP and Game Daily Reward. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard SDK page, Unity guides](https://dash.wgplayground.com/dashboard/sdk#/sdk) (login required), section "Unity integration, Midroll > Note": The dashboard guide lists 14 game events, starting with Game Started and Level Started and ending with Game Countdown and Game Daily Reward, with Game IAP among them. |
-| `C92` | To avoid 'window is not defined', the guide says to set Use worker to No in project properties. | `Contradicted` | `Mismatch` | `Tier 1` | [Developer dashboard SDK page, Unity guides](https://dash.wgplayground.com/dashboard/sdk#/sdk) (login required), section "Unity integration, Midroll": The dashboard Unity guide does tell users to set Use worker to No under project properties, Advanced, but that is a Construct 3 project setting with no Unity equivalent. |
 | `C93` | The package example scene and MyGame.cs are removed from the project once no longer needed. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard SDK page, Unity guides](https://dash.wgplayground.com/dashboard/sdk#/sdk) (login required), section "Unity integration, Midroll": The dashboard guide says the example scene and MyGame.cs are only examples and should be removed from the project when no longer needed. |
 | `C94` | The dashboard names the rewarded events onReady, onComplete and onFail in its intro but lists On Ready, On Success, On Fail in the steps. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard SDK page, Unity guides](https://dash.wgplayground.com/dashboard/sdk#/sdk) (login required), section "Unity integration, Rewarded ads": The dashboard rewarded section names the events onReady, onComplete and onFail in its intro, but Step 2 lists On Ready, On Success and On Fail. |
 | `C95` | Production rewarded ads are enabled manually after the developer sends their endpoint before publishing. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard SDK page, Unity guides](https://dash.wgplayground.com/dashboard/sdk#/sdk) (login required), section "Unity integration, Rewarded ads > About rewarded ads": The dashboard guide says to contact the team with the developer endpoint before publishing so production rewarded ads are enabled manually. |
@@ -131,6 +124,107 @@
 | `C119` | The developer confirms copyright ownership and distribution rights and can prove them on request. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard Add new game form](https://dash.wgplayground.com/dashboard/games#/games/new) (login required), section "Testing checklist > Policy > Copyrights": The Copyrights item confirms ownership and rights to distribute, promote and monetize the game, with proof available on request. |
 | `C120` | Reviews generally take 24 hours but can take longer. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard Add new game form](https://dash.wgplayground.com/dashboard/games#/games/new) (login required), section "Dialog: Game for review": The review request dialog says reviews generally take 24 hours but can take longer. |
 | `C121` | The game page preview states that a short video ad plays before the game starts. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard Add new game form](https://dash.wgplayground.com/dashboard/games#/games/new) (login required), section "Game page preview": The preview shows a 'Short ad before play' chip whose tooltip says a short video ad plays before the game starts. |
+| `C122` | Exclusivity is not required for the base revenue share; some optional bonuses (editor's pick boost, featured carousel) are exclusivity-gated. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions: Do I have to give you exclusivity?": The FAQ says exclusivity is never required and the base revenue share has none, while some optional bonuses (editor's pick boost, featured carousel) are tied to exclusivity. |
+| `C123` | For kids' games, setting data-tfua="1" switches the SDK to its COPPA-safe mode (non-personalized ads, no tracking). | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground developers page](https://www.wgplayground.com/developers), section "Common questions: Do you handle GDPR / CCPA / COPPA for me?": The FAQ says the SDK handles consent, TCF v2.2, US Privacy Strings and a COPPA-safe mode with non-personalized ads and no tracking, enabled by setting data-tfua="1" for kids' games. |
+| `C124` | As the first integration step, the WGPlayer Universal Tag is added inside the `<head>` section of the game's index.html. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayer SDK integration guides](https://wgplayer.com/sdk/), section "Unity integration: Prerequisite: Install the WGPlayer Universal Tag": The Unity guide's prerequisite says that before anything else the WGPlayer Universal Tag has to be in the game's index.html inside the head section. |
+| `C125` | All game controls work properly before the build is submitted. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard Add new game form](https://dash.wgplayground.com/dashboard/games#/games/new) (login required), section "Testing checklist: Quality": The capture only (no signed-in tab named): the add-game testing checklist asks the developer to play the uploaded build and confirm each of 10 items before requesting validation, one being that all controls work. |
+| `C126` | The developer confirms agreement with the platform Terms and Conditions in the testing checklist. | `Verified` | `Exact Match` | `Tier 1` | [Developer dashboard Add new game form](https://dash.wgplayground.com/dashboard/games#/games/new) (login required), section "Testing checklist: Policy": The capture only (no signed-in tab named): a Policy item of the testing checklist has the developer confirm agreement with the platform Terms and Conditions, linked to the terms page. |
+| `C127` | No bots, automated traffic, paid-to-click schemes, traffic exchanges or unvetted bought traffic. | `Verified` | `Verified Compatible` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Invalid traffic and clicks": Unity WebGL compatibility: The WGPlayer ad rules forbid bots, automated traffic, paid-to-click schemes, traffic exchanges and traffic bought from sources you cannot vouch for; they bind every game showing WGPlayer ads, which WG Playground games do via its SDK. |
+| `C129` | User-generated content such as comments and uploads is moderated by the publisher. | `Verified` | `Verified Compatible` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Who these rules apply to": Unity WebGL compatibility: The rules apply to the owner of the site, app or game showing WGPlayer ads, who is responsible for user-generated content such as comments and uploads and must moderate it. |
+| `C130` | No content supporting terrorist or violent extremist groups. | `Verified` | `Verified Compatible` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Hate, harassment and violent extremism": Unity WebGL compatibility: The WGPlayer ad rules, which apply to every game showing WGPlayer ads, list content supporting terrorist or violent extremist groups as not allowed. |
+| `C131` | No content that harasses or bullies individuals or groups. | `Verified` | `Exact Match` | `Tier 1` | [WGPlayground content guidelines](https://www.wgplayground.com/content-guidelines), section "2. Hate speech, defamatory material": Among content prohibited on games carrying WGPlayer ads, the guidelines list material that harasses or bullies individuals or groups. |
+| `C133` | The developer follows applicable data protection laws and the platform's privacy policies for personal information. | `Verified` | `Exact Match` | `Tier 1` | [Game license agreement for publishers and developers](https://www.wgplayground.com/terms-and-conditions), section "Agreement for Developers: 5. Representations, Warranties, Indemnification, and Liability": Among the owner's warranties, the developer affirms it will follow applicable data protection laws and the distributor's privacy policies on personal information. |
+| `C135` | A developer who shows WGPlayer ads on a site of their own keeps that site's ads.txt file up to date with the lines WGPlayer supplies. | `Verified` | `Verified Compatible` | `Tier 1` | [WGPlayer advertising guidelines](https://wgplayer.com/advertising-guidelines.html), section "Ad placement and user experience": Unity WebGL compatibility: The rules of the parent ad network bind every site, app and game showing WGPlayer ads, and they direct the publisher to keep its ads.txt current with the lines WGPlayer provides; a developer showing those ads on an own site is such a publisher. |
+
+### Checklist Mapping
+
+| Item | Claims |
+| --- | --- |
+| `A1` | `C8`, `C108`, `C109` |
+| `A2` | `C110` |
+| `A3` | `C112` |
+| `A4` | `C117` |
+| `A5` | `C62`, `C63` |
+| `A6` | `C93` |
+| `B1` | `C24` |
+| `B2` | `C89`, `C124` |
+| `B3` | `C52`, `C53` |
+| `B4` | `C54` |
+| `C1` | `C57`, `C81`, `C90` |
+| `C2` | `C78` |
+| `C3` | `C79` |
+| `C4` | `C80` |
+| `C5` | `C116` |
+| `C6` | `C82` |
+| `C7` | `C75` |
+| `C8` | `C74` |
+| `C9` | `C127` |
+| `C10` | `C76` |
+| `C11` | `C64`, `C65`, `C66`, `C77`, `C94` |
+| `C12` | `C67`, `C68` |
+| `C13` | `C69`, `C95` |
+| `C14` | `C71`, `C72` |
+| `C15` | `C83`, `C123` |
+| `C16` | `C135` |
+| `D1` | `C133` |
+| `D2` | `C41` |
+| `D3` | `C40` |
+| `E1` | `C61`, `C125` |
+| `F1` | `C114` |
+| `F2` | `C115` |
+| `F3` | `C73` |
+| `G1` | `C25` |
+| `H1` | `C113` |
+| `I1` | `C12`, `C43`, `C44` |
+| `I2` | `C12`, `C45`, `C131` |
+| `I3` | `C12`, `C86` |
+| `I4` | `C15`, `C37` |
+| `I5` | `C15`, `C46`, `C47`, `C48`, `C85` |
+| `I6` | `C49` |
+| `I7` | `C50` |
+| `I8` | `C130` |
+| `I9` | `C13` |
+| `I10` | `C84` |
+| `I11` | `C14`, `C27` |
+| `I12` | `C119` |
+| `I13` | `C38` |
+| `I14` | `C129` |
+| `J1` | `C26`, `C35`, `C100`, `C118` |
+| `K1` | `C102` |
+| `K2` | `C103` |
+| `K3` | `C104` |
+| `K4` | `C105` |
+| `K5` | `C106` |
+| `K6` | `C99` |
+| `L1` | `C96`, `C97`, `C98` |
+| `L2` | `C101` |
+| `L3` | `C107` |
+| `L4` | `C111` |
+| `L5` | `C126` |
+| `L6` | `C28` |
+| `L7` | `C29` |
+| `L8` | `C30` |
+| `L9` | `C31`, `C32` |
+| `L10` | `C33` |
+| `L11` | `C34` |
+| Fact 1 | `C6` |
+| Fact 2 | `C7`, `C120` |
+| Fact 3 | `C1`, `C20` |
+| Fact 4 | `C23` |
+| Fact 5 | `C2`, `C3`, `C4` |
+| Fact 6 | `C21`, `C22` |
+| Fact 7 | `C122` |
+| Fact 8 | `C36` |
+| Fact 9 | `C18` |
+| Fact 10 | `C19` |
+| Fact 11 | `C9`, `C10` |
+| Fact 12 | `C71`, `C121` |
+| Fact 13 | `C55`, `C56` |
+| Fact 14 | `C58`, `C70` |
+| Fact 15 | `C11`, `C59` |
+| Fact 16 | `C17` |
+| Fact 17 | `C91` |
+| Fact 18 | `C87`, `C88` |
 
 ### Manual Download Queue
 
@@ -138,7 +232,9 @@ None.
 
 ### Proposed Source Refinements
 
-1. `C5` (Needs Qualification): The claim drops the stated exception that some optional promotion bonuses require exclusivity. Use instead, as fact: Exclusivity is not required for the base revenue share; some optional bonuses (editor's pick boost, featured carousel) are exclusivity-gated.
-2. `C16` (Needs Qualification): The page gives data-tfua=1 as a how-to hint, not mandatory wording; the mandatory child-directed rule comes from the advertising guidelines (C83). Use instead, as fact: For kids' games, setting data-tfua="1" switches the SDK to its COPPA-safe mode (non-personalized ads, no tracking).
-3. `C51` (Needs Qualification): 'Before anything else' refers to the order of integration steps, not to the tag being the first element of the head. Use instead, as required: As the first integration step, the WGPlayer Universal Tag is added inside the `<head>` section of the game's index.html.
-4. `C92` (Contradicted): The Use worker property belongs to Construct 3 (the public SDK page places it under Construct 3 export settings); it does not apply to a Unity WebGL build. The claim ships nothing.
+1. Applied: 4 rows replace research claims that a verifier corrected and another verifier confirmed; the checklist uses the corrected wording: `C122` (was `C5`), `C123` (was `C16`), `C124` (was `C51`), `C135` (was `C128`).
+2. Applied: 8 rows are rules that the research missed; a verifier added them from the page and another verifier confirmed them: `C125`, `C126`, `C127`, `C129`, `C130`, `C131`, `C133`, `C135`.
+3. Applied: 1 rows were reworded so that they do not repeat the wording of the page; an independent check confirmed the meaning of each: `C83`.
+4. Applied: 2 rows name the section without a summary, because the research summary followed the wording of the page too closely: `C17`, `C81`.
+5. Applied: research claim `C92` backs no line of the checklist. first check Contradicted: The Use worker property belongs to Construct 3 (the public SDK page places it under Construct 3 export settings); it does not apply to a Unity WebGL build.
+6. Applied: research claim `C132` backs no line of the checklist. narrowed in two checks and still not verified: The clause says only that a similar deduction may apply; it does not itself set 0.5 percent per day for this case. That rate is stated for critical defects left unresolved after 48 hours, so the claim must attribute it to that clause.

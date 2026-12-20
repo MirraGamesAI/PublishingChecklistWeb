@@ -1,10 +1,10 @@
 ### Poki Fact Check
 
-- Audit Date: 2026-12-19
-- Target Input: research claims for `Checklists/English/Platforms/poki.md`
-- Context Scope: Unity WebGL game published on Poki; 204 claims from 33 official sources, each page re-fetched on 2026-12-19
-- Confidence Score: 98/100 (High Confidence)
-- Step Status: Awaiting User Review
+- Audit Date: 2026-12-20
+- Target Input: `Checklists/English/Platforms/poki.md`
+- Context Scope: Unity WebGL game published on Poki; 228 claims behind 163 sourced lines, from 33 official pages read on 2026-12-19; 13 rows count 0.8 in the score because they rest on Unity compatibility through a plugin or bridge, a `Tier 3` source, or a page behind a sign-in
+- Confidence Score: 99/100 (High Confidence)
+- Step Status: Remediation Applied
 
 ### Claim Verification Ledger
 
@@ -16,7 +16,6 @@
 | `C4` | The game uses a 16:9 aspect ratio and scales to cover the full canvas. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Hard requirements": A hard requirement names a 16:9 aspect ratio and states that the game must scale to fill the full canvas. |
 | `C5` | The game scales proportionally to 640x360, 836x470 or 1031x580. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Hard requirements": Within the 16:9 hard requirement the page lists proportional scaling to 640x360, 836x470 and 1031x580. |
 | `C6` | localStorage calls are wrapped in try/catch so the game stays playable in incognito mode. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Hard requirements": The incognito hard requirement says localStorage is restricted there, so its calls need a try/catch and the game must remain playable. |
-| `C7` | The game makes no external requests; Poki blocks them by default. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Hard requirements": The hard requirement bans external requests and notes Poki blocks them by default, but it points to the external resources policy for exceptions. |
 | `C8` | Fonts, assets and libraries are bundled into the build. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Hard requirements": Under the no-external-requests hard requirement the page tells developers to package fonts, assets and libraries inside the build. |
 | `C9` | No splash screens or outgoing links; a studio logo is allowed on the loading screen. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Hard requirements": The no-branding hard requirement removes splash screens and outgoing links while allowing the studio logo on the loading screen. |
 | `C10` | No ad systems other than the Poki SDK. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Hard requirements": The hard requirements state that the Poki SDK delivers ads and that no other ad system is permitted. |
@@ -28,7 +27,6 @@
 | `C16` | gameplayStart() fires on the player's first input, not on load. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Technical standards": gameplayStart() has to be fired on the first player input rather than when loading ends. |
 | `C17` | gameplayStop() fires on every gameplay interruption: pause, menu open, level end, cutscene. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Technical standards": gameplayStop() has to be fired on every interruption of play, naming pause, opened menu, level end and cutscene. |
 | `C18` | No SDK events can fire during midrolls or rewarded videos. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Technical standards": The SDK integration standard says no SDK event may be possible to fire while a midroll or rewarded video is playing. |
-| `C19` | commercialBreak() fires only when leaving a pause and heading back into gameplay, never when going from gameplay to a level select. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Technical standards": commercialBreak() must fire only when leaving a pause back into play, with gameplay-to-level-select given as wrong, but dress-up games are an allowed edge case. |
 | `C20` | All development tools, debug code and testing artifacts are removed before publication. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Technical standards": The clean build standard asks for dev tools, debug code and test artifacts to be stripped before publishing. |
 | `C21` | Progress is saved where appropriate, or players are told clearly that progress is not saved on exit. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Technical standards": The save system standard asks for saving progress where it fits, or clear notice to players that leaving loses progress. |
 | `C22` | Players tend to leave for another game if loading takes more than 10 seconds. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Technical standards": Under small file size the page notes players tend to switch games when loading exceeds 10 seconds, and they connect from all over the world. |
@@ -41,10 +39,8 @@
 | `C29` | Keyboard-controlled games use Esc or Space for pause and resume. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "User interface & experience design": Keyboard-controlled games are asked to support Esc or the spacebar for pausing and resuming. |
 | `C30` | Pausing with Esc or Space fires the matching SDK gameplay events. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "User interface & experience design": Right after the Esc/space pause item the page asks that the matching SDK events fire for that pause and resume. |
 | `C31` | All cutscenes and intro sequences can be skipped. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "User interface & experience design": The cutscene standard asks that every cutscene and intro sequence can be skipped. |
-| `C32` | Tutorials are visual and intuitive rather than text-heavy. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "User interface & experience design": Visual, intuitive tutorials instead of text-heavy ones appear as an imperative standard the support team checks on every game, with no advisory word. |
 | `C33` | Control schemes match the device: mobile controls on mobile and tablets, keyboard instructions on desktop. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "User interface & experience design": The adaptive controls standard asks for mobile controls on phones and tablets and keyboard instructions on desktop. |
 | `C34` | Text-heavy games offer multiple languages for UI and in-game text. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Localization (recommended for text-heavy games)": Under a heading that marks localization as recommended for text-heavy games, the page suggests several language options for UI and game text. |
-| `C35` | Text fields and layouts adapt to longer translations. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Localization (recommended for text-heavy games)": Layouts that stretch for longer translations sit under a localization heading scoped as a recommendation for text-heavy games. |
 | `C36` | The game implements commercialBreak() and/or rewardedBreak() as appropriate. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Advertisement integration": The ad integration standard asks for commercialBreak() and/or rewardedBreak() to be implemented as fits the game. |
 | `C37` | Game audio is muted automatically while an ad plays. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Advertisement integration": The audio management standard asks that game sound be muted automatically while an ad plays. |
 | `C38` | No internal ad timers or cooldowns; Poki manages ad frequency. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Advertisement integration": Developers must not build their own ad timers; the best practices add that cooldowns forcing ad frequency are also out because Poki controls frequency. |
@@ -55,7 +51,6 @@
 | `C43` | The standard button sits next to or above the reward button. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Advertisement integration": The reward hierarchy list requires the normal button to sit beside or above the rewarded one. |
 | `C44` | Rewarded buttons are never green. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Advertisement integration": The reward hierarchy list forbids green as the color of rewarded buttons. |
 | `C45` | Rewarded buttons carry a clear video icon and are never placed to trick players into clicking. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Monetization Best Practices": The misleading buttons item says rewarded buttons need a clear video icon, cannot be green and cannot be placed to trick a click. |
-| `C46` | Receiving a reward is confirmed clearly with animation, sound or a visual celebration. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Advertisement integration": Clear reward confirmation through animation, sound or celebration is an imperative item in the ad standards the support team checks on every game. |
 | `C47` | Rewards are equipped or activated automatically where possible. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Advertisement integration": Where possible, rewards should be equipped or activated automatically to save navigation; the when-possible wording makes it advisory. |
 | `C48` | The same action can never be rewarded twice. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Advertisement integration": The single reward policy asks developers to prevent the same action from paying out twice. |
 | `C49` | Rewarded videos are optional; a game that requires an ad to progress fails review. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Monetization Best Practices": Rewarded videos are described as an optional extra, and a game that gates progress behind an ad fails review. |
@@ -77,8 +72,6 @@
 | `C65` | Games cannot include chat systems. | `Verified` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Player interaction": Because chat exposes younger players to risk, games are not allowed to include chat systems. |
 | `C66` | An emoji system is the suggested way for players to express themselves. | `Verified` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Player interaction": The page suggests an emoji system as a safe way for players to express themselves to each other. |
 | `C67` | Games are designed web-first, not as mobile ports. | `Verified` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "What Poki loves to see": Among the qualities Poki likes to see is a web-first design rather than a port of a mobile game. |
-| `C68` | Buggy or broken gameplay is a common reason Poki declines a game. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Common reasons we decline": Buggy or broken gameplay is listed among the most frequent quality reasons Poki turns a game down, in a non-exhaustive list. |
-| `C69` | Excessive load size or poor performance is a common reason Poki declines a game. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Common reasons we decline": Excessive load size or poor performance is listed among frequent quality reasons for declining, without any size threshold. |
 | `C70` | Alternative control methods such as mouse-only input, drag steering, auto acceleration or customizable keys are supported where possible. | `Verified` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Accessibility": Poki encourages, where possible, alternative inputs such as mouse-only play, drag steering, auto acceleration or remappable keys. |
 | `C71` | Direct copies and clones are never accepted. | `Verified` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Inspired, not imitated": Clones and direct copies are never accepted because they breach the Terms and Conditions. |
 | `C72` | Templates and asset flips with little modification do not count as original work. | `Verified` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Inspired, not imitated": Lightly modified templates and asset flips are stated not to count as original work. |
@@ -90,7 +83,6 @@
 | `C78` | No runtime requests to Google Fonts, externally hosted images or audio, or external CDNs such as jsDelivr. | `Verified` | `Exact Match` | `Tier 1` | [External resources policy](https://developers.poki.com/guide/external-resources-policy), section "Not allowed": Runtime requests to Google Fonts, externally hosted images or audio, or CDN libraries like jsDelivr are not allowed; bundle them instead. |
 | `C79` | Games do not collect personal information. | `Verified` | `Exact Match` | `Tier 1` | [External resources policy](https://developers.poki.com/guide/external-resources-policy), section "Not allowed": Under external account systems the policy states games must not gather personal information. |
 | `C80` | No email logins and no Google or Facebook sign-in. | `Verified` | `Exact Match` | `Tier 1` | [External resources policy](https://developers.poki.com/guide/external-resources-policy), section "Not allowed": Email logins and Google or Facebook sign-in are explicitly banned under external account systems. |
-| `C81` | Externally hosted multiplayer servers are allowed once approved by Poki. | `Needs Qualification` | `Exact Match` | `Tier 1` | [External resources policy](https://developers.poki.com/guide/external-resources-policy), section "Possible exceptions": Externally hosted game servers are a possible exception, and the page stresses every exception still needs approval via the CSP request process. |
 | `C82` | Third-party analytics such as GameAnalytics, ByteBrew or in-house tools are reviewed case by case. | `Verified` | `Exact Match` | `Tier 1` | [External resources policy](https://developers.poki.com/guide/external-resources-policy), section "Possible exceptions": Analytics providers such as GameAnalytics, ByteBrew or in-house tools are judged case by case. |
 | `C83` | Google products, including Google Analytics, cannot be approved. | `Verified` | `Exact Match` | `Tier 1` | [External resources policy](https://developers.poki.com/guide/external-resources-policy), section "Possible exceptions": The policy states no Google product, Google Analytics included, can be approved. |
 | `C84` | Externally hosted leaderboard services are reviewed case by case. | `Verified` | `Exact Match` | `Tier 1` | [External resources policy](https://developers.poki.com/guide/external-resources-policy), section "Possible exceptions": Leaderboard services hosted outside Poki are judged case by case. |
@@ -131,15 +123,14 @@
 | `C119` | PokiSDK.login() is called only after a user action that needs an account, never automatically on load. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "login()": Unity WebGL compatibility: login() is called only after a user action that needs an account, not on game load; the rule governs the SDK call any engine wrapper makes. |
 | `C120` | A successful login triggers a full page refresh. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "login()": Unity WebGL compatibility: A successful login reloads the whole page; this is SDK behavior regardless of the engine wrapping the call. |
 | `C121` | getUser() is called after the game loads to handle logged-in, logged-out and post-refresh states. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "getUser()": Unity WebGL compatibility: getUser() should be called once the game has loaded to cover logged-in, logged-out and post-refresh states; it is an SDK call usable from any engine wrapper. |
-| `C122` | The getToken() JWT expires after 1 minute and is used only to verify the user with Poki. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "getToken()": Unity WebGL compatibility: The getToken() JWT expires after 1 minute and must not be stored or used beyond verifying with Poki for the persistent user_id. |
-| `C123` | The verified user_id, unique per game, is the backend's primary user identifier. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "Token verification": Unity WebGL compatibility: The verification endpoint returns an immutable per-game user_id that the backend should use as its primary user key; backend logic is engine-independent. |
+| `C122` | The getToken() JWT expires after 1 minute and is used only to verify the user with Poki. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "getToken()": Unity WebGL compatibility: The getToken() JWT expires after 1 minute and must not be stored or used beyond verifying with Poki for the persistent `user_id.` |
+| `C123` | The verified `user_id,` unique per game, is the backend's primary user identifier. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "Token verification": Unity WebGL compatibility: The verification endpoint returns an immutable per-game `user_id` that the backend should use as its primary user key; backend logic is engine-independent. |
 | `C124` | For logged-in users the Poki SDK syncs game saves to the cloud automatically, with no extra calls. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "Cloud gamesaves": Unity WebGL compatibility: For logged-in users the SDK syncs saves to the cloud with no extra calls; it works at browser storage level, which Unity WebGL also uses. |
 | `C125` | Cloud saves cover localStorage and IndexedDB, batched and throttled by the SDK. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "How it works": Unity WebGL compatibility: The SDK watches localStorage and IndexedDB and syncs changes in throttled batches; these are the browser stores Unity WebGL writes to as well. |
-| `C126` | Data that must not sync to the cloud uses keys or stores prefixed with poki_ignore. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "Exclude data from cloud gamesaves": Unity WebGL compatibility: localStorage keys, IndexedDB stores and row keys starting with poki_ignore are left out of cloud saves. |
+| `C126` | Data that must not sync to the cloud uses keys or stores prefixed with `poki_ignore.` | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "Exclude data from cloud gamesaves": Unity WebGL compatibility: localStorage keys, IndexedDB stores and row keys starting with `poki_ignore` are left out of cloud saves. |
 | `C127` | The cloud gamesave is 1 MB or less after gzip compression. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "Storage limit": Unity WebGL compatibility: The cloud gamesave payload must stay at or under 1 MB after gzip; the limit applies to any game using SDK cloud saves. |
 | `C128` | A save over the limit disables cloud saves for that player. | `Verified` | `Verified Compatible` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "Storage limit": Unity WebGL compatibility: When a save passes the 1 MB limit, cloud saves switch off for that player and progress stops syncing. |
 | `C129` | AUDS is a prototype and works only for games live on Poki. | `Verified` | `Exact Match` | `Tier 1` | [AUDS: Arbitrary User Data Store](https://developers.poki.com/guide/auds), section "How it works": AUDS is described as a prototype that only works for games already live on Poki. |
-| `C130` | The AUDS secret returned on create is stored, because it is never returned again. | `Needs Qualification` | `Exact Match` | `Tier 1` | [AUDS: Arbitrary User Data Store](https://developers.poki.com/guide/auds), section "Create userdata": The create response holds a secret that is never returned again, and the page asks to store it if the userdata will be updated later. |
 | `C131` | A static thumbnail is required to start a player fit test. | `Verified` | `Exact Match` | `Tier 1` | [Game thumbnail](https://developers.poki.com/guide/game-thumbnail), section "Game thumbnail": The page says a static thumbnail must be uploaded before a player fit test can start and that it drives click-through rate. |
 | `C132` | The thumbnail is a full-bleed square of at least 628x628 px; Poki applies rounded corners. | `Verified` | `Exact Match` | `Tier 1` | [Game thumbnail](https://developers.poki.com/guide/game-thumbnail), section "Poki-specific requirements": Under the requirements heading the page asks for a full-bleed 1:1 square of at least 628x628 px and says Poki adds the rounded corners itself. |
 | `C133` | The thumbnail has no borders, padding or letterboxing. | `Verified` | `Exact Match` | `Tier 1` | [Game thumbnail](https://developers.poki.com/guide/game-thumbnail), section "Poki-specific requirements": Under the requirements heading the page rules out borders, padding and letterboxing because the image is shown at many sizes. |
@@ -174,7 +165,7 @@
 | `C162` | QA checks the game against the requirements and returns a QA report until it passes. | `Verified` | `Exact Match` | `Tier 1` | [Release process](https://developers.poki.com/guide/release-process), section "2. QA": The page says support checks the game against the requirements and issues a QA report with needed fixes; QA repeats with new builds until it passes. |
 | `C163` | Soft release lasts around 2 to 3 weeks and cannot be skipped. | `Verified` | `Exact Match` | `Tier 1` | [Release process](https://developers.poki.com/guide/release-process), section "3. Soft Release": The page says soft release should last around 2 to 3 weeks and that the phase cannot be skipped. |
 | `C164` | The developer is available to ship updates and fixes during soft release. | `Verified` | `Exact Match` | `Tier 1` | [Release process](https://developers.poki.com/guide/release-process), section "3. Soft Release": The page says the developer should be available to ship updates and fixes as needed during soft release. |
-| `C165` | During soft release, aim for at least 1 ad per daily active user with a healthy midroll and rewarded split. | `Verified` | `Exact Match` | `Tier 1` | [Release process](https://developers.poki.com/guide/release-process), section "3. Soft Release": Among items to monitor in soft release, the page says to aim for at least 1 ad per daily active user with a healthy midroll and rewarded split. |
+| `C165` | During soft release, aim for at least 1 ad per daily active user with a healthy midroll and rewarded split. | `Verified` | `Exact Match` | `Tier 1` | [Release process](https://developers.poki.com/guide/release-process), section "3. Soft Release": The named section states this rule; the claim paraphrases it. |
 | `C166` | Updates are uploaded as a new build with a review request; Poki support publishes the approved version. | `Verified` | `Exact Match` | `Tier 1` | [Release process](https://developers.poki.com/guide/release-process), section "3. Soft Release": The page says updates follow the QA flow: upload a new build, request a review, and support publishes the approved version. |
 | `C167` | Poki prefers web-exclusive deals; Discord and YouTube Playables count as web. | `Verified` | `Exact Match` | `Tier 1` | [How we partner with you](https://developers.poki.com/guide/revenue-deal-types), section "Web exclusive": The page names web exclusivity as Poki's preferred deal and counts Discord and YouTube Playables as web because they run HTML5 in a browser. |
 | `C168` | Exclusive deals run for 5 years by default. | `Verified` | `Exact Match` | `Tier 1` | [How we partner with you](https://developers.poki.com/guide/revenue-deal-types), section "Web exclusive": The page says exclusive deals run for 5 years by default. |
@@ -198,7 +189,7 @@
 | `C186` | The detected language is the default and a manual choice in the menu overrides it. | `Verified` | `Exact Match` | `Tier 1` | [Localization](https://developers.poki.com/guide/localization), section "Displaying languages": The page advises using the detected language as the initial default and letting a manual menu choice override it. |
 | `C187` | Language priority starts with EFIGS (English, French, Italian, German, Spanish) plus Turkish. | `Verified` | `Exact Match` | `Tier 1` | [Localization](https://developers.poki.com/guide/localization), section "Which languages, in which order": The page recommends EFIGS first and suggests adding Turkish to that first batch, then CJK, then Brazilian Portuguese and Russian. |
 | `C188` | Menus can be navigated with mouse and keyboard: WASD or arrows, and Space or Enter for the primary button. | `Verified` | `Exact Match` | `Tier 1` | [Engagement](https://developers.poki.com/guide/engagement), section "Ideas that work": The page says menus should work with mouse and keyboard, using WASD or arrows to move and space or return for the primary button. |
-| `C189` | Core loops of around 3 minutes and about an hour of content perform best. | `Verified` | `Exact Match` | `Tier 1` | [Engagement](https://developers.poki.com/guide/engagement), section "Design for session 0": The page says repeatable loops of around 3 minutes perform best and about an hour of content is usually the right scope. |
+| `C189` | Core loops of around 3 minutes and about an hour of content perform best. | `Verified` | `Exact Match` | `Tier 1` | [Engagement](https://developers.poki.com/guide/engagement), section "Design for session 0": The named section states this rule; the claim paraphrases it. |
 | `C190` | Rewarded content is optional and never blocks core gameplay. | `Verified` | `Exact Match` | `Tier 1` | [Monetization overview](https://developers.poki.com/guide/how-monetization-works), section "The two ad formats": The page states rewarded videos are triggered by rewardedBreak() on an explicit player action, are always optional and never block core gameplay. |
 | `C191` | Players can choose between spending earned coins or watching a video for the same reward. | `Verified` | `Exact Match` | `Tier 1` | [Monetization tips](https://developers.poki.com/guide/monetization), section "In-game economy": The page suggests letting players either spend earned coins or watch a video to get the same reward. |
 | `C192` | The non-rewarded option always sits in the primary position. | `Verified` | `Exact Match` | `Tier 1` | [Monetization tips](https://developers.poki.com/guide/monetization), section "Best practices": The page says the natural non-rewarded option always takes the primary position and warns against overselling the rewarded button. |
@@ -211,9 +202,210 @@
 | `C199` | The game, its name and its code infringe no one else's intellectual property rights. | `Verified` | `Exact Match` | `Tier 1` | [Terms and Conditions Poki for Developers (2024-03-13)](https://app.poki.dev/2024.03.13_Terms_and_Conditions_Poki_for_Developers.pdf), section "5. Intellectual property rights": The section 5 summary says the developer must ensure the game, its name and all its code do not infringe anyone else's intellectual property. |
 | `C200` | Poki pays nothing for distribution during testing under the developer terms; paid partnerships need a separate agreement. | `Verified` | `Exact Match` | `Tier 1` | [Terms and Conditions Poki for Developers (2024-03-13)](https://app.poki.dev/2024.03.13_Terms_and_Conditions_Poki_for_Developers.pdf), section "4. No (financial) obligations": Clause 4.3 says Poki pays nothing for distribution during the test phase under these terms and may offer a separate paid partnership agreement. |
 | `C201` | Developers comply with data protection laws, including the GDPR. | `Verified` | `Exact Match` | `Tier 1` | [Terms and Conditions Poki for Developers (2024-03-13)](https://app.poki.dev/2024.03.13_Terms_and_Conditions_Poki_for_Developers.pdf), section "7. Privacy and data protection": Clause 7.1 says both Poki and the developer shall meet their data protection obligations, including the GDPR, with a privacy addendum attached. |
-| `C202` | Poki's audience is majority mobile, so desktop-only games are at a disadvantage. | `Verified` | `Exact Match` | `Tier 1` | [What we look for](https://developers.poki.com/guide/what-we-look-for), section "Beyond the basics": The page says Poki's audience is majority mobile, so a desktop-only game is at a disadvantage. |
+| `C202` | Poki's audience is majority mobile, so desktop-only games are at a disadvantage. | `Verified` | `Exact Match` | `Tier 1` | [What we look for](https://developers.poki.com/guide/what-we-look-for), section "Beyond the basics": The named section states this rule; the claim paraphrases it. |
 | `C203` | Poki's Netlib peer-to-peer networking library is in beta and its API can change. | `Verified` | `Exact Match` | `Tier 1` | [Poki Networking Library (Netlib)](https://developers.poki.com/guide/netlib), section "Poki Networking Library (Netlib)": The page labels Netlib a beta still under development, used in production by some games, whose API can change. |
 | `C204` | Each playtest gives 10 recordings with inputs, console output, duration, country and device type. | `Verified` | `Exact Match` | `Tier 1` | [Playtesting](https://developers.poki.com/guide/playtesting), section "How it works": The page says each playtest yields 10 recordings with button inputs and console output, plus gameplay duration, country and device type. |
+| `C205` | The game makes no external requests, which Poki blocks by default, except resources approved under the external resources policy. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Hard requirements": Listed under hard requirements: Poki blocks every external request by default, so fonts, assets and libraries go into the build, with exceptions handled by the external resources policy. |
+| `C206` | commercialBreak() fires only when leaving a pause and heading back into gameplay, never from gameplay into a level select; dress-up games may also fire it when switching clothing categories. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "What we expect / Technical standards": The page says commercialBreak() must fire only when leaving a pause back into gameplay, calls gameplay-to-level-select wrong, and allows dress-up games to fire it when changing clothing categories. |
+| `C208` | Text-heavy games that localize keep text fields and layouts flexible enough for longer translations. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "Localization (recommended for text-heavy games)": A localization block that the page labels as recommended for text-heavy games asks that text fields and layouts adapt to longer translations. |
+| `C210` | Buggy or broken gameplay is one of the most frequent quality reasons Poki declines a game. | `Verified` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Quality guidelines / Common reasons we decline": The page names buggy or broken gameplay among the most frequent quality reasons Poki passes on a game, besides unsafe content and cloned IP, and says the list is not exhaustive. |
+| `C211` | Excessive load size or poor performance is one of the most frequent quality reasons Poki declines a game. | `Verified` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Quality guidelines / Common reasons we decline": The page names excessive load size or poor performance among the most frequent quality reasons Poki passes on a game, in a list it calls not exhaustive. |
+| `C212` | Externally hosted multiplayer servers are used only after Poki approves them through the CSP request process. | `Verified` | `Exact Match` | `Tier 1` | [External resources policy](https://developers.poki.com/guide/external-resources-policy), section "Possible exceptions": The policy forbids calls to third-party URLs unless explicitly approved, and allows externally hosted multiplayer servers only once Poki approves them through the Settings CSP request process. |
+| `C214` | gameplayStart() fires on the first input and on every return to gameplay, and gameplayStop() on every interruption including game over. | `Verified` | `Exact Match` | `Tier 1` | [PokiSDK for Unity](https://developers.poki.com/guide/sdk-unity), section "Integration outline": The Unity integration steps say to fire gameplayStart() on first input and each return to play, and gameplayStop() on every interruption such as pause, level end, game over or menu. |
+| `C215` | After the requested external services are reviewed, the latest build is uploaded again so the cache resets and requests unblock. | `Verified` | `Exact Match` | `Tier 1` | [External resources policy](https://developers.poki.com/guide/external-resources-policy), section "Getting a resource approved": After the requested services are reviewed, the page asks the developer to upload the latest version again so the cache resets and the requests should unblock. |
+| `C216` | The SDK event flow is checked in the Poki Inspector before review. | `Verified` | `Exact Match` | `Tier 1` | [PokiSDK for Unity](https://developers.poki.com/guide/sdk-unity), section "Integration outline": The last step of the Unity integration outline is to test in the Poki Inspector to confirm the event flow. |
+| `C219` | Third-party plug-ins are disabled to shrink the Unity build. | `Verified` | `Exact Match` | `Tier 1` | [PokiSDK for Unity](https://developers.poki.com/guide/sdk-unity), section "Optimizing your Unity build / General": The Unity build optimization tips under General list disabling third-party plug-ins as a size measure. |
+| `C220` | URP projects disable post processing because it adds build size. | `Verified` | `Exact Match` | `Tier 1` | [PokiSDK for Unity](https://developers.poki.com/guide/sdk-unity), section "Optimizing your Unity build / General": The Unity optimization tips advise URP projects to turn off post processing because it increases build size. |
+| `C221` | Redundant audio formats such as extra .m4a copies are removed. | `Verified` | `Exact Match` | `Tier 1` | [PokiSDK for Unity](https://developers.poki.com/guide/sdk-unity), section "Optimizing your Unity build / Images and sounds": The tips advise removing redundant audio files, noting .m4a copies are usually unnecessary since most browsers accept .mp3 and .m4a. |
+| `C222` | API Compatibility Level is set to the .NET 2.0 subset for a smaller build. | `Verified` | `Exact Match` | `Tier 1` | [PokiSDK for Unity](https://developers.poki.com/guide/sdk-unity), section "Optimizing your Unity build / Other helpful steps": Among other helpful steps, the page suggests setting API Compatibility Level to the .NET 2.0 subset because it tends to give smaller builds. |
+| `C223` | Game objects, particle systems and other entities are pooled instead of created and destroyed repeatedly. | `Verified` | `Exact Match` | `Tier 1` | [PokiSDK for Unity](https://developers.poki.com/guide/sdk-unity), section "Runtime and performance optimization": The runtime tips advise pooling game objects, particle systems and other entities so they are created once and never destroyed. |
+| `C224` | getUser() and getToken() throw when User Accounts is disabled or the player opted out, so calls need error handling. | `Verified` | `Exact Match` | `Tier 1` | [User Accounts](https://developers.poki.com/guide/accounts), section "SDK methods / getUser() and getToken()": Both getUser() and getToken() return null when nobody is logged in and throw when User Accounts is not enabled or the player opted out; the examples wrap the calls in try/catch. |
+| `C225` | Progress and interaction event pairs share the same category and what values and differ only in action. | `Verified` | `Exact Match` | `Tier 1` | [Game Events](https://developers.poki.com/guide/game-events), section "Choosing event values": The page says progress pairs and interaction pairs should share category and what values, with only the action value changing; it shows the Unity measure call too. |
+| `C226` | Any Unexpected Behavior Detected warning in the Poki Inspector is resolved. | `Verified` | `Exact Match` | `Tier 1` | [Poki Inspector](https://developers.poki.com/guide/inspector), section "Check for Warnings": The Inspector shows Unexpected Behavior Detected when game functionality may disrupt the SDK, and the page tells developers to make sure this warning is resolved. |
+| `C227` | All game text lives in one place, such as a single .json file. | `Verified` | `Exact Match` | `Tier 1` | [Localization](https://developers.poki.com/guide/localization), section "Prepare early": The localization guide advises keeping all text in one place, for example a single .json file, so translation does not require hunting individual strings. |
+| `C228` | Text fields and layouts fit longer translated strings. | `Verified` | `Exact Match` | `Tier 1` | [Localization](https://developers.poki.com/guide/localization), section "Prepare early": The localization guide advises making text fields and layouts survive the longer strings that translations produce. |
+| `C229` | Each supported language and the fallback are tested with the Poki Inspector language selector. | `Verified` | `Exact Match` | `Tier 1` | [Localization](https://developers.poki.com/guide/localization), section "Detect the player's language": The page advises using the Poki Inspector language selector to test every supported language and confirm the fallback language behavior. |
+| `C230` | During soft release the error details section of the dashboard is monitored. | `Verified` | `Exact Match` | `Tier 1` | [Release process](https://developers.poki.com/guide/release-process), section "3. Soft Release": During the 2 to 3 week soft release Poki expects developers to monitor errors in the dashboard error details section, alongside performance, monetization and player feedback. |
+| `C232` | The animated thumbnail hides non-essential UI and keeps the action centered for the square crop. | `Verified` | `Exact Match` | `Tier 1` | [Your game page](https://developers.poki.com/guide/your-game-page), section "Animated thumbnails / Content guidelines": The animated thumbnail content guidelines advise hiding non-essential UI and centering the action because the square crop trims the edges. |
+| `C233` | Multiplayer games connect to existing servers or add bots so lobbies fill during the web fit test. | `Verified` | `Exact Match` | `Tier 1` | [Web fit test](https://developers.poki.com/guide/web-fit-test), section "Good to know": Since web fit test traffic is limited, multiplayer games are advised to connect to existing servers if they have players, or add bots to fill open spots. |
+| `C234` | Actions and buttons are introduced over the first few levels rather than all at once. | `Verified` | `Exact Match` | `Tier 1` | [Easy access and onboarding](https://developers.poki.com/guide/easy-access), section "Onboarding": The onboarding advice is to reveal actions and buttons gradually over the first few levels rather than presenting them all at the start. |
+| `C235` | Gameplay lets the player act continuously, without waiting or downtime. | `Verified` | `Exact Match` | `Tier 1` | [Engagement](https://developers.poki.com/guide/engagement), section "Ideas that work": The engagement guide advises continuous gameplay, saying games where the player can act constantly outperform those with waiting and downtime in every genre. |
+| `C236` | Early levels are easy to finish and difficulty scales up from there. | `Verified` | `Exact Match` | `Tier 1` | [Easy access and onboarding](https://developers.poki.com/guide/easy-access), section "Onboarding": The onboarding advice is a safe beginner environment: start with levels players finish easily and raise difficulty from there. |
+| `C237` | Rewarded prompts and notifications are kept few. | `Verified` | `Exact Match` | `Tier 1` | [Monetization tips](https://developers.poki.com/guide/monetization), section "Best practices": The rewarded video best practices say not to be pushy, since too many prompts and notifications reduce engagement. |
+| `C238` | Tutorials are visual and intuitive rather than text-heavy. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "What we expect - User interface and experience design": Under the expectations that Developer Support checks, not the hard requirements, Poki asks for tutorials designed to be visual and intuitive instead of text-heavy. |
+| `C239` | Receiving a reward is confirmed clearly with animation, sound or a visual celebration. | `Verified` | `Exact Match` | `Tier 1` | [Requirements](https://developers.poki.com/guide/requirements-quality), section "What we expect - Advertisement integration": Among the advertisement expectations, Poki asks games to clearly confirm a received reward through animation, sound, or a visual celebration. |
+| `C240` | When AI tools were used, visuals are clean, sharp and consistent before submission. | `Verified` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Working with AI - Before you submit": The pre-submission checklist in the Working with AI section lists clean, sharp, and consistent visuals as an item to confirm. |
+| `C241` | When AI tools helped write the game, all dialogue is reviewed for grammar, pacing and tone before submission. | `Verified` | `Exact Match` | `Tier 1` | [Content and player safety](https://developers.poki.com/guide/content-player-safety), section "Working with AI - Before you submit": The pre-submission checklist in the Working with AI section lists reviewing all dialogue for grammar, pacing, and tone. |
+| `C242` | AUDS updates and deletes need the secret returned on create or the game's admin token; the secret is never returned again, so store it when you will update userdata with it. | `Verified` | `Exact Match` | `Tier 1` | [AUDS: Arbitrary User Data Store](https://developers.poki.com/guide/auds), section "API reference - Create userdata / Update and Delete userdata": Updating or deleting AUDS userdata must supply the secret from creation or the admin token in the Authorization header; the secret is never returned again, so store it if you plan to update. |
+| `C243` | The thumbnail composition stays legible at both large and small tile sizes. | `Verified` | `Exact Match` | `Tier 1` | [Game thumbnail](https://developers.poki.com/guide/game-thumbnail), section "Poki-specific requirements": Under Poki-specific requirements the page asks that the thumbnail composition still read when the tile shrinks and that it be checked at both large and small sizes. |
+
+### Checklist Mapping
+
+| Item | Claims |
+| --- | --- |
+| `A1` | `C77`, `C205` |
+| `A2` | `C8`, `C78` |
+| `A3` | `C20` |
+| `A4` | `C94` |
+| `A5` | `C108` |
+| `A6` | `C98` |
+| `A7` | `C99`, `C100` |
+| `A8` | `C101` |
+| `A9` | `C104` |
+| `A10` | `C103` |
+| `A11` | `C102`, `C219` |
+| `A12` | `C222` |
+| `A13` | `C220` |
+| `A14` | `C107` |
+| `A15` | `C106` |
+| `B1` | `C176`, `C177` |
+| `B2` | `C22`, `C23`, `C180` |
+| `B3` | `C179` |
+| `B4` | `C223` |
+| `C1` | `C95` |
+| `C2` | `C87` |
+| `C3` | `C93` |
+| `C4` | `C112` |
+| `D1` | `C14` |
+| `D2` | `C16`, `C149`, `C214` |
+| `D3` | `C17`, `C92`, `C214` |
+| `D4` | `C15` |
+| `D5` | `C18` |
+| `D6` | `C30` |
+| `D7` | `C198` |
+| `D8` | `C82`, `C83` |
+| `D9` | `C115`, `C116` |
+| `D10` | `C117` |
+| `D11` | `C118` |
+| `D12` | `C225` |
+| `D13` | `C216` |
+| `E1` | `C10` |
+| `E2` | `C36` |
+| `E3` | `C88`, `C206` |
+| `E4` | `C38` |
+| `E5` | `C90` |
+| `E6` | `C49`, `C190` |
+| `E7` | `C39` |
+| `E8` | `C13`, `C114` |
+| `E9` | `C48` |
+| `E10` | `C40`, `C41` |
+| `E11` | `C42`, `C43` |
+| `E12` | `C44`, `C45` |
+| `E13` | `C11`, `C12` |
+| `E14` | `C97` |
+| `E15` | `C89` |
+| `E16` | `C192` |
+| `E17` | `C47`, `C239` |
+| `E18` | `C50`, `C237` |
+| `E19` | `C191` |
+| `E20` | `C165` |
+| `F1` | `C52`, `C53` |
+| `F2` | `C55`, `C56` |
+| `G1` | `C6` |
+| `G2` | `C21` |
+| `G3` | `C79`, `C80` |
+| `G4` | `C119`, `C120` |
+| `G5` | `C122` |
+| `G6` | `C121`, `C224` |
+| `G7` | `C123` |
+| `G8` | `C124`, `C125`, `C127`, `C128` |
+| `G9` | `C126` |
+| `G10` | `C129`, `C242` |
+| `H1` | `C3`, `C33` |
+| `H2` | `C29` |
+| `H3` | `C25` |
+| `H4` | `C113` |
+| `H5` | `C70` |
+| `H6` | `C188` |
+| `I1` | `C1` |
+| `I2` | `C2` |
+| `I3` | `C4` |
+| `I4` | `C5` |
+| `I5` | `C26` |
+| `I6` | `C31` |
+| `I7` | `C182`, `C183` |
+| `I8` | `C28`, `C181` |
+| `I9` | `C234`, `C238` |
+| `J1` | `C34` |
+| `J2` | `C208`, `C228` |
+| `J3` | `C227` |
+| `J4` | `C184`, `C185` |
+| `J5` | `C186` |
+| `J6` | `C187` |
+| `J7` | `C229` |
+| `K1` | `C37`, `C96` |
+| `K2` | `C105` |
+| `K3` | `C221` |
+| `L1` | `C51` |
+| `L2` | `C212` |
+| `L3` | `C66` |
+| `L4` | `C233` |
+| `M1` | `C58` |
+| `M2` | `C59` |
+| `M3` | `C60` |
+| `M4` | `C61` |
+| `M5` | `C62` |
+| `M6` | `C63` |
+| `M7` | `C65` |
+| `M8` | `C71` |
+| `M9` | `C72`, `C193` |
+| `M10` | `C199` |
+| `M11` | `C201` |
+| `M12` | `C73` |
+| `M13` | `C74` |
+| `M14` | `C75` |
+| `M15` | `C240`, `C241` |
+| `M16` | `C67` |
+| `M17` | `C189` |
+| `M18` | `C235` |
+| `M19` | `C236` |
+| `N1` | `C9` |
+| `N2` | `C9`, `C54` |
+| `N3` | `C27`, `C86` |
+| `O1` | `C131` |
+| `O2` | `C24`, `C140` |
+| `O3` | `C132`, `C133` |
+| `O4` | `C243` |
+| `O5` | `C134`, `C135`, `C136` |
+| `O6` | `C141`, `C142`, `C143`, `C144`, `C145` |
+| `O7` | `C146`, `C232` |
+| `P1` | `C196` |
+| `P2` | `C197` |
+| `P3` | `C85` |
+| `P4` | `C215` |
+| `P5` | `C226` |
+| `P6` | `C195` |
+| `P7` | `C155` |
+| `P8` | `C157`, `C158`, `C178` |
+| `P9` | `C164`, `C230` |
+| `P10` | `C173` |
+| Fact 1 | `C64` |
+| Fact 2 | `C210`, `C211` |
+| Fact 3 | `C76` |
+| Fact 4 | `C57`, `C202` |
+| Fact 5 | `C159`, `C204` |
+| Fact 6 | `C152`, `C153`, `C154` |
+| Fact 7 | `C147`, `C148`, `C156` |
+| Fact 8 | `C148`, `C156` |
+| Fact 9 | `C151` |
+| Fact 10 | `C150` |
+| Fact 11 | `C160`, `C161` |
+| Fact 12 | `C162` |
+| Fact 13 | `C163`, `C166` |
+| Fact 14 | `C91` |
+| Fact 15 | `C139` |
+| Fact 16 | `C110` |
+| Fact 17 | `C109` |
+| Fact 18 | `C111` |
+| Fact 19 | `C137`, `C138` |
+| Fact 20 | `C194` |
+| Fact 21 | `C84` |
+| Fact 22 | `C203` |
+| Fact 23 | `C167`, `C168`, `C169` |
+| Fact 24 | `C170` |
+| Fact 25 | `C171`, `C172` |
+| Fact 26 | `C200` |
+| Fact 27 | `C174`, `C175` |
 
 ### Manual Download Queue
 
@@ -221,12 +413,6 @@ None.
 
 ### Proposed Source Refinements
 
-1. `C7` (Needs Qualification): The claim states an absolute ban and drops the approved exceptions the same line references. Use instead, as required: The game makes no external requests, which Poki blocks by default, except resources approved under the external resources policy.
-2. `C19` (Needs Qualification): The claim omits the page's stated edge case allowing dress-up games to call commercialBreak() when switching clothing categories. Use instead, as required: commercialBreak() fires only when leaving a pause and heading back into gameplay, never from gameplay into a level select; dress-up games may also fire it when switching clothing categories.
-3. `C32` (Needs Qualification): The claim is tagged recommended, but the page phrases it as a checked standard without softening, so it understates the strength. Use instead, as required: Tutorials are visual and intuitive rather than text-heavy.
-4. `C35` (Needs Qualification): The claim drops the text-heavy scope that the section heading attaches to the whole localization list. Use instead, as recommended: Text-heavy games that localize keep text fields and layouts flexible enough for longer translations.
-5. `C46` (Needs Qualification): The claim is tagged recommended, but the page states it as a checked ad-integration standard with no advisory wording. Use instead, as required: Receiving a reward is confirmed clearly with animation, sound or a visual celebration.
-6. `C68` (Needs Qualification): The claim is a statement about decline reasons, which the page gives as information rather than a rule; tag it fact. Use instead, as fact: Buggy or broken gameplay is one of the most frequent quality reasons Poki declines a game.
-7. `C69` (Needs Qualification): The claim reports a decline reason, which the page gives as information with no numeric limit; tag it fact. Use instead, as fact: Excessive load size or poor performance is one of the most frequent quality reasons Poki declines a game.
-8. `C81` (Needs Qualification): The claim reads as a permission tagged required; the binding rule is that the server needs approval through the standard process before use. Use instead, as required: Externally hosted multiplayer servers are used only after Poki approves them through the CSP request process.
-9. `C130` (Needs Qualification): The claim makes storing the secret unconditional and drops the page's condition that it is needed only to update the entry later. Use instead, as required: A game that will update AUDS userdata later stores the secret returned on create, because it is never returned again.
+1. Applied: 12 rows replace research claims that a verifier corrected and another verifier confirmed; the checklist uses the corrected wording: `C205` (was `C7`), `C206` (was `C19`), `C208` (was `C35`), `C210` (was `C68`), `C211` (was `C69`), `C212` (was `C81`), `C238` (was `C32`), `C239` (was `C46`), `C240` (was `C217`), `C241` (was `C218`), `C242` (was `C130`), `C243` (was `C231`).
+2. Applied: 24 rows are rules that the research missed; a verifier added them from the page and another verifier confirmed them: `C214`, `C215`, `C216`, `C219`, `C220`, `C221`, `C222`, `C223`, `C224`, `C225`, `C226`, `C227`, `C228`, `C229`, `C230`, `C232`, `C233`, `C234`, `C235`, `C236`, `C237`, `C240`, `C241`, `C243`.
+3. Applied: 3 rows name the section without a summary, because the research summary followed the wording of the page too closely: `C165`, `C189`, `C202`.

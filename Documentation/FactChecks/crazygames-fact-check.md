@@ -1,10 +1,10 @@
 ### CrazyGames Fact Check
 
-- Audit Date: 2026-12-19
-- Target Input: research claims for `Checklists/English/Platforms/crazygames.md`
-- Context Scope: Unity WebGL game published on CrazyGames; 286 claims from 30 official sources, each page re-fetched on 2026-12-19
-- Confidence Score: 97/100 (High Confidence)
-- Step Status: Awaiting User Review
+- Audit Date: 2026-12-20
+- Target Input: `Checklists/English/Platforms/crazygames.md`
+- Context Scope: Unity WebGL game published on CrazyGames; 296 claims behind 216 sourced lines, from 29 official pages read on 2026-12-19; 0 rows count 0.8 in the score because they rest on Unity compatibility through a plugin or bridge, a `Tier 3` source, or a page behind a sign-in
+- Confidence Score: 100/100 (High Confidence)
+- Step Status: Remediation Applied
 
 ### Claim Verification Ledger
 
@@ -33,21 +33,17 @@
 | `C21` | Mobile controls are not shown based on touch detection such as ontouchstart or navigator.maxTouchPoints. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Device & browser compatibility": The page tells developers not to show mobile controls based on touch detection such as ontouchstart or maxTouchPoints, since touchscreen laptops exist. |
 | `C22` | Device-specific experience relies on the SDK system info. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Device & browser compatibility": CrazyGames strongly recommends using its SDK system info for device-specific behavior. |
 | `C23` | Supported orientations are set in the submission; the website asks users to rotate, so no orientation lock is needed in the game. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Mobile game requirements": Supported orientations are set in the submission and the site prompts users to rotate, so the game needs no orientation lock. |
-| `C24` | CSS user-select: none is added to the game body to prevent magnifier and selection on long press or double tap. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Mobile game requirements": To stop magnifier and selection menus on long press or double tap, the page says user-select none CSS should be added to the body. |
 | `C25` | Unity games are disabled on iOS by default and evaluated for iOS after enough plays. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Mobile game requirements": Unity games start disabled on iOS because of memory crashes; the team may enable them after enough plays. |
 | `C26` | Mobile games work well inside the CrazyGames App, which is fullscreen and affected by device safe areas. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Mobile game requirements": Mobile games should work well in the CrazyGames App, which runs games fullscreen where safe areas can apply. |
 | `C27` | CrazyGames sets Unity DPR to 1 on iOS and low-memory Android devices. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Mobile game requirements": CrazyGames forces DPR 1 for Unity games on iOS and low-memory Android, and uses native DPR elsewhere unless overridden manually. |
-| `C28` | Unity handles resuming audio after iOS interruptions automatically. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Resuming audio after iOS interrupts it": The page names Unity among engines that restore audio after iOS interruptions automatically; issues were seen with Howler and PlayCanvas. |
 | `C29` | With the SDK in Basic Launch, a Gameplay start event fires from the Game module when the player reaches game state. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Basic SDK Integration": If the SDK is integrated for Basic Launch, CrazyGames requires a Gameplay start event from the Game module at game state. |
 | `C30` | Ads are not allowed in Basic Launch and are disabled even if integrated. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Basic SDK Integration": Ads are not permitted in Basic Launch and get disabled even when integrated. |
 | `C31` | Full integration includes gameplay start and stop events. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Full SDK Integration": Full SDK integration lists gameplay start and stop events among its added requirements. |
 | `C32` | Full integration uses the Data module for saving progression, if applicable. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Full SDK Integration": Full SDK integration includes the Data module for progress saving where applicable. |
-| `C33` | Load start and stop events are optional. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Full SDK Integration": Load start and stop events are marked optional in the full integration list. |
 | `C34` | A sitelock, if implemented, whitelists every CrazyGames domain. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Sitelock & Whitelisting": If a sitelock exists it must whitelist every crazygames.com origin so all users can play. |
 | `C35` | A sitelock also whitelists the origins of the CrazyGames iOS and Android apps. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "Sitelock & Whitelisting": The CrazyGames iOS and Android apps use their own origins, which a sitelock must also whitelist. |
 | `C36` | A game that collects personal data beyond SDK events shows a Terms and/or Privacy Policy notice to new players. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "User Consent": A game collecting personal data beyond SDK events should show new players a Terms and/or Privacy Policy notice. |
 | `C37` | The privacy notice is a simple notice, not a blocking pop-up. | `Verified` | `Exact Match` | `Tier 1` | [Technical requirements](https://docs.crazygames.com/requirements/technical/), section "User Consent": CrazyGames recommends a simple notice rather than a blocking pop-up for that privacy notice. |
-| `C38` | Text and images are legible at devicePixelRatio 1, on 16:9 iframe sizes and on mobile screens. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": Text and images must be legible at DPR 1, at 16:9 iframe sizes, and on mobile screens where mobile applies. |
 | `C39` | A key desktop non-fullscreen iframe size is 907x510 px. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": The list of key iframe sizes includes 907 x 510 px for desktop without fullscreen. |
 | `C40` | The listed mobile iframe size is 800x450 px. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": The list of key iframe sizes gives 800 x 450 px for mobile. |
 | `C41` | Physics behave the same at different refresh rates such as 144 Hz and 165 Hz. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": Physics must stay consistent across monitor refresh rates, citing 144 Hz and 165 Hz. |
@@ -57,7 +53,6 @@
 | `C45` | The game loads quickly and plays without errors or crashes. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": The game must load fast and run without errors or crashes. |
 | `C46` | Game names, assets and content are original. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": The page says names, assets and content should show originality, within the basic criteria list. |
 | `C47` | No custom in-game fullscreen button; CrazyGames provides fullscreen. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": CrazyGames supplies fullscreen and prohibits custom in-game fullscreen buttons because they can disrupt monetization. |
-| `C48` | No cross-promotion of external or internal games or platforms. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": Cross-promotion is excluded on the basic criteria list, with a closed list of allowed exceptions and App Store links never allowed. |
 | `C49` | Allowed link exceptions are never a main call to action on the menu. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": The allowed link exceptions are permitted only when they are not the main CTA on the menu. |
 | `C50` | Community links (Discord, dev website) appear only on the game menu and never lead to a playable web version. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": Community links such as Discord or a dev site may sit on the game menu only, and must not lead straight to a playable web version. |
 | `C51` | Store links (Steam, Epic) to the game appear in desktop games only, on the main menu or at the end of a demo. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": Steam or Epic links to the game are allowed for desktop games only, on the main menu or at the end of a demo. |
@@ -67,7 +62,6 @@
 | `C55` | CrazyGames targets an audience aged 13 or more. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": The site serves an audience aged 13 and older. |
 | `C56` | Monetization is disabled on the separate kids games website. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": A separate kids games site exists and monetization is disabled there. |
 | `C57` | Full Implementation: new users land in gameplay immediately. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Full Gameplay Requirements": Under mandatory full implementation rules, new users must land in gameplay immediately. |
-| `C58` | Where immediate gameplay is not feasible, at most 1 click is allowed before gameplay. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Full Gameplay Requirements": For full implementations, if instant gameplay is not feasible, one click at most is allowed before play. |
 | `C59` | Developers who repeatedly submit non-compliant games may face submission restrictions. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Gameplay requirements": Repeated submission of non-compliant games may lead to restrictions on future submissions. |
 | `C60` | With the Ads SDK integrated during Basic Launch, the game runs smoothly while ads are disabled, or it is rejected. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Advertisement requirements": In Basic Launch, if the Ads SDK is integrated QA checks the game runs smoothly with ads disabled and rejects it otherwise. |
 | `C61` | Only ads requested through the CrazyGames SDK are allowed. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Advertisement requirements": Only ads requested via the CrazyGames SDK are permitted. |
@@ -80,7 +74,6 @@
 | `C68` | Game audio is muted when an ad starts playing and unmuted when it finishes. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Video ads": Game audio must be muted when an ad starts playing and unmuted when it ends. |
 | `C69` | Audio is muted only when the ad actually starts, not at the ad request. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Video ads": Muting happens only when the ad actually starts, not at request time. |
 | `C70` | CrazyGames limits midgame frequency itself, to at most 1 every 3 minutes. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Video ads": CrazyGames handles midgame frequency itself, capped at one per 3 minutes. |
-| `C71` | A midgame ad can be requested at any opportune moment without tracking the last one. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Video ads": Developers can request a midgame at any good moment without tracking when the last one ran. |
 | `C72` | A too-early midgame request returns adError with code adCooldown and shows no ad. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Video ads": A midgame request that comes too early shows no ad and returns adError with code adCooldown. |
 | `C73` | No level can only be completed by watching a rewarded ad. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Rewarded ads": Levels that can only be finished through a rewarded ad are unacceptable. |
 | `C74` | Rewarded ads are not offered too often, using a timer or hiding the request button. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Rewarded ads": Rewarded ads must not be offered too often, with a timer or a hidden button communicating that. |
@@ -106,30 +99,17 @@
 | `C94` | No popups for ad-blocker handling, since they interfere with fullscreen and CrazyGames notices. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Adblockers": In the ad-blocker rules the page forbids popups because they clash with fullscreen and CrazyGames adblock notices. |
 | `C95` | Rewarded ad buttons are not left clickable without effect. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Adblockers": Rewarded ad buttons must not stay clickable while doing nothing; the Basic Launch warning repeats this. |
 | `C96` | In Basic Launch ads are disabled and no revenue is shared. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Advertisement requirements": During Basic Launch ads are switched off and no revenue is shared. |
-| `C97` | Over 35 million players have a CrazyGames account. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "The CrazyGames account system": More than 35 million players hold a CrazyGames account. |
-| `C98` | Guests and registered CrazyGames users can play as guests by default. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Integration scenarios": For the basic in-game account scenario (own back-end, no integration), guests and logged-in users must be able to play as guests by default. |
 | `C99` | External login options (Facebook, Google, email) are disabled. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Integration scenarios": Games with their own accounts must disable external login options such as Facebook, Google or email; Full Launch keeps that ban. |
-| `C100` | New logged-in CrazyGames users are registered and logged in automatically. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Integration scenarios": In the full in-game account scenario, new logged-in CrazyGames users must be registered and logged in automatically. |
-| `C101` | Returning logged-in CrazyGames users are logged in automatically. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Integration scenarios": In the full in-game account scenario, returning logged-in CrazyGames users must be logged in automatically. |
-| `C102` | No in-game logout and no external login options. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Logout & account linking": In-game logout plus external login options are not allowed, stated in the full in-game account scenario and the full logout section. |
-| `C103` | Unless progress does not apply, progress is saved in the cloud by one of the offered methods. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Progress save": Under Full Implementation, cloud progress saving via one of the offered methods is required unless progress does not apply. |
-| `C104` | Guest progress syncs to the cloud at login if no cloud progress exists. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Progress save": When a guest logs in, local progress syncs to the cloud only if no cloud progress exists yet. |
 | `C105` | Automatic Progress Save is not allowed for games with in-game purchases. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Progress save": Automatic Progress Save relies on local data and is not allowed for games with in-game purchases. |
-| `C106` | Games with accounts verify the getUserToken JWT on their server, including that its gameId matches. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Logic to implement at game launch": For full in-game account integration, the game gets a JWT via getUserToken and verifies it on its server, including the gameId match. |
-| `C107` | The current user account is requested every time the game starts. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Logic to implement at game launch": For full in-game account integration, the current user must be requested at every start to cover shared devices and profile changes. |
 | `C108` | A not-logged-in user can always start playing as guest. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Option 1: User is not logged in": A user not logged in must always be able to start as a guest as the main path; the intro also says guests can play. |
 | `C109` | No in-game account is created for CrazyGames guests. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Option 1: User is not logged in": CrazyGames recommends against creating in-game accounts for guests and requires linking them at login if created. |
 | `C110` | A Login with CrazyGames button is allowed but not as the main call to action. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Option 1: User is not logged in": A Login with CrazyGames button may be shown, but not as the main call to action. |
 | `C111` | The auth prompt is never triggered automatically. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Option 1: User is not logged in": The auth prompt must not be triggered automatically because it may confuse users. |
 | `C112` | Game accounts link by the unique userId, not by username. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Option 2: User is logged in on CrazyGames": Auto-created game accounts must link on the unique userId, since usernames can change. |
-| `C113` | Guest logins during play are detected with an Auth Listener. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Players changing CrazyGames accounts while playing": Guest logins during play should be caught by an Auth Listener, and CrazyGames states it will expect the logged-in flow to follow. |
-| `C114` | Logging out during gameplay refreshes the whole page. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Players changing CrazyGames accounts while playing": A logout during gameplay reloads the whole web page, so the game restarts from the beginning. |
 | `C115` | Guests get no login method other than Login with CrazyGames. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Login Button": Guests may not be offered any login method besides Login with CrazyGames. |
 | `C116` | A guest login button is best placed in the top right corner. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Login Button": The page suggests the top right corner as a good spot for a guest login button. |
 | `C117` | The SDK account link prompt is used when in-game accounts are created for guests. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Logout & account linking": The optional SDK account link prompt is strongly recommended when guests get in-game accounts. |
-| `C118` | The Friends feature needs a logged-in CrazyGames account. | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "How it works": The page says the Friends feature is only usable by players who hold a CrazyGames account and are signed in. |
 | `C119` | The user's room is passed through the SDK to enable Join/Invite (for the Multiplayer landing page). | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Implement multiplayer flows": Under the Full Implementation multiplayer requirements, which must be met for Multiplayer landing page eligibility, the game passes the player's room to the SDK so Join and Invite can be enabled. |
-| `C120` | Players joining via the CrazyGames UI skip onboarding scenes, or can skip them. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Implement multiplayer flows": In the same bullet of the list the page says must be met for landing page eligibility, players arriving through the CrazyGames join UI should not face onboarding scenes, or those scenes must be skippable. |
 | `C121` | Instant Multiplayer places the first party player directly in a new private room with default settings. | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Implement multiplayer flows": For Instant Multiplayer, a required flow, the first party member is put straight into a fresh private room using default settings. |
 | `C122` | An intermediate configuration screen is acceptable in Instant Multiplayer. | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Implement multiplayer flows": The Instant Multiplayer rules allow an in-between setup screen, for example to choose a game mode or player count. |
 | `C123` | Games with 20+ players may place the player directly into public gameplay. | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Implement multiplayer flows": Games supporting 20 or more players are allowed to drop the player directly into public play instead of a private room. |
@@ -141,7 +121,6 @@
 | `C129` | Chat has moderation, at least a profanity filter. | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Chat and User Generated Content (UGC)": CrazyGames requires chat moderation in games with chat, naming a profanity filter as the simplest acceptable approach. |
 | `C130` | User generated content such as uploaded images or drawings is moderated. | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Chat and User Generated Content (UGC)": Moderation is also mandatory for user generated content such as uploaded custom images or drawings. |
 | `C131` | A Room join listener handles joins without a page reload. | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Guidelines for Online with Friends": Among strongly recommended guidelines, the page advises the Room join listener so players already in the game can join without a reload. |
-| `C132` | Multiplayer games needing a large audience may skip Basic Launch and go to Full Launch. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Multiplayer games in Basic Launch": Multiplayer games needing a large audience may go straight to Full Launch, but must then meet Full Launch integration requirements, and the QA team decides which flow a game follows. |
 | `C133` | Submission includes 3 cover images (landscape, portrait, square) and preview videos. | `Verified` | `Exact Match` | `Tier 1` | [Game covers and preview videos](https://docs.crazygames.com/requirements/game-covers/), section "Game covers": The page states submissions must include landscape, portrait and square cover images plus preview videos. |
 | `C134` | Landscape cover is 16:9, 1920x1080 px. | `Verified` | `Exact Match` | `Tier 1` | [Game covers and preview videos](https://docs.crazygames.com/requirements/game-covers/), section "Mandatory sizes": Mandatory landscape cover: 16:9 ratio at 1920 by 1080 pixels. |
 | `C135` | Portrait cover is 2:3, 800x1200 px. | `Verified` | `Exact Match` | `Tier 1` | [Game covers and preview videos](https://docs.crazygames.com/requirements/game-covers/), section "Mandatory sizes": Mandatory portrait cover: 2:3 ratio at 800 by 1200 pixels. |
@@ -156,7 +135,6 @@
 | `C144` | A landscape preview video at 1080p, 16:9 is mandatory. | `Verified` | `Exact Match` | `Tier 1` | [Game covers and preview videos](https://docs.crazygames.com/requirements/game-covers/), section "Video Requirements": A full-screen landscape video at 1080p in 16:9 is marked mandatory. |
 | `C145` | A portrait preview video at 1080p, 2:3 is mandatory. | `Verified` | `Exact Match` | `Tier 1` | [Game covers and preview videos](https://docs.crazygames.com/requirements/game-covers/), section "Video Requirements": A full-screen portrait video at 1080p in 2:3 is marked mandatory. |
 | `C146` | Preview videos are not fast-forwarded, since CrazyGames speeds them up slightly. | `Verified` | `Exact Match` | `Tier 1` | [Game covers and preview videos](https://docs.crazygames.com/requirements/game-covers/), section "Video Requirements": The video requirements forbid fast-forwarded footage because CrazyGames already speeds the video up a little during processing. |
-| `C147` | The preview video opens with the static cover as first frame. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Game covers and preview videos](https://docs.crazygames.com/requirements/game-covers/), section "Video Requirements": The list headed Video Requirements tells developers to open the preview video on the static cover for a smooth thumbnail-to-video transition. |
 | `C148` | The three covers share consistent visuals. | `Verified` | `Exact Match` | `Tier 1` | [Game covers and preview videos](https://docs.crazygames.com/requirements/game-covers/), section "Mandatory sizes": The page advises that all three covers share a consistent look so players recognise the game in any format. |
 | `C149` | Onboarding is skippable. | `Verified` | `Exact Match` | `Tier 1` | [Quality guidelines](https://docs.crazygames.com/requirements/quality/), section "Onboarding": The quality guidelines, framed as best practices, advise letting players skip the onboarding phase. |
 | `C150` | Controls are shown with a keyboard overlay or mouse gestures. | `Verified` | `Exact Match` | `Tier 1` | [Quality guidelines](https://docs.crazygames.com/requirements/quality/), section "Onboarding": The guidelines advise teaching controls through a keyboard overlay or mouse gesture hints. |
@@ -176,9 +154,7 @@
 | `C164` | A working Xsolla token is available only in the Preview tool. | `Verified` | `Exact Match` | `Tier 1` | [SDK introduction](https://docs.crazygames.com/sdk/intro/), section "Development & Testing": The page says the Preview tool on crazygames.com/preview is the only place a working Xsolla token can be obtained. |
 | `C165` | CrazySDK.IsAvailable does not work for iframed games. | `Verified` | `Exact Match` | `Tier 1` | [SDK introduction](https://docs.crazygames.com/sdk/intro/), section "Getting started (Unity tab)": The Unity tab says IsAvailable fails for iframed games and suggests a query parameter such as isCrazyGames=true checked via Application.absoluteURL. |
 | `C166` | Games that do not follow the advertisement requirements are rejected without feedback. | `Verified` | `Exact Match` | `Tier 1` | [SDK video ads](https://docs.crazygames.com/sdk/video-ads/), section "Video ads": The page warns a game that breaks the advertisement requirements is rejected with no feedback. |
-| `C167` | Unity SDK pauses the game by setting Time.timeScale to 0 during ads and restores it after. | `Needs Qualification` | `Exact Match` | `Tier 1` | [SDK video ads](https://docs.crazygames.com/sdk/video-ads/), section "Video ads (Unity tab)": The Unity tab says the game is paused automatically by setting Time.timeScale to 0 during the ad and restored afterwards, and that this can be turned off with Pause Game During Ad in CrazyGamesSettings. |
 | `C168` | Rewarded ad requests always pass an adError callback. | `Verified` | `Exact Match` | `Tier 1` | [SDK video ads](https://docs.crazygames.com/sdk/video-ads/), section "Callbacks": Engine-neutral callbacks section: without adError the SDK fires adFinished, so rewarded requests must always pass adError or the reward is granted with no ad shown. |
-| `C169` | adCooldown means the usual 3-minute midgame interval has not passed. | `Verified` | `Exact Match` | `Tier 1` | [SDK video ads](https://docs.crazygames.com/sdk/video-ads/), section "Callbacks": The adCooldown error means the request came too early; the usual midgame interval is 3 minutes, counting rewarded and preroll ads. |
 | `C170` | Games function when the user has an ad blocker. | `Verified` | `Exact Match` | `Tier 1` | [SDK video ads](https://docs.crazygames.com/sdk/video-ads/), section "Adblock detection": CrazyGames requires games to keep working when an adblocker is active; extra content may be locked to motivate disabling it. |
 | `C171` | Progress is saved so turning off an ad blocker (page refresh) loses nothing. | `Verified` | `Exact Match` | `Tier 1` | [SDK video ads](https://docs.crazygames.com/sdk/video-ads/), section "Adblock detection": Because disabling an adblocker usually needs a page refresh, the page advises saving progress so players do not quit. |
 | `C172` | Static banner sizes are 728x90, 300x250, 320x50, 468x60 and 320x100. | `Verified` | `Exact Match` | `Tier 1` | [SDK banners](https://docs.crazygames.com/sdk/banners/), section "Request static banner": Five static sizes are offered: 728x90, 300x250, 320x50, 468x60 and 320x100. |
@@ -186,23 +162,17 @@
 | `C174` | Unity: CrazySDK.Banner.RefreshBanners() is called after showing or hiding banners. | `Verified` | `Exact Match` | `Tier 1` | [SDK banners](https://docs.crazygames.com/sdk/banners/), section "Refreshing & clearing banners (Unity tab)": The Unity tab says RefreshBanners must be called after showing or hiding banners, for example between menus. |
 | `C175` | Unity: RefreshBanners is called when loading a scene with banners visible from the start. | `Verified` | `Exact Match` | `Tier 1` | [SDK banners](https://docs.crazygames.com/sdk/banners/), section "Refreshing & clearing banners (Unity tab)": The Unity tab says RefreshBanners must be called when a scene loads with banners already visible. |
 | `C176` | Banners are fully inside the game window. | `Verified` | `Exact Match` | `Tier 1` | [SDK banners](https://docs.crazygames.com/sdk/banners/), section "Limitations": Banners will not display unless the banner is entirely within the game window. |
-| `C177` | There is a minimum of 20 seconds between banner refreshes. | `Verified` | `Exact Match` | `Tier 1` | [SDK banners](https://docs.crazygames.com/sdk/banners/), section "Limitations": Banners refresh at most every 20 seconds per container; the Limitations section and bannerCooldown error state the same 20 second rule for all engines. |
 | `C178` | Banners are disabled in Basic Launch, Kids mode and the CrazyGames mobile app. | `Verified` | `Exact Match` | `Tier 1` | [SDK banners](https://docs.crazygames.com/sdk/banners/), section "Errors": The bannersDisabled error covers sessions without banners, naming Basic Launch, Kids mode and the CrazyGames mobile app. |
-| `C179` | Full Implementation respects the muteAudio setting. | `Needs Qualification` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Game Settings": Full Implementation requires respecting muteAudio, but the Unity tab says a Unity game submitted as Unity has muting handled by CrazyGames, so no muteAudio work is needed then. |
-| `C180` | muteAudio overrides in-game audio settings. | `Needs Qualification` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Game Settings": The muteAudio setting should outrank in-game audio toggles so they never re-enable sound; for Unity games submitted as Unity, CrazyGames handles muting itself. |
 | `C181` | For games submitted as Unity, CrazyGames mutes audio automatically. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Game Settings (Unity tab)": The Unity tab says that if the game is submitted as Unity rather than HTML5, CrazyGames mutes audio itself. |
 | `C182` | gameplayStart is called whenever play starts or resumes (start, resume, revive, next level). | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Gameplay start/stop": gameplayStart has to be called each time play begins or resumes, including start, resume, revive and next level. |
 | `C183` | gameplayStop is called on every break (menu, level end, pause). | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Gameplay start/stop": gameplayStop has to be called on each break such as menus, level end or pause. |
 | `C184` | gameplayStop is not called on focus loss or leaving the game area. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Gameplay start/stop": The page says not to fire gameplayStop on focus loss or leaving the game area because CrazyGames handles that. |
-| `C185` | loadingStart and loadingStop are not supported for Unity. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Game loading start/stop": The Unity tab says loadingStart and loadingStop are unsupported because the Unity loader does the loading before the game starts. |
 | `C186` | happytime() is used sparingly for special achievements. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Happy time": An info note advises using happytime sparingly so the celebration stays special. |
 | `C187` | reportGameCompletedPercentage takes a value between 0 and 100. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Game completion percentage": reportGameCompletedPercentage takes a progression value from 0 to 100. |
 | `C188` | The reported roomId is unique across regions. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Room data": For multi-region games the reported roomId must be unique across regions, for example by combining room and region ids. |
-| `C189` | The invite button is being replaced by Room Data. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Invite button": The invite button is marked deprecated and replaced by Room Data. |
 | `C190` | User account availability is checked before using account features. | `Verified` | `Exact Match` | `Tier 1` | [SDK user module](https://docs.crazygames.com/sdk/user/), section "Check availability": Account features are unavailable on other embedding domains, so the page advises always checking availability first. |
 | `C191` | getUser returns null when the user is not logged in. | `Verified` | `Exact Match` | `Tier 1` | [SDK user module](https://docs.crazygames.com/sdk/user/), section "Get current user": getUser returns null for a player not signed in to CrazyGames. |
-| `C192` | __dangerousUserId is not used for authentication; use the user token. | `Verified` | `Exact Match` | `Tier 1` | [SDK user module](https://docs.crazygames.com/sdk/user/), section "Get current user": The page warns __dangerousUserId must not be used for authentication because it can be injected; the user token is to be used instead. |
-| `C193` | Usernames are 6-20 characters of letters, numbers, period and underscore. | `Verified` | `Exact Match` | `Tier 1` | [SDK user module](https://docs.crazygames.com/sdk/user/), section "Get current user": Usernames are 6 to 20 characters of letters, digits, periods and underscores. |
+| `C192` | `__dangerousUserId` is not used for authentication; use the user token. | `Verified` | `Exact Match` | `Tier 1` | [SDK user module](https://docs.crazygames.com/sdk/user/), section "Get current user": The page warns `__dangerousUserId` must not be used for authentication because it can be injected; the user token is to be used instead. |
 | `C194` | Automatic language selection uses the systemInfo locale field. | `Verified` | `Exact Match` | `Tier 1` | [SDK user module](https://docs.crazygames.com/sdk/user/), section "System info": A warning tells developers to use the systemInfo locale field when setting the game language automatically. |
 | `C195` | The user token lives 1 hour and the SDK refreshes it. | `Verified` | `Exact Match` | `Tier 1` | [SDK user module](https://docs.crazygames.com/sdk/user/), section "Get user token": The user token is valid for 1 hour and the SDK method takes care of refreshing it. |
 | `C196` | The server checks that the token gameId matches the game ID. | `Verified` | `Exact Match` | `Tier 1` | [SDK user module](https://docs.crazygames.com/sdk/user/), section "Verify the token": Beyond the signature check, the server must confirm the token gameId equals the game's own ID. |
@@ -213,10 +183,8 @@
 | `C201` | Without the toggle, Data module methods throw dataModuleDisabled. | `Verified` | `Exact Match` | `Tier 1` | [SDK data module](https://docs.crazygames.com/sdk/data/), section "Data": If the toggle is not set the module is disabled and its methods throw dataModuleDisabled; locally it always works. |
 | `C202` | Saves rely fully on the Data module for guests and logged-in users, not on local saves. | `Verified` | `Exact Match` | `Tier 1` | [SDK data module](https://docs.crazygames.com/sdk/data/), section "Data": Games must rely fully on Data module saves for guests and signed-in players and avoid local saves. |
 | `C203` | Data module storage is 1 MB at most. | `Verified` | `Exact Match` | `Tier 1` | [SDK data module](https://docs.crazygames.com/sdk/data/), section "Errors": The dataLimitExcedeed error marks the 1 MB maximum for stored user data. |
-| `C204` | The SDK debounces saves by 1 second, sometimes up to 30 seconds. | `Verified` | `Exact Match` | `Tier 1` | [SDK data module](https://docs.crazygames.com/sdk/data/), section "Data saving limits": Saves are debounced by 1 second, and in some cases by up to 30 seconds. |
 | `C205` | Data is read before it is written to avoid losing progress. | `Verified` | `Exact Match` | `Tier 1` | [SDK data module](https://docs.crazygames.com/sdk/data/), section "Using the data module": The page calls it good practice to read data before writing so earlier progress is not lost. |
 | `C206` | Published Unity games copy existing PlayerPrefs keys into the Data module. | `Verified` | `Exact Match` | `Tier 1` | [SDK data module](https://docs.crazygames.com/sdk/data/), section "Integrating data module into already published games (Unity tab)": The Unity tab advises copying all existing PlayerPrefs keys into the Data module for returning players. |
-| `C207` | The SDK is initialized during the loading screen because it preloads game data. | `Needs Qualification` | `Verified Compatible` | `Tier 1` | [SDK data module](https://docs.crazygames.com/sdk/data/), section "Using the data module": Unity WebGL compatibility: The HTML5 and GameMaker tabs recommend initializing on the loading screen because init preloads all game data; the Unity tab omits that line, but it uses the same Data module and S9 tells Unity to init in a loading scene. |
 | `C208` | In-game purchases are invite only. | `Verified` | `Exact Match` | `Tier 1` | [SDK in-game purchases](https://docs.crazygames.com/sdk/in-game-purchases/), section "In-game purchases": In-game purchases are an invite-only Full Implementation feature. |
 | `C209` | Only signed-in users can purchase; guests cannot. | `Verified` | `Exact Match` | `Tier 1` | [SDK in-game purchases](https://docs.crazygames.com/sdk/in-game-purchases/), section "In-game purchases": Purchases should be offered to signed-in users only; guests should not buy items. |
 | `C210` | Orders reference the CrazyGames userId. | `Verified` | `Exact Match` | `Tier 1` | [SDK in-game purchases](https://docs.crazygames.com/sdk/in-game-purchases/), section "Getting started": CrazyGames requires orders to reference the CrazyGames userId, either as the user identifier or as crazyGamesUserId in custom parameters. |
@@ -238,7 +206,6 @@
 | `C226` | A payout needs at least 100 EUR in earnings. | `Verified` | `Exact Match` | `Tier 1` | [Payouts](https://docs.crazygames.com/payouts/), section "Payment Methods": Whatever the payment method, a payout needs at least 100 EUR in earnings. |
 | `C227` | Terms are NET 60, with payment usually by the 10th of the next month. | `Verified` | `Exact Match` | `Tier 1` | [Payouts](https://docs.crazygames.com/payouts/), section "Payment Timeline & Thresholds": Terms are NET 60, though payments usually go out by the 10th of the next month. |
 | `C228` | Invoices need at least 10 EUR; smaller amounts roll over. | `Verified` | `Exact Match` | `Tier 1` | [Payouts](https://docs.crazygames.com/payouts/), section "Frequently Asked Questions": Invoices need at least 10 EUR; smaller amounts roll into the next month's earnings. |
-| `C229` | Payout methods are wire transfer, direct deposit/ACH, eCheck and PayPal. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Payouts](https://docs.crazygames.com/payouts/), section "Payment Methods": Tipalti offers wire transfer, direct deposit or ACH, eCheck and PayPal, and the page says availability depends on the country and each method may carry fees and minimums. |
 | `C230` | Game submission requires completed payment setup; payment details can be held. | `Verified` | `Exact Match` | `Tier 1` | [Payouts](https://docs.crazygames.com/payouts/), section "Frequently Asked Questions": Submission is blocked until the payment setup is complete; onboarding can finish without payment details by choosing hold payments. |
 | `C231` | FX fees apply when converting from USD/EUR to another currency. | `Verified` | `Exact Match` | `Tier 1` | [Payouts](https://docs.crazygames.com/payouts/), section "Frequently Asked Questions": Converting payouts from USD or EUR into another currency incurs foreign exchange fees. |
 | `C232` | The SDK is required for Full Launch. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "Do I need the CrazyGames SDK?": The FAQ says the SDK is optional in Basic Launch but required for Full Launch, where it unlocks ads, analytics, cloud saves and social features. |
@@ -248,7 +215,7 @@
 | `C236` | Unoriginal content such as clones or asset flips is a QA rejection reason. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "Step A: Initial Quality Assurance (QA) check": The FAQ lists unoriginal content, for example clones or asset flips, among the reasons a game does not pass the initial QA check. |
 | `C237` | Content aimed at kids is a QA rejection reason. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "Step A: Initial Quality Assurance (QA) check": The FAQ lists content aimed at kids among the reasons a game does not pass the initial QA check, next to PEGI-12 alignment. |
 | `C238` | Updates are usually processed within the same working day. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "How long does it take for an update to go live?": The FAQ says updates are usually processed within the same working day and become visible after the cache refreshes. |
-| `C239` | Updates in Basic Launch go live instantly. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "How long does it take for an update to go live?": The FAQ says game and art updates for games in Basic Launch go live instantly. |
+| `C239` | Updates in Basic Launch go live instantly. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "How long does it take for an update to go live?": The named section states this rule; the claim paraphrases it. |
 | `C240` | Updates violating the Terms and Conditions get the game terminated immediately. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "How long does it take for an update to go live?": The FAQ warns that an update breaching the Terms and Conditions leads to immediate termination of the game. |
 | `C241` | Games hosted on competing browser game portals are not iframed. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "Will you iframe my game if it's hosted by another game portal?": The FAQ says CrazyGames does not iframe games from competing browser game portals, only games on independent domains. |
 | `C242` | Externally hosted games earn revenue only with the SDK correctly integrated. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "Will you iframe my game if it's hosted on my own domain?": The FAQ notes that games on external domains, or their submitted files, earn revenue only when the SDK is correctly integrated. |
@@ -260,42 +227,306 @@
 | `C248` | Payments are monthly once the balance reaches the 100 EUR minimum. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "How will I be paid?": The FAQ says payment is monthly once the balance reaches a 100 EUR minimum, with smaller balances rolling over. |
 | `C249` | Payouts are via wire transfer or PayPal. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "How will I be paid?": The FAQ names two payout methods, wire transfer and PayPal; the payouts page lists more methods through Tipalti. |
 | `C250` | Uploaded files are served via CDN; no cache invalidation is needed. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "Does CrazyGames provide a CDN?": The FAQ says uploaded files are hosted and served through a CDN and that CrazyGames handles caching, so no cache invalidation is needed. |
-| `C251` | Unity StreamingAssets and Addressables are supported and recommended. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "Can I use StreamingAssets/Addressables with Unity?": The FAQ confirms StreamingAssets and Addressables work and recommends them because they shrink the initial download. |
 | `C252` | Unity progressive asset loading is supported from Unity 6.6. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "Do you support Unity's progressive asset loading?": The FAQ says progressive asset loading is supported for Unity 6.6 or newer with no special upload steps. |
 | `C253` | The game runs well at least in Chrome and Edge, ideally also Safari and Firefox. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "What browsers should be supported?": The FAQ says the game should run well at least in Chrome and Edge and recommends also checking Safari and Firefox. |
 | `C254` | CrazyGames hosts only game files, not multiplayer servers. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "Do you provide a server for multiplayer games?": The FAQ says only game files are hosted; multiplayer servers need the developer's own solution such as Photon. |
 | `C255` | Games with chat monitor it and use a profanity filter. | `Verified` | `Exact Match` | `Tier 1` | [FAQ and Contact](https://docs.crazygames.com/faq/), section "Can I implement a chat function in my game?": The FAQ allows chat but tells developers to monitor it and add a profanity filter, and mentions an SDK setting to disable chat. |
 | `C256` | No purchase buttons or payment flows that cannot complete inside the CrazyGames App. | `Verified` | `Exact Match` | `Tier 1` | [CrazyGames App](https://docs.crazygames.com/resources/crazygames-app/), section "In-app purchases": A warning on the app page forbids showing purchase buttons or payment flows that cannot complete in the app; hide them when store.isAvailable is false. |
-| `C257` | Important UI gets safe-area padding when applicationType is google_play_store or apple_store. | `Verified` | `Exact Match` | `Tier 1` | [CrazyGames App](https://docs.crazygames.com/resources/crazygames-app/), section "Safe area padding": The app page advises enabling existing safe area support, or adding padding for important UI, when applicationType is google_play_store or apple_store. |
+| `C257` | Important UI gets safe-area padding when applicationType is `google_play_store` or `apple_store.` | `Verified` | `Exact Match` | `Tier 1` | [CrazyGames App](https://docs.crazygames.com/resources/crazygames-app/), section "Safe area padding": The named section states this rule; the claim paraphrases it. |
 | `C258` | In offline mode (isOfflineMode) features needing a connection are hidden. | `Verified` | `Exact Match` | `Tier 1` | [CrazyGames App](https://docs.crazygames.com/resources/crazygames-app/), section "Offline mode": The app page says to read isOfflineMode (CrazySDK.Game.IsOfflineMode in Unity) and hide connection-dependent features such as multiplayer, leaderboards or purchases. |
 | `C259` | Iframe games sitelocked with CSP frame-ancestors list the app origins explicitly. | `Verified` | `Exact Match` | `Tier 1` | [CrazyGames App](https://docs.crazygames.com/resources/crazygames-app/), section "Sitelock and CSP": The app page says sitelocked iframe games using CSP frame-ancestors must list capacitor://app.crazygames.com and `https://app.crazygames.com` explicitly. |
-| `C260` | Unity PlayerPrefs (IndexedDB) are synced automatically by APS. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Automatic progress save](https://docs.crazygames.com/other/aps/), section "IndexedDB": The APS page says Unity PlayerPrefs stored in IndexedDB sync automatically, but a note on the same page forbids APS for games with in-game purchases. |
 | `C261` | Mouse-gesture top-view games lock and confine the mouse to the game area. | `Verified` | `Exact Match` | `Tier 1` | [Mouse control tips](https://docs.crazygames.com/resources/mouse-control/), section "Mouse Control tips": For top-view games steered by mouse gestures, the page says CrazyGames requires the mouse to be locked and confined to the game area. |
 | `C262` | Mouse-gesture games provide a keyboard shortcut to unlock the mouse, such as Escape or Tab. | `Verified` | `Exact Match` | `Tier 1` | [Mouse control tips](https://docs.crazygames.com/resources/mouse-control/), section "Mouse Control tips": For mouse-gesture top-view games (and first-person games) the page requires a keyboard shortcut to unlock the mouse, giving Escape or Tab as examples; another page warns Escape closes fullscreen. |
 | `C263` | Mouse-gesture games show a custom pointer or alternative mouse position display. | `Verified` | `Exact Match` | `Tier 1` | [Mouse control tips](https://docs.crazygames.com/resources/mouse-control/), section "Mouse Control tips": For mouse-gesture top-view games the page requires a custom pointer or another way, such as a joystick, to show the mouse position. |
 | `C264` | Click-based games with limited mouse movement need no mouse confinement. | `Verified` | `Exact Match` | `Tier 1` | [Mouse control tips](https://docs.crazygames.com/resources/mouse-control/), section "Mouse Control tips": The page says games driven mostly by UI clicks, like clickers or bubble shooters, have limited mouse movement and need no mouse confinement. |
-| `C265` | No own cooldown timers are needed; request ads at every natural break. | `Verified` | `Exact Match` | `Tier 1` | [Optimizing midgame ads](https://docs.crazygames.com/resources/midgame-ads-pacing/), section "Pacing and Placement": The guide says the SDK enforces at most one midgame ad every 3 minutes, so games should request ads at each natural break without own cooldown timers. |
 | `C266` | The first midgame ad waits until the tutorial ends or 3-5 minutes of play. | `Verified` | `Exact Match` | `Tier 1` | [Optimizing midgame ads](https://docs.crazygames.com/resources/midgame-ads-pacing/), section "Protecting Day 1 Retention": The guide advises waiting until the tutorial is done or at least 3 to 5 minutes of play before the first midgame ad. |
 | `C267` | Keep a 10-15 px margin between banners and clickable game UI. | `Verified` | `Exact Match` | `Tier 1` | [Banner ad best practices](https://docs.crazygames.com/resources/banner-ads-best-practices/), section "Avoid Clutter": The banner guide suggests a 10 to 15 pixel gap between the ad container and any clickable game UI. |
 | `C268` | Banners get a solid, neutral background container. | `Verified` | `Exact Match` | `Tier 1` | [Banner ad best practices](https://docs.crazygames.com/resources/banner-ads-best-practices/), section "Reserve Dedicated Space Early": The banner guide advises placing the banner on a solid neutral background container so it does not clash with game art; the requirements page says no container is needed. |
-| `C269` | Banners earn only when on screen and active for at least 5 seconds. | `Verified` | `Exact Match` | `Tier 1` | [Banner ad best practices](https://docs.crazygames.com/resources/banner-ads-best-practices/), section "Maximizing Viewability & Revenue": The banner guide states a banner earns revenue only when it is on screen and active for at least 5 seconds. |
 | `C270` | Cursor locking waits until after user interaction. | `Verified` | `Exact Match` | `Tier 1` | [Unity common issues](https://docs.crazygames.com/resources/issues/), section "Cursor locking": The Unity issues page recommends locking the cursor only after a user interaction, such as a click overlay or a Play button, to avoid partial locks and crashes. |
 | `C271` | With the custom build tool, all files from Builds/CrazyGamesRelease are uploaded. | `Verified` | `Exact Match` | `Tier 1` | [Unity custom build](https://docs.crazygames.com/resources/unity-custom-build/), section "How to create a custom build": The custom build page says the release build lands in Builds/CrazyGamesRelease and asks that every file in that folder be uploaded. |
-| `C272` | First-load time and size are tracked until the game calls gameplayStart. | `Verified` | `Exact Match` | `Tier 1` | [Getting to the first frame](https://docs.crazygames.com/resources/getting-to-the-first-frame/), section "CrazyGames Load Size": The loading guide says CrazyGames measures first-load time and size until the game calls the SDK gameplayStart method. |
 | `C273` | Main-game content keeps loading while the player is in the tutorial. | `Verified` | `Exact Match` | `Tier 1` | [Getting to the first frame](https://docs.crazygames.com/resources/getting-to-the-first-frame/), section "CrazyGames Load Size": The loading guide's suggested setup loads tutorial assets first and keeps loading main-game content while the tutorial is played. |
 | `C274` | Basic Launch ends after at least 7 days live and 500 plays, or after 21 days. | `Verified` | `Exact Match` | `Tier 1` | [Basic Launch guide](https://docs.crazygames.com/resources/basic-launch-metrics/), section "The process and your dashboard": The guide says Basic Launch ends after at least 7 days live and 500 plays, and ends automatically after 21 days if 500 plays are not reached. |
-| `C275` | From 23 November 2026, Basic Launch also scores click-through rate. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Basic Launch guide](https://docs.crazygames.com/resources/basic-launch-metrics/), section "CrazyGames Basic Launch": The guide adds CTR as a fourth metric for games starting or restarting Basic Launch on or after 23 November 2026; earlier starts keep the old scoring. |
 | `C276` | Conversion counts visits leading to a play of at least 1 minute. | `Verified` | `Exact Match` | `Tier 1` | [Basic Launch guide](https://docs.crazygames.com/resources/basic-launch-metrics/), section "Conversion": The guide defines conversion as the share of game page visits that lead to a play lasting at least 1 minute. |
-| `C277` | The SafePlayerPrefs wrapper checks CrazySDK.IsAvailable and initializes the SDK on game start. | `Verified` | `Exact Match` | `Tier 1` | [Unity PlayerPrefs wrapper](https://docs.crazygames.com/sdk/utils/unity-player-prefs-wrapper/), section "Unity PlayerPrefs wrapper": An info note says that users of the SafePlayerPrefs class should check CrazySDK.IsAvailable at game start and initialize the SDK, or errors occur. |
 | `C278` | Addressables or StreamingAssets loading is supported only for Unity 2020 and newer. | `Verified` | `Exact Match` | `Tier 1` | [Unity optimization tips](https://docs.crazygames.com/resources/optimization-tips/), section "Addressables": The optimization page says Addressables or StreamingAssets loading is supported only for Unity 2020 and newer. |
 | `C279` | Addressable files are uploaded with the build, not hosted elsewhere. | `Verified` | `Exact Match` | `Tier 1` | [Unity optimization tips](https://docs.crazygames.com/resources/optimization-tips/), section "Addressables": The optimization page tells developers to upload Addressable files with the submission, both Build and StreamingAssets folders, and not host them elsewhere. |
 | `C280` | In-game transactions need CrazyGames approval. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "3.7 In-game transactions": Clause 3.7 of the terms permits in-game transactions only after the Publisher (CrazyGames) approves them. |
 | `C281` | Compensation requires the SDK integrated for ads and kept on the latest supported version. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "5.3 Developer Compensation": Clause 5.3(b) makes compensation, for games in Full Launch, conditional on integrating the SDK for ads and keeping it on the latest supported version as reasonably required. |
 | `C282` | Compensation is calculated monthly from user traffic and ad performance. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "5.4 Amount of Compensation": Clause 5.4 has compensation calculated monthly from the number of users browsing to the game and the performance of in-game ads. |
-| `C283` | Opting into 2 months of web exclusivity on CrazyGames (Publisher hosted) raises compensation by 50%. | `Needs Qualification` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "5.5 Time-based exclusivity option": Clause 5.5 grants a 50 percent compensation increase if the game is Publisher hosted and exclusive on CrazyGames for 2 months after Full Launch, paid only for those 2 months. |
 | `C284` | Amounts are due 30 days after the invoice date. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "5.6 Payment Terms": Clause 5.6 makes amounts due 30 days after the Publisher invoice date; the payouts page instead cites NET 60 terms. |
 | `C285` | Payments under 100 EUR carry over until 100 EUR is reached. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "5.6 Payment Terms": Clause 5.6 carries payments under 100 EUR over to later months until 100 EUR is reached, a limit the Publisher may waive on request. |
 | `C286` | Player generated content is filtered with a word filter and actively monitored. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "4.5 Player generated content": Clause 4.5 makes the developer liable for player generated content such as chat and calls a word filter and active monitoring advisable. |
+| `C287` | Text and images are legible at devicePixelRatio 1 and on 16:9 iframe sizes, and on mobile screens if the game supports mobile. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": Under basic requirements, text and images must be readable at devicePixelRatio 1, on responsive 16:9 iframe sizes, and on mobile screens where applicable, followed by a list of key iframe sizes. |
+| `C288` | The game includes no cross-promotion for external or internal games or platforms, apart from the listed exceptions. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": The basic requirements list bans cross-promotion of external or internal games or platforms, then lists exceptions such as privacy links, community links, store links and same-series links. |
+| `C289` | For Full Implementation, where landing new users directly in gameplay is not feasible, at most 1 click is allowed before gameplay. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Full Gameplay Requirements": Mandatory full-implementation rules say new users land in gameplay immediately, or after at most one click when that is not feasible. |
+| `C290` | In Basic Launch, a game that saves profiles or progress on its own back-end lets both guests and logged-in CrazyGames users play as guests by default. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Integration scenarios": For the basic in-game account scenario (own back-end, no integration), the page says to let guests and registered CrazyGames users play as guests by default and to disable external logins. |
+| `C291` | In Full Launch, a game with in-game accounts on a custom back-end automatically registers and logs in new logged-in CrazyGames users. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Integration scenarios": In the full in-game account scenario for custom back-ends, new logged-in CrazyGames users must be registered and logged in automatically. |
+| `C292` | In Full Launch, a game with in-game accounts on a custom back-end automatically logs in returning logged-in CrazyGames users. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Integration scenarios": In the full in-game account scenario for custom back-ends, returning logged-in CrazyGames users must be logged in automatically. |
+| `C293` | In Full Launch, a game with in-game accounts offers no in-game logout and no external login options such as Facebook, Google or email. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Logout and account linking": The full in-game account rules forbid an in-game logout and forbid external login options such as Facebook, Google or email. |
+| `C294` | For Full Launch, unless progress does not apply, the game saves progress in the cloud with one of the offered methods, preferably the Data module. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Progress save": For Full Implementation, CrazyGames requires one of its cloud progress-save methods unless progress does not apply, preferring the Data module. |
+| `C295` | In Full Launch, a game with in-game accounts verifies the getUserToken JWT on its server, including that its gameId matches the game ID. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Logic to implement at game launch": At launch the game gets a JWT via getUserToken and verifies it server-side, including checking that the token gameId equals the game ID. |
+| `C296` | In Full Launch, a game with in-game accounts requests the current CrazyGames user every time it starts, covering shared devices and profile changes. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Logic to implement at game launch": The game must fetch the current user on every start to handle shared devices and changed avatars or usernames. |
+| `C297` | In Full Launch, a game with in-game accounts detects guests logging in during play with an Auth Listener and then runs the logged-in flow, refreshing if needed. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Players changing CrazyGames accounts while playing": Guests who log in mid-game must be detected with an Auth Listener, after which the logged-in flow runs, refreshing the game if needed; this applies only to guest players. |
+| `C298` | For Multiplayer landing page eligibility, players who join through the CrazyGames UI get no onboarding scenes, or can skip them. | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Implement multiplayer flows": To qualify for the Multiplayer landing page, a game must share room status via the SDK and avoid onboarding scenes, or make them skippable, for players joining through the CrazyGames UI. |
+| `C299` | Multiplayer games that need a large audience may skip Basic Launch and go to Full Launch, then must meet Full Launch integration requirements; the QA team decides which flow applies. | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Multiplayer games in Basic Launch": Multiplayer games needing a large audience may go straight to Full Launch and then must meet Full Launch integration rules; the QA team decides which flow applies. |
+| `C300` | The preview video opens with the static cover as its first frame. | `Verified` | `Exact Match` | `Tier 1` | [Game covers and preview videos](https://docs.crazygames.com/requirements/game-covers/), section "Video Requirements": The preview video requirements list says the static cover is used as the opening frame for a seamless transition from the thumbnail. |
+| `C301` | By default the Unity SDK pauses the game during an ad by setting Time.timeScale to 0 and restores it afterwards; the Pause Game During Ad setting in CrazyGamesSettings turns this off. | `Verified` | `Exact Match` | `Tier 1` | [SDK video ads](https://docs.crazygames.com/sdk/video-ads/), section "Video ads (Unity tab)": The Unity tab says the SDK pauses the game by setting Time.timeScale to 0 when an ad is requested and restores it afterwards, and the Pause Game During Ad setting disables this. |
+| `C302` | Full Implementation requires respecting the muteAudio setting; a Unity game submitted as Unity has muting handled automatically, so this applies to Unity builds submitted as HTML5. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Game Settings": Full Implementation must respect muteAudio, and the Unity tab notes that games submitted as Unity rather than HTML5 get audio muting handled automatically. |
+| `C303` | In a Full Implementation submitted as HTML5, muteAudio takes priority over in-game audio settings so an in-game toggle never re-enables sound. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Game Settings": The muteAudio setting takes priority over in-game audio settings, so an in-game audio toggle must not turn sound back on while the SDK setting mutes it. |
+| `C305` | Payout methods are wire transfer, direct deposit/ACH, eCheck and PayPal, subject to availability in the developer's country. | `Verified` | `Exact Match` | `Tier 1` | [Payouts](https://docs.crazygames.com/payouts/), section "Payment Methods": Payouts go through Tipalti by wire transfer, direct deposit or ACH, eCheck, or PayPal, with availability, fees and minimums depending on country and method. |
+| `C307` | Games that start or restart Basic Launch on or after 23 November 2026 are also scored on click-through rate; earlier starts keep the old scoring. | `Verified` | `Exact Match` | `Tier 1` | [Basic Launch guide](https://docs.crazygames.com/resources/basic-launch-metrics/), section "CrazyGames Basic Launch": CTR becomes a fourth Basic Launch metric for games starting or restarting Basic Launch on or after 23 November 2026; earlier starts keep the old scoring even if extended. |
+| `C309` | A game that stores the CrazyGames username and avatar on its back-end updates them, since users can change both. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Option 2: User is logged in on CrazyGames": Because users can change their CrazyGames username and avatar, a back-end that stores them must update them through a server endpoint with the current values. |
+| `C310` | A guest login button triggers the SDK auth prompt method. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Login Button": An optional login button for guests, if shown, must call the SDK Auth prompt method and must not be the main blocking call to action. |
+| `C311` | A game offering account import or export is responsible for migrating progress correctly. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Logout and account linking": If a game offers importing in-game accounts or exporting the CrazyGames account, the developer is responsible for migrating progress correctly. |
+| `C312` | When showing the CrazyGames profile, a null user result means the player continues as a guest. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Integration scenarios": In the scenario that shows the CrazyGames profile, a null user object means the player is not logged in and the game continues in guest mode. |
+| `C313` | Progress saving accounts for one user on several devices and several accounts sharing one device. | `Verified` | `Exact Match` | `Tier 1` | [Account integration requirements](https://docs.crazygames.com/requirements/account-integration/), section "Progress save": The progress-save section tells developers to account for one user logging in on several devices and for several accounts sharing one device. |
+| `C315` | Full Implementation includes a mute audio setting. | `Verified` | `Exact Match` | `Tier 1` | [Requirements introduction](https://docs.crazygames.com/requirements/intro/), section "Requirements": The summary table lists a mute audio setting under the Full Implementation technical items, and the page says Full Launch games must comply with all listed integration requirements. |
+| `C316` | Rewarded ads are not promoted too aggressively. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Rewarded ads": Among the strict rewarded-ad placement and frequency rules, the page forbids promoting rewarded ads too aggressively and says frequent reminders are unnecessary. |
+| `C317` | When no rewarded ad is available, players are encouraged to try again later. | `Verified` | `Exact Match` | `Tier 1` | [Advertisement requirements](https://docs.crazygames.com/requirements/ads/), section "Rewarded ads": In the rewarded ad examples guidance, the page tells developers to encourage players to retry later when no ad is available. |
+| `C320` | The game handles the adError callback, which also fires when an ad is unfilled. | `Verified` | `Exact Match` | `Tier 1` | [SDK video ads](https://docs.crazygames.com/sdk/video-ads/), section "Callbacks": The callbacks section says adError also fires for unfilled ads or other failures and that the game should handle it. |
+| `C321` | Preview videos avoid black screen and logo transitions, black bars, the default mouse cursor, Play Now or promotional text, and app or social icons. | `Verified` | `Exact Match` | `Tier 1` | [Game covers and preview videos](https://docs.crazygames.com/requirements/game-covers/), section "Video Requirements": The video requirements list black screen or logo transitions, black bars, the default cursor, Play Now or promotional text, and app or social icons as elements to avoid. |
+| `C323` | Unity: on game start, check CrazySDK.Game.InviteParams and send the player to the invited room if it is not null. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Room join listener (Unity tab)": The Unity code sample comments say to check CrazySDK.Game.InviteParams on start and, when it is not null, send the player to the invited room. |
+| `C324` | Players can join an existing room at any time, spectating an ongoing round, or the game shows a popup that the room is unavailable. | `Verified` | `Exact Match` | `Tier 1` | [Multiplayer requirements](https://docs.crazygames.com/requirements/multiplayer/), section "Guidelines for Online with Friends": As a strongly recommended guideline, players should be able to join a room at any time, spectating during a round, or else see a popup that the room is unavailable. |
+| `C325` | If solo play is not available, the game clearly says so. | `Verified` | `Exact Match` | `Tier 1` | [Quality guidelines](https://docs.crazygames.com/requirements/quality/), section "What makes your game a fun experience?": The optional quality guidelines say that when solo play is not offered, the game clearly explains this. |
+| `C326` | The user token is not stored; GetUserToken is called each time the token is needed. | `Verified` | `Exact Match` | `Tier 1` | [SDK user module](https://docs.crazygames.com/sdk/user/), section "Get user token": The token lives 1 hour and the SDK refreshes it, so CrazyGames recommends calling the method whenever a token is needed rather than storing it. |
+| `C327` | Unity: the SDK loading scene is the first scene in the build, with nextSceneName set on the CrazySDKLoadingScene object. | `Verified` | `Exact Match` | `Tier 1` | [SDK introduction](https://docs.crazygames.com/sdk/intro/), section "Getting started (Unity tab)": The Unity tab advises initializing in a separate scene, offers a demo loading scene, and reminds developers to add it as the first build scene and set nextSceneName. |
+| `C328` | Unity: local builds are tested on localhost or 127.0.0.1, since the sitelock blocks other hosts. | `Verified` | `Exact Match` | `Tier 1` | [SDK introduction](https://docs.crazygames.com/sdk/intro/), section "Development and Testing (Unity tab)": The Unity tab says local tests must run on localhost or 127.0.0.1 because the sitelock blocks other hosts. |
+| `C329` | reportGameCompletedPercentage reports 100 only when the player reaches a meaningful completion point. | `Verified` | `Exact Match` | `Tier 1` | [SDK game module](https://docs.crazygames.com/sdk/game/), section "Game completion percentage": Reported progression should generally increase over time and 100 percent should be reported only at a meaningful completion point; Unity supports the method. |
+| `C330` | Compensation requires that the game shows no ads other than those integrated through the CrazyGames SDK. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "5.3 Developer Compensation": One condition for compensation, besides Full Launch, is that the game carries no ads except those integrated through the CrazyGames SDK. |
+| `C331` | In mouse-gesture games, UI buttons shown during gameplay are clickable or have an indicated keyboard shortcut. | `Verified` | `Exact Match` | `Tier 1` | [Mouse control tips](https://docs.crazygames.com/resources/mouse-control/), section "Mouse Control tips": For top-view games steered by mouse gestures, CrazyGames requires that UI buttons shown during play are clickable or show a keyboard shortcut. |
+| `C332` | Never submit a Unity WebGL build with exception support set to Full With Stacktrace. | `Verified` | `Exact Match` | `Tier 1` | [Unity optimization tips](https://docs.crazygames.com/resources/optimization-tips/), section "Exceptions": CrazyGames recommends never submitting with Full With Stacktrace exception support, since it is for debugging and costs performance and memory. |
+| `C333` | Unity games on CrazyGames are stored without index.html, so index.html edits and extra JavaScript files are not available. | `Verified` | `Exact Match` | `Tier 1` | [Unity optimization tips](https://docs.crazygames.com/resources/optimization-tips/), section "Index.html and your custom JavaScript": For Unity submissions CrazyGames ignores index.html and keeps only build files, so index.html edits and extra JavaScript are lost; such games can be uploaded as HTML5 instead. |
+| `C334` | The external asset folder keeps the name StreamingAssets, which the loader relies on for streamingAssetsUrl. | `Verified` | `Exact Match` | `Tier 1` | [Unity optimization tips](https://docs.crazygames.com/resources/optimization-tips/), section "Addressables": The external asset folder must be named StreamingAssets, the default, because CrazyGames uses that name to set streamingAssetsUrl in the Unity loader config. |
+| `C335` | Application.targetFrameRate stays at its default -1 on WebGL. | `Verified` | `Exact Match` | `Tier 1` | [Unity optimization tips](https://docs.crazygames.com/resources/optimization-tips/), section "Target frame rate": Application.targetFrameRate defaults to -1 and should stay that way on WebGL so the browser controls frame rate. |
+| `C336` | Name Files As Hashes is left disabled when progressive asset loading is used. | `Verified` | `Exact Match` | `Tier 1` | [Unity optimization tips](https://docs.crazygames.com/resources/optimization-tips/), section "Name file as hashes": A warning says Name Files As Hashes does not work with progressive asset loading and must stay disabled when that feature is used. |
+| `C337` | Banners are hidden during active gameplay and shown on menus or transition screens. | `Verified` | `Exact Match` | `Tier 1` | [Banner ad best practices](https://docs.crazygames.com/resources/banner-ads-best-practices/), section "Actionable Tips": The named section states this rule; the claim paraphrases it. |
+| `C338` | Open source code under licenses that bind CrazyGames, such as GPL or LGPL, is not distributed without a separate written agreement. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "3.8 Open source": The developer may not distribute through the portal open source code under terms that would bind CrazyGames, such as GPL or LGPL, without prior discussion and a separate written agreement. |
+| `C339` | Unclaimed payment balances are forfeited after at least 24 months, following an 18-month notice and a 6-month claim window. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "5.7 Payment Collection": After 18 months unpaid the publisher notifies the developer, who then has 6 more months to claim; balances unclaimed after at least 24 months in total are forfeited. |
+| `C340` | Controls are intuitive on each type of device the game supports; see the restricted-keys guidance. | `Verified` | `Exact Match` | `Tier 1` | [Gameplay requirements](https://docs.crazygames.com/requirements/gameplay/), section "Basic Gameplay Requirements": Among the basic gameplay criteria every submitted game must meet, the page lists intuitive controls across different device types and points to the restricted-keys section. |
+| `C342` | Unity: call CrazySDK.Banner.RefreshBanners() after navigating to another scene so the previous scene's banners are cleared. | `Verified` | `Exact Match` | `Tier 1` | [SDK banners](https://docs.crazygames.com/sdk/banners/), section "Refreshing and clearing banners (Unity tab)": The Unity tab states CrazySDK.Banner.RefreshBanners() needs to be called after navigating to another scene so the previous scene's banners are cleared, ideally after SetActive(false) on them. |
+| `C343` | When the game uses client-side order tracking, it does not navigate away from the shop screen until the purchase is attributed. | `Verified` | `Exact Match` | `Tier 1` | [SDK in-game purchases](https://docs.crazygames.com/sdk/in-game-purchases/), section "In-game purchases - Requirements": In the in-game purchase Requirements list, client-side order tracking is described as needing Webhooks or Inventory validation, and players should not be taken off the shop screen before the purchase is attributed. |
+| `C344` | Games with in-game purchases do not use APS; for other games APS syncs Unity PlayerPrefs (IndexedDB) automatically. | `Verified` | `Exact Match` | `Tier 1` | [Automatic progress save](https://docs.crazygames.com/other/aps/), section "Automatic progress save": The page forbids APS for games with in-game purchases and says Unity PlayerPrefs stored in IndexedDB are synced automatically with no developer work. |
+| `C345` | Opting into 2 months of web exclusivity after Full Launch, with the game hosted by CrazyGames, raises compensation by 50% for those 2 months; the period can be extended by mutual agreement. | `Verified` | `Exact Match` | `Tier 1` | [Developer Portal Terms and Conditions (18.08.2025)](https://files.crazygames.com/documents/developer_terms_20250818.pdf), section "5.5 Time-based exclusivity option": The terms grant a 50 percent compensation increase for 2 months when the game is exclusive on CrazyGames for 2 months after Full Launch and publisher-hosted; the period can be extended by mutual agreement. |
+
+### Checklist Mapping
+
+| Item | Claims |
+| --- | --- |
+| `A1` | `C6`, `C10`, `C12` |
+| `A2` | `C7` |
+| `A3` | `C8` |
+| `A4` | `C9` |
+| `A5` | `C161` |
+| `A6` | `C14` |
+| `A7` | `C278`, `C279` |
+| `A8` | `C334` |
+| `A9` | `C252`, `C336` |
+| `A10` | `C13` |
+| `A11` | `C34`, `C35`, `C162` |
+| `A12` | `C259` |
+| `A13` | `C332` |
+| `A14` | `C271` |
+| `B1` | `C45` |
+| `B2` | `C41` |
+| `B3` | `C273` |
+| `B4` | `C335` |
+| `C1` | `C15` |
+| `C2` | `C16`, `C253` |
+| `C3` | `C17` |
+| `D1` | `C1`, `C2`, `C232` |
+| `D2` | `C158`, `C165` |
+| `D3` | `C159` |
+| `D4` | `C281` |
+| `D5` | `C160` |
+| `D6` | `C327` |
+| `E1` | `C11`, `C29` |
+| `E2` | `C31` |
+| `E3` | `C182` |
+| `E4` | `C183` |
+| `E5` | `C184` |
+| `E6` | `C186` |
+| `E7` | `C187`, `C329` |
+| `F1` | `C61`, `C330` |
+| `F2` | `C30`, `C60` |
+| `F3` | `C63` |
+| `F4` | `C64` |
+| `F5` | `C67`, `C320` |
+| `F6` | `C70`, `C72`, `C266` |
+| `F7` | `C62` |
+| `F8` | `C73` |
+| `F9` | `C74`, `C316` |
+| `F10` | `C75` |
+| `F11` | `C76` |
+| `F12` | `C77` |
+| `F13` | `C78` |
+| `F14` | `C79` |
+| `F15` | `C80` |
+| `F16` | `C81` |
+| `F17` | `C82` |
+| `F18` | `C83`, `C168` |
+| `F19` | `C84` |
+| `F20` | `C85` |
+| `F21` | `C317` |
+| `F22` | `C88`, `C337` |
+| `F23` | `C86` |
+| `F24` | `C91` |
+| `F25` | `C176` |
+| `F26` | `C87` |
+| `F27` | `C89` |
+| `F28` | `C90`, `C268` |
+| `F29` | `C267` |
+| `F30` | `C172`, `C173`, `C174`, `C175`, `C342` |
+| `F31` | `C92`, `C170` |
+| `F32` | `C93` |
+| `F33` | `C95` |
+| `F34` | `C94` |
+| `F35` | `C171` |
+| `G1` | `C3`, `C208`, `C224`, `C280` |
+| `G2` | `C211` |
+| `G3` | `C210` |
+| `G4` | `C213`, `C218` |
+| `G5` | `C214` |
+| `G6` | `C215` |
+| `G7` | `C216` |
+| `G8` | `C223` |
+| `G9` | `C220`, `C343` |
+| `G10` | `C217`, `C256` |
+| `G11` | `C221` |
+| `G12` | `C212` |
+| `G13` | `C222` |
+| `G14` | `C209` |
+| `H1` | `C203` |
+| `H2` | `C32`, `C294` |
+| `H3` | `C202` |
+| `H4` | `C200`, `C201` |
+| `H5` | `C105`, `C344` |
+| `H6` | `C205` |
+| `H7` | `C206` |
+| `H8` | `C313` |
+| `H9` | `C108` |
+| `H10` | `C290` |
+| `H11` | `C99`, `C115` |
+| `H12` | `C110`, `C116` |
+| `H13` | `C310` |
+| `H14` | `C111` |
+| `H15` | `C112` |
+| `H16` | `C309` |
+| `H17` | `C191`, `C312` |
+| `H18` | `C291`, `C292` |
+| `H19` | `C296` |
+| `H20` | `C196`, `C295` |
+| `H21` | `C197` |
+| `H22` | `C199`, `C297` |
+| `H23` | `C293` |
+| `H24` | `C311` |
+| `H25` | `C195`, `C326` |
+| `H26` | `C192` |
+| `H27` | `C190` |
+| `H28` | `C109` |
+| `H29` | `C117`, `C198` |
+| `I1` | `C18` |
+| `I2` | `C340` |
+| `I3` | `C21`, `C22` |
+| `I4` | `C261`, `C264` |
+| `I5` | `C153`, `C262` |
+| `I6` | `C263` |
+| `I7` | `C331` |
+| `I8` | `C270` |
+| `I9` | `C150` |
+| `I10` | `C152`, `C154` |
+| `J1` | `C27`, `C39`, `C40`, `C287` |
+| `J2` | `C47` |
+| `J3` | `C57`, `C289` |
+| `J4` | `C19`, `C20`, `C23` |
+| `J5` | `C26` |
+| `J6` | `C257` |
+| `J7` | `C258` |
+| `J8` | `C149` |
+| `J9` | `C151` |
+| `K1` | `C42`, `C235` |
+| `K2` | `C43`, `C194` |
+| `K3` | `C44` |
+| `L1` | `C65`, `C66`, `C301` |
+| `L2` | `C68`, `C69` |
+| `L3` | `C181`, `C302`, `C315` |
+| `L4` | `C303` |
+| `L5` | `C156` |
+| `M1` | `C126` |
+| `M2` | `C119` |
+| `M3` | `C188` |
+| `M4` | `C298` |
+| `M5` | `C121`, `C122`, `C123` |
+| `M6` | `C124` |
+| `M7` | `C125` |
+| `M8` | `C127` |
+| `M9` | `C128` |
+| `M10` | `C129`, `C255` |
+| `M11` | `C131`, `C323` |
+| `M12` | `C324` |
+| `M13` | `C157`, `C325` |
+| `N1` | `C54`, `C55` |
+| `N2` | `C237` |
+| `N3` | `C236` |
+| `N4` | `C46` |
+| `N5` | `C130`, `C286` |
+| `N6` | `C338` |
+| `N7` | `C36`, `C37` |
+| `N8` | `C155` |
+| `O1` | `C288` |
+| `O2` | `C49` |
+| `O3` | `C50` |
+| `O4` | `C51` |
+| `O5` | `C53` |
+| `O6` | `C247` |
+| `P1` | `C133` |
+| `P2` | `C134` |
+| `P3` | `C135` |
+| `P4` | `C136` |
+| `P5` | `C137` |
+| `P6` | `C138` |
+| `P7` | `C139` |
+| `P8` | `C140` |
+| `P9` | `C141` |
+| `P10` | `C148` |
+| `P11` | `C142` |
+| `P12` | `C143` |
+| `P13` | `C144`, `C145` |
+| `P14` | `C300` |
+| `P15` | `C146` |
+| `P16` | `C321` |
+| `Q1` | `C5` |
+| `R1` | `C164`, `C328` |
+| Fact 1 | `C2`, `C30`, `C96` |
+| Fact 2 | `C234` |
+| Fact 3 | `C274` |
+| Fact 4 | `C244` |
+| Fact 5 | `C307` |
+| Fact 6 | `C276` |
+| Fact 7 | `C299` |
+| Fact 8 | `C238`, `C239` |
+| Fact 9 | `C240` |
+| Fact 10 | `C166` |
+| Fact 11 | `C59` |
+| Fact 12 | `C230` |
+| Fact 13 | `C4` |
+| Fact 14 | `C25` |
+| Fact 15 | `C333` |
+| Fact 16 | `C250` |
+| Fact 17 | `C163` |
+| Fact 18 | `C241`, `C242` |
+| Fact 19 | `C56`, `C178` |
+| Fact 20 | `C219` |
+| Fact 21 | `C282` |
+| Fact 22 | `C345` |
+| Fact 23 | `C225`, `C226`, `C248`, `C285` |
+| Fact 24 | `C228` |
+| Fact 25 | `C249`, `C305` |
+| Fact 26 | `C227`, `C284` |
+| Fact 27 | `C231` |
+| Fact 28 | `C339` |
+| Fact 29 | `C233` |
+| Fact 30 | `C52`, `C243` |
+| Fact 31 | `C245`, `C246` |
+| Fact 32 | `C254` |
 
 ### Manual Download Queue
 
@@ -303,25 +534,8 @@ None.
 
 ### Proposed Source Refinements
 
-1. `C38` (Needs Qualification): The claim drops the if-applicable condition on mobile screens. Use instead, as required: Text and images are legible at devicePixelRatio 1 and on 16:9 iframe sizes, and on mobile screens if the game supports mobile.
-2. `C48` (Needs Qualification): Tagged recommended, but the page frames it as a prohibition with enumerated exceptions inside the requirements list QA checks. Use instead, as required: The game includes no cross-promotion for external or internal games or platforms, apart from the listed exceptions.
-3. `C58` (Needs Qualification): The claim drops the Full Implementation stage scope of this rule. Use instead, as required: For Full Implementation, where landing new users directly in gameplay is not feasible, at most 1 click is allowed before gameplay.
-4. `C98` (Needs Qualification): The claim drops the Basic Launch in-game account scope; Full Launch instead requires automatic login for logged-in users. Use instead, as required: In Basic Launch, a game that saves profiles or progress on its own back-end lets both guests and logged-in CrazyGames users play as guests by default.
-5. `C100` (Needs Qualification): The claim drops the Full Launch scope and the condition of an in-game account system with a custom back-end. Use instead, as required: In Full Launch, a game with in-game accounts on a custom back-end automatically registers and logs in new logged-in CrazyGames users.
-6. `C101` (Needs Qualification): The claim drops the Full Launch scope and the condition of an in-game account system with a custom back-end. Use instead, as required: In Full Launch, a game with in-game accounts on a custom back-end automatically logs in returning logged-in CrazyGames users.
-7. `C102` (Needs Qualification): The claim drops the Full Launch in-game account scope where the page states the logout ban. Use instead, as required: In Full Launch, a game with in-game accounts offers no in-game logout and no external login options such as Facebook, Google or email.
-8. `C103` (Needs Qualification): The claim drops the Full Implementation stage scope of the progress save section. Use instead, as required: For Full Launch, unless progress does not apply, the game saves progress in the cloud with one of the offered methods, preferably the Data module.
-9. `C106` (Needs Qualification): The claim drops the Full Launch scope of the in-game account integration section. Use instead, as required: In Full Launch, a game with in-game accounts verifies the getUserToken JWT on its server, including that its gameId matches the game ID.
-10. `C107` (Needs Qualification): The claim drops the Full Launch in-game account scope. Use instead, as required: In Full Launch, a game with in-game accounts requests the current CrazyGames user every time it starts, covering shared devices and profile changes.
-11. `C113` (Needs Qualification): Tagged recommended, but the page says CrazyGames will expect this flow; it also drops the Full Launch in-game account scope. Use instead, as required: In Full Launch, a game with in-game accounts detects guests logging in during play with an Auth Listener and then runs the logged-in flow, refreshing if needed.
-12. `C120` (Needs Qualification): The passage sits in a list the page titles as requirements that must be met for the Multiplayer landing page, so tagging it recommended understates it. Use instead, as required: For Multiplayer landing page eligibility, players who join through the CrazyGames UI get no onboarding scenes, or can skip them.
-13. `C132` (Needs Qualification): The claim omits that skipping Basic Launch obliges Full Launch integration and that the QA team, not the developer, decides the flow. Use instead, as fact: Multiplayer games that need a large audience may skip Basic Launch and go to Full Launch, then must meet Full Launch integration requirements; the QA team decides which flow applies.
-14. `C147` (Needs Qualification): The item sits in the list the page titles Video Requirements, so tagging it recommended understates its strength. Use instead, as required: The preview video opens with the static cover as its first frame.
-15. `C167` (Needs Qualification): The claim omits that this is a default which the Pause Game During Ad setting can disable, for example in multiplayer games. Use instead, as fact: By default the Unity SDK pauses the game during an ad by setting Time.timeScale to 0 and restores it afterwards; the Pause Game During Ad setting in CrazyGamesSettings turns this off.
-16. `C179` (Needs Qualification): The claim omits the Unity exception: when submitted as Unity, not HTML5, CrazyGames mutes audio automatically. Use instead, as required: Full Implementation requires respecting the muteAudio setting; a Unity game submitted as Unity has muting handled automatically, so this applies to Unity builds submitted as HTML5.
-17. `C180` (Needs Qualification): The claim omits the Full Implementation scope and the Unity exception where muting is automatic when submitted as Unity. Use instead, as required: In a Full Implementation submitted as HTML5, muteAudio takes priority over in-game audio settings so an in-game toggle never re-enables sound.
-18. `C207` (Needs Qualification): The quote comes from the HTML5 tab; for Unity the reason carries over, but the claim should say the init happens in the loading scene. Use instead, as recommended: The SDK is initialized during the loading screen, since initialization preloads all saved game data.
-19. `C229` (Needs Qualification): The claim omits that availability of each method depends on the payee's country and regulations. Use instead, as fact: Payout methods are wire transfer, direct deposit/ACH, eCheck and PayPal, subject to availability in the developer's country.
-20. `C260` (Needs Qualification): The claim omits the page's exception that automatic progress save is not allowed for games with in-game purchases. Use instead, as fact: APS syncs Unity PlayerPrefs (IndexedDB) automatically, but APS is not allowed for games with in-game purchases.
-21. `C275` (Needs Qualification): The claim reads as a date-wide switch and drops that games which started Basic Launch before 23 November 2026 keep three-metric scoring. Use instead, as fact: Games that start or restart Basic Launch on or after 23 November 2026 are also scored on click-through rate; earlier starts keep the old scoring.
-22. `C283` (Needs Qualification): The claim omits that the 50 percent increase applies only during the 2 exclusive months after the Full Launch date. Use instead, as fact: Opting into 2 months of web exclusivity after Full Launch, with the game hosted by CrazyGames, raises compensation by 50% for those 2 months only.
+1. Applied: 24 rows replace research claims that a verifier corrected and another verifier confirmed; the checklist uses the corrected wording: `C287` (was `C38`), `C288` (was `C48`), `C289` (was `C58`), `C290` (was `C98`), `C291` (was `C100`), `C292` (was `C101`), `C293` (was `C102`), `C294` (was `C103`), `C295` (was `C106`), `C296` (was `C107`), `C297` (was `C113`), `C298` (was `C120`), `C299` (was `C132`), `C300` (was `C147`), `C301` (was `C167`), `C302` (was `C179`), `C303` (was `C180`), `C305` (was `C229`), `C307` (was `C275`), `C340` (was `C318`), `C342` (was `C319`), `C343` (was `C322`), `C344` (was `C260`), `C345` (was `C283`).
+2. Applied: 30 rows are rules that the research missed; a verifier added them from the page and another verifier confirmed them: `C309`, `C310`, `C311`, `C312`, `C313`, `C315`, `C316`, `C317`, `C320`, `C321`, `C323`, `C324`, `C325`, `C326`, `C327`, `C328`, `C329`, `C330`, `C331`, `C332`, `C333`, `C334`, `C335`, `C336`, `C337`, `C338`, `C339`, `C340`, `C342`, `C343`.
+3. Applied: 3 rows name the section without a summary, because the research summary followed the wording of the page too closely: `C239`, `C257`, `C337`.
+4. Applied: research claim `C207` backs no line of the checklist. second check Contradicted: The cited passage is written for the HTML5 and GameMaker tabs and does not apply to Unity WebGL as worded; Unity loading-scene initialization is covered separately by C327 from the SDK introduction.
+5. Applied: research claim `C314` backs no line of the checklist. narrowed in two checks and still not verified: The passage sits in the Full Implementation in-game account integration section; the claim drops that launch-stage scope and the page's advice not to create guest accounts at all.
