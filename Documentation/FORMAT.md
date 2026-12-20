@@ -79,7 +79,7 @@ A sub-line may end with references. A `Practice` item and its sub-lines carry 0 
 `common.md` holds only what applies on every platform, in 3 kinds of lines. A value that differs per platform never appears in it.
 
 1. Engine and browser rules, sourced from the Unity Manual, web specifications, and browser vendor documentation. `Required` marks a hard technical limit or a failure the source documents; `Recommended` marks what the source advises.
-2. Cross-platform rules, stated by at least 9 of the 17 platforms and contradicted by none. The item cites the page of every platform counted, and its first sub-line is `Note: stated by <N> of 17 platforms, mandatory on <M>.` The tag is `Required` when `M` is 9 or more, otherwise `Recommended`.
+2. Cross-platform rules, stated by at least 9 of the 17 platforms and contradicted by none. The item cites the page of every platform counted, and its first sub-line is `Note: stated by <N> of 17 platforms, mandatory on <M>.` The tag is `Required` when `M` is 9 or more, otherwise `Recommended`. A platform counts when its page states the rule itself or a wider rule that fully contains it; a narrower case, a different rule on the same topic, a rule that only follows by implication, and a description of what the platform does are not counted. Pikabu Games counts when both of its routes state the rule, and is mandatory when both require it. A rule stated by fewer than 9 platforms stays only in the files of those platforms.
 3. `Practice` rules: engineering practice that no source states.
 
 ### Section titles
