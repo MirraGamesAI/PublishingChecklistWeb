@@ -235,7 +235,7 @@ Checked on 2026-12-19.
 - YouTube plans to make the current EXPECT items mandatory in the next version of the requirements. [22]
 - The review also weighs the creator's history on YouTube and the performance of past Playables. [22]
 - Only the English versions of the requirements are definitive. [22]
-- Developer access is in early access through an interest form, and the Developer Portal is an invitation-only private preview. [14, 23]
+- Developer access is at an early access stage and is requested through an interest form; the Developer Portal is an invitation-only private preview. [14, 23]
 - Publishing in the portal has 4 steps: Details, Test, Age rating, and Review and publish. [14]
 - The contact email given in the age rating step is shared with IARC and rating authorities. [14]
 - A game in review cannot be changed until the review is cancelled; a channel can have up to 10 games in review and 200 games in total. [14, 16]

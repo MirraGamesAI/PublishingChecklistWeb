@@ -52,7 +52,7 @@ Checked on 2026-12-19.
 - [ ] E2. `Required` In manual lifecycle, the game calls `GamePix.lifecycle.loaded()` when it can be shown and `GamePix.lifecycle.gameStart()` when real gameplay starts. [3]
   - Note: `loaded()` resolves even when no GamePix Player is present or answering, so it never blocks the game.
 - [ ] E3. `Recommended` A build that calls the JavaScript SDK uses manual lifecycle: `window.GamePixConfig = { lifecycle: 'manual' }`. [3]
-- [ ] E4. `Recommended` `GamePix.lifecycle.loading(percentage)` reports integer progress from 0 to 100 that only increases. [3]
+- [ ] E4. `Recommended` In a build that calls the JavaScript SDK, `GamePix.lifecycle.loading(percentage)` reports integer progress from 0 to 100 that only increases. [3]
 - [ ] E5. `Recommended` The game signals positive and negative moments: `Gpx.Events.HappyMoment` and `Gpx.Events.SadMoment` in Unity, or `GamePix.happyMoment()` and `GamePix.sadMoment()` after `loaded()`. [1, 3]
   - Note: signal types use short snake_case names that stay the same across game versions. [3]
 - [ ] E6. `Recommended` A new Unity game does not call the deprecated `Gpx.Events.UpdateScore`. [1]

@@ -23,7 +23,7 @@ Checked on 2026-12-19.
   - Note: the Unity SDK sitelocks the game automatically on start. [2]
 - [ ] A12. `Required` An iframed game sitelocked with a CSP `frame-ancestors` header lists the app origins explicitly. [5]
 - [ ] A13. `Recommended` The submitted build does not use the exception support setting `Full With Stacktrace`. [3]
-- [ ] A14. `Recommended` With the custom build tool, every file from `Builds/CrazyGamesRelease` is uploaded. [6]
+- [ ] A14. `Recommended` With the CrazyGames custom build tool, every file from `Builds/CrazyGamesRelease` is uploaded. [6]
 
 ### B. Loading and performance
 
@@ -313,7 +313,7 @@ Checked on 2026-12-19.
 - The Payouts page lists wire transfer, direct deposit or ACH, eCheck, and PayPal, subject to country; the FAQ names only wire transfer and PayPal. [4, 29]
 - The Payouts page states NET 60 terms, with payment usually by the 10th of the next month; the Developer Terms of 18.08.2025 state payment 30 days after the invoice date. [10, 29]
 - FX fees apply when converting from USD or EUR to another currency. [29]
-- Unclaimed payment balances are forfeited after at least 24 months, following an 18-month notice and a 6-month claim window. [10]
+- Unclaimed payment balances are forfeited after at least 24 months: CrazyGames gives notice once a balance is 18 months unclaimed, and the developer then has 6 more months to claim it. [10]
 - Developers keep full ownership of their game. [4]
 - A CrazyGames logo in the game is not required; backlinks to the CrazyGames home or category page are accepted but not promoted. [4, 7]
 - Cover A/B tests run 1 experiment at a time per game, for 14 days at most. [4]

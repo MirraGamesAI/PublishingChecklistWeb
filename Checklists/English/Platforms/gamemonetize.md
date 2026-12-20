@@ -121,7 +121,7 @@ Checked on 2026-12-19.
 - The developer revenue share is 45%; a developer who also publishes the game on an own site gets 45% + 45%, 90% in total. [6, 19]
 - Payouts go out monthly in USD by PayPal or USDT ERC20, with a $30 minimum; a lower balance carries forward to the next period. [6, 18, 19]
 - The developers page gives payout terms of Net 30, with money sent within 25 days. [19]
-- The account FAQ states NET 25, sent within 25 days of the previous month, and elsewhere payment within 30 days after the accrual month, in rounds on the 28th and 30th. [18]
+- The account FAQ gives 2 versions: NET 25, with money sent within 25 days of the previous month; and payment within 30 days after the accrual month ends, in rounds on the 28th and the 30th. [18]
 - Invoices are generated automatically, and reporting becomes final a few hours after the day ends in PST. [18]
 - Games earn through in-game advertising served by the GameMonetize API. [19]
 - Developer branding and external links are allowed in all types of games. [6, 19]
