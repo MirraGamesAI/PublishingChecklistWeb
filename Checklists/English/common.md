@@ -93,7 +93,7 @@ Checked on 2026-12-19.
 - [ ] F2. `Recommended` The game keeps running when the user blocks storage and `localStorage` access throws `SecurityError`. [54]
   - Note: blocking cookies is likely treated as blocking storage. [54]
   - Note: Safari does not support IndexedDB for content in an iframe. [19]
-- [ ] F3. `Required` In Unity 6, `PlayerPrefs` data stays within 1 MB, the amount Unity stores in IndexedDB on the Web. [55]
+- [ ] F3. `Required` In Unity 6, `PlayerPrefs` data stays within 1 MB, the most Unity stores in IndexedDB on the Web. [55]
 - [ ] F4. `Required` In Unity 6, files written under `Application.persistentDataPath` persist: `autoSyncPersistentDataPath` is true, or `JS_FileSystem_Sync()` runs after writing. [20]
 - [ ] F5. `Recommended` In Unity 6, `PlayerPrefs` hold no sensitive data. [55]
   - Note: Unity stores them without encryption.
@@ -127,7 +127,7 @@ Checked on 2026-12-19.
   - Note: the Vibration API does nothing on devices without vibration support.
 - [ ] G11. `Practice` On desktop, the whole game is playable with keyboard and mouse.
 - [ ] G12. `Practice` On mobile, the whole game is playable with touch only.
-- [ ] G13. `Practice` Hints match the device: no key names or icons on mobile, no touch controls or "tap" texts on desktop.
+- [ ] G13. `Practice` Hints match the device: no key names or key icons on mobile, no touch controls or "tap" texts on desktop.
 - [ ] G14. `Practice` Every text that names a key, click or tap has a version for the other device.
 - [ ] G15. `Practice` Input has no lag, and no input is ignored.
 - [ ] G16. `Practice` No game action is bound to browser or system shortcuts such as Ctrl/Cmd+W, Ctrl+R, F5, F11 or Alt+Tab.
