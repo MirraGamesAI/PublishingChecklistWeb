@@ -1,0 +1,7 @@
+# Line endings that git keeps the same on every machine: https://git-scm.com/docs/gitattributes
+
+* text=auto eol=lf
+
+# cmd.exe can miss goto and call labels in batch files that do not use CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf

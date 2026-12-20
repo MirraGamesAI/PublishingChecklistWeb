@@ -1,0 +1,1931 @@
+{
+ "probedOn": "2026-12-19",
+ "statusValues": [
+  "reachable",
+  "image-only",
+  "private-signed-in",
+  "login-gated",
+  "not-found",
+  "blocked",
+  "not-probed"
+ ],
+ "platforms": {
+  "yandex-games": {
+   "name": "Yandex Games",
+   "urls": [
+    {
+     "url": "https://yandex.com/dev/games/doc/en/concepts/requirements",
+     "status": "reachable",
+     "title": "Full list of requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://yandex.com/dev/games/doc/en/sdk/sdk-player",
+     "status": "reachable",
+     "title": "Player data",
+     "language": "en"
+    },
+    {
+     "url": "https://yandex.com/dev/games/doc/en/requirements/4/4",
+     "status": "reachable",
+     "title": "Ad placement",
+     "language": "en"
+    },
+    {
+     "url": "https://yandex.com/dev/games/doc/en/llms.txt",
+     "status": "reachable",
+     "title": "Yandex Games SDK documentation index",
+     "language": "en"
+    },
+    {
+     "url": "https://yandex.com/dev/games/doc/en/console/add-new-game/draft.md",
+     "status": "reachable",
+     "title": "Filling out the draft",
+     "language": "en"
+    },
+    {
+     "url": "https://yandex.com/dev/games/doc/en/concepts/moderation.md",
+     "status": "reachable",
+     "title": "Moderation",
+     "language": "en"
+    },
+    {
+     "url": "https://yandex.com/dev/games/doc/en/payments.md",
+     "status": "reachable",
+     "title": "Unified licensing model",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "revenue share percentage (points to an external licensing agreement, not fetched)"
+   ],
+   "gated": [
+    "developer console and Yandex Balance are account tools"
+   ],
+   "gaps": [
+    {
+     "url": "https://games.yandex.com/console",
+     "reason": "login-gated: Developer Console forms, the per-country Your share table and current draft field limits are visible only to signed-in developers."
+    },
+    {
+     "url": "https://yandex.com/support/partner/en/payments/",
+     "reason": "Ad revenue share for non-ULM YAN partners is set in the YAN offer and help, not on the Yandex Games pages; not fetched (outside the platform documentation scope)."
+    }
+   ]
+  },
+  "crazygames": {
+   "name": "CrazyGames",
+   "urls": [
+    {
+     "url": "https://docs.crazygames.com/requirements/intro/",
+     "status": "reachable",
+     "title": "Introduction",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.crazygames.com/requirements/technical/",
+     "status": "reachable",
+     "title": "Technical",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.crazygames.com/requirements/ads/",
+     "status": "reachable",
+     "title": "Advertisement",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.crazygames.com/requirements/game-covers/",
+     "status": "reachable",
+     "title": "Game covers",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.crazygames.com/sdk/intro/",
+     "status": "reachable",
+     "title": "SDK introduction",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.crazygames.com/payouts/",
+     "status": "reachable",
+     "title": "Payouts",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.crazygames.com/faq/",
+     "status": "reachable",
+     "title": "FAQ and Contact",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "revenue share percentage (deferred to a terms PDF, not fetched)"
+   ],
+   "gated": [
+    "billing setup inside the developer portal",
+    "in-game purchases are invite only"
+   ],
+   "gaps": [
+    {
+     "url": "https://files.crazygames.com/documents/developer_terms_20250818.pdf",
+     "reason": "PDF not readable by fetch_page; only sections 3.7, 4.5 and 5.3-5.6 transcribed from browser screenshots. No fixed revenue share percentage in those sections."
+    },
+    {
+     "url": "https://developer.crazygames.com/",
+     "reason": "Billing setup and the submission flow are inside the login-gated Developer Portal; not accessed."
+    }
+   ]
+  },
+  "poki": {
+   "name": "Poki",
+   "urls": [
+    {
+     "url": "https://developers.poki.com/guide/requirements-quality",
+     "status": "reachable",
+     "title": "Requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.poki.com/guide/content-player-safety",
+     "status": "reachable",
+     "title": "Content and player safety",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.poki.com/guide/working-with-poki",
+     "status": "reachable",
+     "title": "Working with Poki",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.poki.com/guide/sdk-overview",
+     "status": "reachable",
+     "title": "SDK overview and events",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.poki.com/guide/game-thumbnail",
+     "status": "reachable",
+     "title": "Game thumbnail",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.poki.com/guide/revenue-deal-types",
+     "status": "reachable",
+     "title": "How we partner with you",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.poki.com/guide/web-fit-test",
+     "status": "reachable",
+     "title": "Web fit test",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "numeric build size limits",
+    "a Unity-specific SDK page was not found by the probe",
+    "payment schedule and minimum payout"
+   ],
+   "gated": [
+    "terms and conditions PDF on app.poki.dev, not fetched"
+   ],
+   "gaps": [
+    {
+     "url": "https://developers.poki.com/guide/player-device-report",
+     "reason": "Charts load dynamically; the saved text only shows 'Loading report data...', so no device data was captured."
+    },
+    {
+     "url": "https://app.poki.dev/2024.03.13_Terms_and_Conditions_Poki_for_Developers.pdf",
+     "reason": "PDF read in the browser by screenshot. Only the relevant clauses of sections 1 to 8 were transcribed; liability, indemnification and changes sections were skimmed, and the linked Privacy Addendum (Annex I) was not opened."
+    },
+    {
+     "url": "https://developers.poki.com/guide/requirements-quality",
+     "reason": "No numeric hard build size limit on any guide page. The web engine page gives 5 MB initial and 8 MB total as guidance only. No minimum payout or payment schedule is published."
+    }
+   ]
+  },
+  "youtube-playables": {
+   "name": "YouTube Playables",
+   "urls": [
+    {
+     "url": "https://developers.google.com/youtube/gaming/playables/certification/requirements",
+     "status": "reachable",
+     "title": "Certification",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.google.com/youtube/gaming/playables",
+     "status": "reachable",
+     "title": "YouTube Playables",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.google.com/youtube/gaming/playables/certification/requirements_stability",
+     "status": "reachable",
+     "title": "Stability and performance requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.google.com/youtube/gaming/playables/certification/requirements_monetization",
+     "status": "reachable",
+     "title": "Monetization requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.google.com/youtube/gaming/playables/certification/requirements_integration",
+     "status": "reachable",
+     "title": "Integration requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety",
+     "status": "reachable",
+     "title": "Trust and Safety requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.google.com/youtube/gaming/playables/certification/requirements_design",
+     "status": "reachable",
+     "title": "Design requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.google.com/youtube/gaming/playables/developer_portal",
+     "status": "reachable",
+     "title": "Developer Portal",
+     "language": "en"
+    },
+    {
+     "url": "https://www.youtube.com/playables_portal",
+     "status": "login-gated",
+     "title": "Playables developer portal (private preview, invite only)",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "revenue share and payout terms",
+    "thumbnail pixel sizes",
+    "an allowed purchase method",
+    "release steps beyond contacting the partner manager"
+   ],
+   "gated": [
+    "developer portal is in private preview"
+   ],
+   "gaps": [
+    {
+     "url": "https://www.youtube.com/playables_portal",
+     "reason": "login-gated, invite-only private preview; not opened. Thumbnail pixel sizes, metadata character limits and the full metadata list are only stated there."
+    },
+    {
+     "url": "https://developers.google.com/static/youtube/gaming/playables/certification/images/2025-09-10_size_examples.jpg",
+     "reason": "image-only illustration of the aspect ratio rules; not transcribed, the page text states the rules."
+    },
+    {
+     "url": "https://developers.google.com/youtube/gaming/playables/support/monetization_faq",
+     "reason": "Playables Monetization Addendum (net revenue deductions, payment terms) is sent privately at onboarding and is not public."
+    }
+   ]
+  },
+  "gamedistribution": {
+   "name": "GameDistribution",
+   "urls": [
+    {
+     "url": "https://static.gamedistribution.com/developer/developers-guidelines.html",
+     "status": "image-only",
+     "title": "Developer guidelines (11 pages rendered as images)",
+     "language": "en"
+    },
+    {
+     "url": "https://gamedistribution.com/developers",
+     "status": "reachable",
+     "title": "Partnership",
+     "language": "en"
+    },
+    {
+     "url": "https://gamedistribution.com/developers/quality-guidelines/",
+     "status": "reachable",
+     "title": "Quality Guidelines (only the first tab came through as text)",
+     "language": "en"
+    },
+    {
+     "url": "https://gamedistribution.com/developers/faq/",
+     "status": "reachable",
+     "title": "FAQ",
+     "language": "en"
+    },
+    {
+     "url": "https://github.com/GameDistribution/GD-HTML5/wiki",
+     "status": "reachable",
+     "title": "GD-HTML5 wiki home",
+     "language": "en"
+    },
+    {
+     "url": "https://static.gamedistribution.com/terms/developer.html",
+     "status": "image-only",
+     "title": "Developer game license agreement",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "build size, format, and load-time limits on any text page"
+   ],
+   "gated": [
+    "developer panel, including the game key"
+   ],
+   "notes": "The main guidelines and the license agreement must be read visually through the built-in browser.",
+   "gaps": [
+    {
+     "url": "https://gamedistribution.com/developers/sdk/unity/",
+     "reason": "JavaScript page renders only a Back link, also in the browser; Unity SDK content was taken from the FAQ article and the gd-sdk-unity repository instead."
+    },
+    {
+     "url": "https://gamedistribution.com/dev-panel/",
+     "reason": "login-gated developer panel (game key, submission checklist, Mobile Ready and Rewarded Ads flags)."
+    },
+    {
+     "url": "https://github.com/GameDistribution/GD-Unity",
+     "reason": "HTTP 404; the official Unity plugin is https://github.com/GameDistribution/gd-sdk-unity."
+    },
+    {
+     "url": "https://static.gamedistribution.com/developer/developers-guidelines.html",
+     "reason": "No build size, file count, memory or load-time limits are stated in any public GD page."
+    }
+   ]
+  },
+  "playgama": {
+   "name": "Playgama",
+   "urls": [
+    {
+     "url": "https://wiki.playgama.com/playgama/game-requirements",
+     "status": "reachable",
+     "title": "Game Requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://wiki.playgama.com/playgama/game-requirements/technical-requirements.md",
+     "status": "reachable",
+     "title": "Technical Requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://wiki.playgama.com/playgama/bridge-sdk/api",
+     "status": "reachable",
+     "title": "Bridge SDK API",
+     "language": "en"
+    },
+    {
+     "url": "https://wiki.playgama.com/playgama/llms.txt",
+     "status": "reachable",
+     "title": "Playgama documentation index",
+     "language": "en"
+    },
+    {
+     "url": "https://wiki.playgama.com/playgama/submitting-a-game.md",
+     "status": "reachable",
+     "title": "Submitting a game",
+     "language": "en"
+    },
+    {
+     "url": "https://wiki.playgama.com/playgama/faq/payments-and-statistics.md",
+     "status": "reachable",
+     "title": "Payments and Statistics",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "pixel sizes for store media"
+   ],
+   "gated": [
+    "upload console at developer.playgama.com"
+   ],
+   "gaps": [
+    {
+     "url": "https://developer.playgama.com/",
+     "reason": "Upload console and publication form are login-gated; field-level validation beyond what the MCP tools reference documents was not checked."
+    },
+    {
+     "url": "https://wiki.playgama.com/playgama/how-to-fix-issues/game-ready.md",
+     "reason": "How to Fix Issues pages only link to old SDK URLs (wiki.playgama.com/playgama/sdk/...) and state no rules; no claims taken."
+    }
+   ]
+  },
+  "gamepix": {
+   "name": "GamePix",
+   "urls": [
+    {
+     "url": "https://partners.gamepix.com/guidelines/submission",
+     "status": "reachable",
+     "title": "Game Submission Guidelines (Guidelines ReadMe)",
+     "language": "en"
+    },
+    {
+     "url": "https://partners.gamepix.com/sdk/doc/javascript",
+     "status": "reachable",
+     "title": "GamePix SDK Integration Guide v3 (JavaScript)",
+     "language": "en"
+    },
+    {
+     "url": "https://partners.gamepix.com/sdk/doc/unity-plugin",
+     "status": "reachable",
+     "title": "Unity Plugin Integration Guide",
+     "language": "en"
+    },
+    {
+     "url": "https://my.gamepix.com/guidelines/submission",
+     "status": "private-signed-in",
+     "title": "My GamePix - Guidelines ReadMe (signed in)",
+     "language": "en"
+    },
+    {
+     "url": "https://my.gamepix.com/sdk/doc/unity-plugin",
+     "status": "private-signed-in",
+     "title": "My GamePix - SDK Unity Plugin Doc (signed in)",
+     "language": "en"
+    },
+    {
+     "url": "https://my.gamepix.com/sdk/doc",
+     "status": "private-signed-in",
+     "title": "My GamePix - SDK JS Doc (signed in)",
+     "language": "en"
+    },
+    {
+     "url": "https://my.gamepix.com/sdk/toolkit",
+     "status": "private-signed-in",
+     "title": "My GamePix - SDK Testing Toolkit (signed in)",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "revenue share",
+    "payout threshold",
+    "review time"
+   ],
+   "gated": [
+    "developer dashboard at my.gamepix.com"
+   ],
+   "notes": "The guidelines and both SDK guides are public at partners.gamepix.com. The signed-in dashboard copies match them; its Unity page is newer.",
+   "gaps": [
+    {
+     "url": "https://my.gamepix.com",
+     "reason": "Dashboard Payments and Reports pages not opened (excluded by the owner's instructions; their URLs were not followed). No read page states revenue share, payout threshold or review time."
+    }
+   ]
+  },
+  "vkontakte": {
+   "name": "VK",
+   "urls": [
+    {
+     "url": "https://dev.vk.ru/ru/mini-apps-rules",
+     "status": "reachable",
+     "title": "Правила размещения приложений на платформе VK Mini Apps (редакция от 3 декабря 2026)",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/en/games-catalog-rules",
+     "status": "reachable",
+     "title": "Moderation Requirements for Gaming Platform Apps (obsolete)",
+     "language": "en"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/overview",
+     "status": "reachable",
+     "title": "VK Games: Игровая платформа",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/getting-started",
+     "status": "reachable",
+     "title": "VK Games: Первые шаги",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/catalog/moderation",
+     "status": "reachable",
+     "title": "Как попасть в каталоги ВКонтакте и Одноклассников",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/monetization/digital-goods",
+     "status": "reachable",
+     "title": "Продажа игровых товаров",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/monetization/ad/overview",
+     "status": "reachable",
+     "title": "Реклама в играх: Обзор",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/monetization/withdrawal/overview",
+     "status": "reachable",
+     "title": "Вывод средств: Обзор",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/monetization/ad/recommendations",
+     "status": "reachable",
+     "title": "Рекомендации по показу рекламы",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/monetization/ad/implementation",
+     "status": "reachable",
+     "title": "Как добавить рекламу в игру",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/monetization/ad/banners",
+     "status": "reachable",
+     "title": "Баннерная реклама",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/development/hosting/overview",
+     "status": "reachable",
+     "title": "Хостинг статики: Обзор",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/settings/general/design",
+     "status": "reachable",
+     "title": "Оформление (настройки игр)",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/settings/moderation",
+     "status": "reachable",
+     "title": "Модерация (настройки игр)",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/catalog/advice",
+     "status": "reachable",
+     "title": "Советы по созданию и продвижению",
+     "language": "ru"
+    },
+    {
+     "url": "https://dev.vk.ru/ru/development/frontend/minimize-and-restore-events",
+     "status": "reachable",
+     "title": "Обработка событий сворачивания и восстановления экрана приложения",
+     "language": "ru"
+    }
+   ],
+   "missingPublicly": [
+    "build size and format limits",
+    "store asset dimensions",
+    "revenue share percentages"
+   ],
+   "gated": [
+    "developer dashboard and payouts cabinet"
+   ],
+   "notes": "The 2.0.3 source page is outdated; the Mini Apps rules replaced it on 22 April 2024.",
+   "gaps": [
+    {
+     "url": "https://dev.vk.ru/ru/apps-offer",
+     "reason": "The offer page (revision of 20 January 2026) states no revenue share percentage; no page read publishes the share."
+    },
+    {
+     "url": "https://dev.vk.ru/ru/admin/apps-list",
+     "reason": "login-gated developer control panel and payouts cabinet; not accessed."
+    },
+    {
+     "url": "https://dev.vk.ru/ru/games/development/parameters",
+     "reason": "The launch parameter signature validation page linked from rules 1.2.2 was not read; only the obligation itself is recorded."
+    }
+   ]
+  },
+  "odnoklassniki": {
+   "name": "OK",
+   "urls": [
+    {
+     "url": "https://apiok.ru/res/files/apps/OK_platform_rules_EN.pdf",
+     "status": "reachable",
+     "title": "OK platform rules, 4-page PDF with CID fonts, text not extractable by fetch",
+     "language": "en"
+    },
+    {
+     "url": "https://apiok.ru/apps/features",
+     "status": "reachable",
+     "title": "Platform features",
+     "language": "ru"
+    },
+    {
+     "url": "https://apiok.ru/apps/launch/",
+     "status": "reachable",
+     "title": "Launch on the platform",
+     "language": "ru"
+    },
+    {
+     "url": "https://apiok.ru/apps/launch/requirements",
+     "status": "reachable",
+     "title": "Application requirements",
+     "language": "ru"
+    },
+    {
+     "url": "https://apiok.ru/apps/game_setup/",
+     "status": "reachable",
+     "title": "Application development",
+     "language": "ru"
+    },
+    {
+     "url": "https://apiok.ru/apps/platform_how_to",
+     "status": "reachable",
+     "title": "Platform essentials",
+     "language": "ru"
+    },
+    {
+     "url": "https://apiok.ru/dev/games",
+     "status": "not-found",
+     "title": "",
+     "language": ""
+    }
+   ],
+   "missingPublicly": [
+    "save rules",
+    "build size and load limits",
+    "icon sizes as text (shown only in an image)",
+    "revenue percentages"
+   ],
+   "gated": [
+    "two Google Sheets launch checklists and jira.apiok.ru are linked and were not fetched"
+   ],
+   "notes": "OK states that new games are created through VK Mini Apps.",
+   "gaps": [
+    {
+     "url": "https://docs.google.com/spreadsheets/d/1mvmNV_JZzUTVgbtVB6IOnKJZHq6M95mMEsWcrYjb6V4/edit#gid=0",
+     "reason": "OK.ru (web) launch checklist linked from the requirements page is not publicly viewable: export returns HTTP 401 without sign-in."
+    },
+    {
+     "url": "https://apiok.ru/apps/jira",
+     "reason": "jira.apiok.ru moderation tasks are login-gated; not opened."
+    },
+    {
+     "url": "https://apiok.ru/dev/games",
+     "reason": "Seed URL returns not-found."
+    },
+    {
+     "url": "https://apiok.ru/apps/launch/requirements",
+     "reason": "Icon sizes are not stated as text or in the page image (icons.png shows correct and incorrect examples only); sizes 512x512 and 1280x720 come from the M.OK.RU checklist. No Unity-specific integration page, save API rules or revenue percentage for payments were found on apiok.ru."
+    }
+   ]
+  },
+  "pikabu-games": {
+   "name": "Pikabu Games",
+   "urls": [
+    {
+     "url": "https://docs.gamepush.com/docs/distribution/pikabu/",
+     "status": "reachable",
+     "title": "Publish Game on Pikabu Games (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/ru/docs/distribution/pikabu/",
+     "status": "reachable",
+     "title": "Razmeshchenie igry v Pikabu Igrakh (GamePush, Russian)",
+     "language": "ru"
+    },
+    {
+     "url": "https://docs.gamepush.com/docs/distribution/",
+     "status": "reachable",
+     "title": "Game Distribution (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/docs/platforms/",
+     "status": "reachable",
+     "title": "Platforms (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/docs/get-start/getting-started/",
+     "status": "reachable",
+     "title": "Adding a Game (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/tutorials/adding-plugin-to-a-unity-project/",
+     "status": "reachable",
+     "title": "Adding Plugin to a Unity Project (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/docs/get-start/common-features/",
+     "status": "reachable",
+     "title": "Common Features (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/docs/advertising/",
+     "status": "reachable",
+     "title": "Advertising (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/docs/authorization/",
+     "status": "reachable",
+     "title": "Authorization (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/docs/purchases/payments/",
+     "status": "reachable",
+     "title": "Payments (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/docs/player/player-manager/",
+     "status": "reachable",
+     "title": "Player manager (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/docs/social-actions/",
+     "status": "reachable",
+     "title": "Social actions (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/docs/hosting/",
+     "status": "reachable",
+     "title": "Game Hosting (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.gamepush.com/tutorials/game-testing-checklist/",
+     "status": "reachable",
+     "title": "Game Testing Checklist (GamePush)",
+     "language": "en"
+    },
+    {
+     "url": "https://games.pikabu.ru/add-own-game",
+     "status": "reachable",
+     "title": "Dlya razrabotchikov (Pikabu Games)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/intro/what-do",
+     "status": "reachable",
+     "title": "Chto umeet SDK (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/intro/quick-start",
+     "status": "reachable",
+     "title": "Bystryi start (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/sdk/init",
+     "status": "reachable",
+     "title": "Podklyuchenie i zapusk (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/requirements/tech",
+     "status": "reachable",
+     "title": "Tekhnicheskie trebovaniya (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/requirements/content",
+     "status": "reachable",
+     "title": "Trebovaniya k kontentu igry (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/requirements/featuring",
+     "status": "reachable",
+     "title": "Trebovaniya dlya prodvizheniya igry (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/requirements/ads",
+     "status": "reachable",
+     "title": "Rekomendatsii po integratsii reklamy (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/sdk/ads",
+     "status": "reachable",
+     "title": "Reklama (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/sdk/iap",
+     "status": "reachable",
+     "title": "Vnutriigrovye pokupki (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/sdk/storage",
+     "status": "reachable",
+     "title": "Oblachnye sokhraneniya (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/sdk/player",
+     "status": "reachable",
+     "title": "Igrok i avtorizatsiya (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/sdk/verification",
+     "status": "reachable",
+     "title": "Validatsiya dannykh (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/sdk/testing",
+     "status": "reachable",
+     "title": "Testirovanie SDK (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/requirements/age-rating",
+     "status": "reachable",
+     "title": "Rekomendatsii po vyboru vozrastnogo reitinga (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/studio/adding-game",
+     "status": "reachable",
+     "title": "Dobavlenie igry (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/studio/moderation",
+     "status": "reachable",
+     "title": "Moderatsiya i publikatsiya (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/studio/income",
+     "status": "reachable",
+     "title": "Dokhod i vyplaty (Pikabu Games SDK)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/page/sdk-offer",
+     "status": "reachable",
+     "title": "Publichnaya oferta dlya razrabotchikov igr na Pikabu Igry (version 20.11.2026, changed 03.12.2026)",
+     "language": "ru"
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/studio/first-session",
+     "status": "reachable",
+     "title": "Pervyi vkhod (Pikabu Games SDK)",
+     "language": "ru"
+    }
+   ],
+   "missingPublicly": [
+    "a rules document from Pikabu itself: every rule comes from GamePush documentation",
+    "build size and load-time limits",
+    "ad frequency rules"
+   ],
+   "gated": [
+    "GamePush panel"
+   ],
+   "gaps": [
+    {
+     "url": "https://games.pikabu.ru/studio",
+     "reason": "Pikabu developer Studio: JavaScript app behind Pikabu login (0 characters fetched)."
+    },
+    {
+     "url": "https://gamepush.com/",
+     "reason": "GamePush control panel is login-gated; panel-only settings (Pikabu storage format, ad overlays) not verifiable."
+    },
+    {
+     "url": "https://pikabu.ru/information/rules",
+     "reason": "HTTP 403 to automated fetch; general Pikabu site rules, not developer rules."
+    },
+    {
+     "url": "https://games.pikabu.ru/sdk/docs/intro/what-do",
+     "reason": "Pikabu SDK documentation is JavaScript-only; no Unity plugin or Unity WebGL guidance found."
+    }
+   ]
+  },
+  "coolmath-games": {
+   "name": "CoolMath Games",
+   "urls": [
+    {
+     "url": "https://www.coolmathgames.com/blog/how-we-review-and-approve-games",
+     "status": "reachable",
+     "title": "How We Review and Approve Games on Coolmath Games",
+     "language": "en"
+    },
+    {
+     "url": "https://www.coolmathgames.com/submit-a-game",
+     "status": "reachable",
+     "title": "Submit your game to Coolmath Games",
+     "language": "en"
+    },
+    {
+     "url": "https://developers.coolmathgames.com/",
+     "status": "reachable",
+     "title": "Get Your Game Showcased on CoolMathGames",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "SDK documentation",
+    "build limits",
+    "store asset specifications",
+    "license and payment terms"
+   ],
+   "gated": [
+    "details arrive only after contact through the submission form"
+   ],
+   "gaps": [
+    {
+     "url": "https://developers.coolmathgames.com/",
+     "reason": "SDK documentation (API calls, ad and event hooks, Unity integration) is not public; the site says it is provided only after Coolmath reaches out for licensing. No sitemap, robots.txt, llms.txt, /sdk or /docs page exists (all 404)."
+    },
+    {
+     "url": "https://www.coolmathgames.com/submit-a-game",
+     "reason": "No public build limits (size, file count), store asset specifications, or license and payment terms; these arrive only after contact."
+    }
+   ]
+  },
+  "y8": {
+   "name": "Y8",
+   "urls": [
+    {
+     "url": "https://docs.y8.com/studio/game-requirements/",
+     "status": "reachable",
+     "title": "Game Requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/ad-placement-guidelines/",
+     "status": "reachable",
+     "title": "Ad Placement Guidelines",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/studio/media/",
+     "status": "reachable",
+     "title": "Media Guidelines",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/advertising/",
+     "status": "reachable",
+     "title": "Advertising",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/platforms/",
+     "status": "reachable",
+     "title": "Platforms",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/intro/",
+     "status": "reachable",
+     "title": "Getting started (Introduction)",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/studio/sdk-initialization/",
+     "status": "reachable",
+     "title": "SDK Initialization",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/studio/studio/",
+     "status": "reachable",
+     "title": "Create a Studio",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/studio/create-game/",
+     "status": "reachable",
+     "title": "Create a Game",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/studio/iframe-game-hosting/",
+     "status": "reachable",
+     "title": "Iframe Game Hosting",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/authentication/",
+     "status": "reachable",
+     "title": "Player & Authentication",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/backend-verification/",
+     "status": "reachable",
+     "title": "Verifying Players",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/cloud-storage/",
+     "status": "reachable",
+     "title": "Cloud Storage",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/best-practices/",
+     "status": "reachable",
+     "title": "Best Practices",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/local-development/",
+     "status": "reachable",
+     "title": "Local Development",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/leaderboards/",
+     "status": "reachable",
+     "title": "Leaderboards",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/achievements/",
+     "status": "reachable",
+     "title": "Achievements",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/images/",
+     "status": "reachable",
+     "title": "Images",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/localization/",
+     "status": "reachable",
+     "title": "Localization",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/protection/",
+     "status": "reachable",
+     "title": "Protection",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/analytics/",
+     "status": "reachable",
+     "title": "Analytics",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/player-profile/",
+     "status": "reachable",
+     "title": "Player Profile",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/studio/overview/",
+     "status": "reachable",
+     "title": "Y8 Developer Portal overview",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.y8.com/terms",
+     "status": "reachable",
+     "title": "Developer Portal Terms",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.y8.com/",
+     "status": "reachable",
+     "title": "Developer Portal (landing page and FAQ; www.y8.com/upload redirects here)",
+     "language": "en"
+    },
+    {
+     "url": "https://github.com/Y8Games/unity-sdk-lightweight",
+     "status": "reachable",
+     "title": "Y8Games/unity-sdk-lightweight README",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.y8.com/",
+     "status": "reachable",
+     "title": "Y8 SDK Documentation home",
+     "language": "en"
+    },
+    {
+     "url": "https://github.com/Y8Games/y8-webgl-template",
+     "status": "reachable",
+     "title": "Y8Games/y8-webgl-template README",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "hard build size and load-time limits",
+    "in-app purchase support and terms",
+    "review timeline"
+   ],
+   "gated": [
+    "developer portal account pages"
+   ],
+   "notes": "The 2.0.3 source y8.com/upload redirects to the developer portal; docs.y8.com is the real documentation.",
+   "gaps": [
+    {
+     "url": "https://developer.y8.com/games?new=1",
+     "reason": "login-gated developer portal account pages (game creation, Builds, Media, SDK Initialization tabs); not accessed"
+    },
+    {
+     "url": "https://docs.y8.com/studio/game-requirements/",
+     "reason": "no public hard limit on build size, file count or load time"
+    },
+    {
+     "url": "https://docs.y8.com/sdk/intro/",
+     "reason": "no SDK purchase API; in-app purchases are mentioned only for iframe-hosted games (Xsolla via Y8)"
+    },
+    {
+     "url": "https://developer.y8.com/",
+     "reason": "no published review turnaround time; only resubmission cooldowns are stated"
+    }
+   ]
+  },
+  "lagged": {
+   "name": "Lagged",
+   "urls": [
+    {
+     "url": "https://lagged.dev/",
+     "status": "reachable",
+     "title": "Lagged Developer Dashboard",
+     "language": "en"
+    },
+    {
+     "url": "https://lagged.dev/sdk",
+     "status": "reachable",
+     "title": "Lagged SDK",
+     "language": "en"
+    },
+    {
+     "url": "https://lagged.dev/sdk/3",
+     "status": "reachable",
+     "title": "Lagged SDK for Unity",
+     "language": "en"
+    },
+    {
+     "url": "https://lagged.dev/support",
+     "status": "reachable",
+     "title": "Developer Home",
+     "language": "en"
+    },
+    {
+     "url": "https://lagged.dev/terms",
+     "status": "reachable",
+     "title": "Developer and Publisher Terms",
+     "language": "en"
+    },
+    {
+     "url": "https://lagged.dev/login",
+     "status": "login-gated",
+     "title": "Developer Login",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "build limits",
+    "in-app purchases",
+    "save rules",
+    "store asset specifications",
+    "review process",
+    "payout schedule"
+   ],
+   "gated": [
+    "upload dashboard and game IDs need an account; an invite code may be required"
+   ],
+   "gaps": [
+    {
+     "url": "https://lagged.dev/login",
+     "reason": "login-gated; the developer dashboard (game upload, award and board IDs, game settings) needs an account and invite code"
+    },
+    {
+     "url": "https://lagged.dev/upload",
+     "reason": "redirects to the public home page without a session; upload rules and store asset specs not public"
+    },
+    {
+     "url": "https://lagged.dev/sdk/4",
+     "reason": "GameMaker tab says documentation coming soon; not relevant to Unity"
+    },
+    {
+     "url": "https://lagged.dev/",
+     "reason": "no public page states build size limits, in-app purchases, save rules, store asset specs, review process or payout schedule"
+    }
+   ]
+  },
+  "wg-playground": {
+   "name": "WG Playground",
+   "urls": [
+    {
+     "url": "https://www.wgplayground.com/developers",
+     "status": "reachable",
+     "title": "Developers",
+     "language": "en"
+    },
+    {
+     "url": "https://www.wgplayground.com/content-guidelines",
+     "status": "reachable",
+     "title": "Content Guidelines",
+     "language": "en"
+    },
+    {
+     "url": "https://www.wgplayground.com/terms-and-conditions",
+     "status": "reachable",
+     "title": "Terms and Conditions",
+     "language": "en"
+    },
+    {
+     "url": "https://dash.wgplayground.com/dashboard/auth/register",
+     "status": "login-gated",
+     "title": "WG Network Authentication",
+     "language": "en"
+    },
+    {
+     "url": "https://wgplayer.com/sdk/",
+     "status": "blocked",
+     "title": "SDK page, HTTP 403 to automated fetch",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "build limits",
+    "save rules",
+    "thumbnail specifications",
+    "full SDK integration guides"
+   ],
+   "gated": [
+    "developer dashboard; the SDK page may only block automated fetches"
+   ],
+   "notes": "Revenue share differs between pages: the developers page says up to 80%, the terms say 50% of net revenue.",
+   "gaps": [
+    {
+     "url": "https://dash.wgplayground.com/dashboard/sdk#/sdk",
+     "reason": "All eight 'API Documentation' links in the dashboard point to '#'; no API reference exists behind them."
+    },
+    {
+     "url": "https://wgplayer.com/sdk/WgUnitySDK.V3.1.zip",
+     "reason": "Unity package not downloaded (downloads need user permission); in-package docs and MyGame.cs not read."
+    },
+    {
+     "url": "https://dash.wgplayground.com/dashboard/auth/register",
+     "reason": "login-gated registration page; not opened."
+    },
+    {
+     "url": "https://www.wgplayground.com/llms.txt",
+     "reason": "HTTP 404; no sitemap.xml either (HTTP 404)."
+    }
+   ]
+  },
+  "gamemonetize": {
+   "name": "GameMonetize",
+   "urls": [
+    {
+     "url": "https://gamemonetize.com/sdk",
+     "status": "reachable",
+     "title": "SDK Documentation for Online Games",
+     "language": "en"
+    },
+    {
+     "url": "https://gamemonetize.com/developers",
+     "status": "reachable",
+     "title": "Game distribution for developers",
+     "language": "en"
+    },
+    {
+     "url": "https://gamemonetize.com/faq",
+     "status": "reachable",
+     "title": "FAQ",
+     "language": "en"
+    },
+    {
+     "url": "https://github.com/MonetizeGame/GameMonetize.com-SDK-Unity3D",
+     "status": "reachable",
+     "title": "GameMonetize.com SDK for Unity3D",
+     "language": "en"
+    },
+    {
+     "url": "https://github.com/MonetizeGame/GameMonetize.com-SDK",
+     "status": "reachable",
+     "title": "GameMonetize.com HTML5 SDK",
+     "language": "en"
+    },
+    {
+     "url": "https://gamemonetize.com/terms",
+     "status": "not-found",
+     "title": "",
+     "language": ""
+    },
+    {
+     "url": "https://gamemonetize.com/account",
+     "status": "login-gated",
+     "title": "Login to GameMonetize.com",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "build size and load-time limits",
+    "in-game purchases",
+    "save rules",
+    "content policy",
+    "store asset sizes",
+    "developer terms"
+   ],
+   "gated": [
+    "developer dashboard, including the game ID"
+   ],
+   "gaps": [
+    {
+     "url": "https://gamemonetize.com/terms",
+     "reason": "HTTP 404; the Terms of service are at https://gamemonetize.com/termofuse (S6), linked from the sign-up page."
+    },
+    {
+     "url": "https://gamemonetize.com/account",
+     "reason": "Login-gated; read through the signed-in tab: account FAQ, Add Game and My Games pages (S19-S21). Dashboard, reports and payment pages were not opened by rule."
+    },
+    {
+     "url": "https://gamemonetize.com/account/games.php",
+     "reason": "The per-game page with the ZIP upload, image, category, tags, description, instructions, device and orientation fields exists only after a game entry is created; the account has no game and none was created, so its field labels, file size and format limits are unread."
+    },
+    {
+     "url": "https://gamemonetize.com/joinus",
+     "reason": "Returns no text (0 characters); likely a JavaScript or redirect page."
+    },
+    {
+     "url": "https://drive.google.com/file/d/1bUobjZohH6CusVFwnHmNbYeZJiIjLMai/",
+     "reason": "Unity SDK package on Google Drive; a download, not read. Its API beyond the README is undocumented."
+    },
+    {
+     "url": "https://gamemonetize.com/sdk",
+     "reason": "No official page states build size, file count, load time, purchase, cloud save, localization, or content-category rules."
+    }
+   ]
+  },
+  "kongregate": {
+   "name": "Kongregate",
+   "urls": [
+    {
+     "url": "https://docs.kongregate.com/docs/submission-checklist-1",
+     "status": "reachable",
+     "title": "Submission Checklist",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.kongregate.com/docs/integration-overview",
+     "status": "reachable",
+     "title": "Integration Overview",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.kongregate.com/docs/unity-api",
+     "status": "reachable",
+     "title": "Unity API",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.kongregate.com/docs/concepts-virtual-goods",
+     "status": "reachable",
+     "title": "Kreds and Virtual Goods",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.kongregate.com/docs/concepts-authentication",
+     "status": "reachable",
+     "title": "Authentication",
+     "language": "en"
+    },
+    {
+     "url": "https://www.kongregate.com/en/pages/submission-checklist",
+     "status": "reachable",
+     "title": "Submission Checklist",
+     "language": "en"
+    },
+    {
+     "url": "https://kongregatedevelopers.zendesk.com/hc/en-us",
+     "status": "blocked",
+     "title": "Developer help center, bot challenge (HTTP 403) to automated fetch",
+     "language": "en"
+    },
+    {
+     "url": "https://kongregatedevelopers.zendesk.com/hc/en-us/articles/44205164389005",
+     "status": "blocked",
+     "title": "How do I submit a game to Kongregate",
+     "language": "en"
+    },
+    {
+     "url": "https://blog.kongregate.com/unity-webgl",
+     "status": "not-found",
+     "title": "",
+     "language": ""
+    }
+   ],
+   "missingPublicly": [
+    "load-time limits",
+    "a save or storage API"
+   ],
+   "gated": [
+    "Developer Portal, shown only to approved developer accounts"
+   ],
+   "notes": "Help center articles are public but sit behind a bot challenge; read them in the built-in browser, where the user passes any challenge. The probe reports that new HTML5 and WebGL submissions are accepted through the Developer Portal.",
+   "gaps": [
+    {
+     "url": "https://www.kongregate.com/games/YourName/YourGame/edit",
+     "reason": "login-gated: Developer Portal pages show only on approved developer accounts; the Revenue Share Program list and terms published there were not read"
+    },
+    {
+     "url": "https://blog.kongregate.com/unity-webgl",
+     "reason": "not found per seed probe; not re-checked"
+    },
+    {
+     "url": "https://docs.kongregate.com/docs/unity-api",
+     "reason": "Kongregate WebGL Template download not examined; no public page states load-time limits or a save/cloud-save API (the Platform API Revenue Share Program mentions cloud saves without documentation)"
+    }
+   ]
+  },
+  "portal-games": {
+   "name": "Portal Games",
+   "urls": [
+    {
+     "url": "https://docs.portalapp.games/introduction/",
+     "status": "reachable",
+     "title": "Introduction",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.portalapp.games/introduction/requirments/",
+     "status": "reachable",
+     "title": "Requirements",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.portalapp.games/setup/unity/",
+     "status": "reachable",
+     "title": "Unity Engine",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.portalapp.games/integration/ad/",
+     "status": "reachable",
+     "title": "Advertisement setup",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.portalapp.games/integration/iap/",
+     "status": "reachable",
+     "title": "In-game purchases",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.portalapp.games/integration/persistent-game-state/",
+     "status": "reachable",
+     "title": "Persistent Game State Management",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.portalapp.games/upload-game/0-upload-game/",
+     "status": "reachable",
+     "title": "Upload game",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.portalapp.games/upload-game/admin-panel/",
+     "status": "reachable",
+     "title": "Admin Console",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.portalapp.games/sitemap.xml",
+     "status": "reachable",
+     "title": "Sitemap with 22 pages",
+     "language": "en"
+    },
+    {
+     "url": "https://github.com/orbit-software",
+     "status": "reachable",
+     "title": "Orbit Software on GitHub",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [
+    "content rules",
+    "review criteria",
+    "store asset sizes",
+    "revenue share percentages and payout terms"
+   ],
+   "gated": [
+    "Admin Console through the Telegram bot, by request",
+    "per-game GitHub upload repository, by request"
+   ],
+   "notes": "The Unity setup page names 2022.3 LTS while the requirements page recommends Unity 6 or newer.",
+   "gaps": [
+    {
+     "url": "https://t.me/orbit_portal_bot",
+     "reason": "Admin Console is login-gated (link issued by the /admin bot command on request); not opened. Only the documentation screenshots were read."
+    },
+    {
+     "url": "https://github.com/orbit-software",
+     "reason": "Per-game GitHub upload repositories are private and granted on request; not opened."
+    },
+    {
+     "url": "https://docs.portalapp.games/",
+     "reason": "No public page on content rules, review criteria, store asset dimensions, revenue share or payout terms was found in the 22-page sitemap."
+    }
+   ]
+  },
+  "common": {
+   "name": "Common engineering sources",
+   "urls": [
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/building-distribution/deploying",
+     "status": "reachable",
+     "title": "Deploy a Web application - Build and distribute a Web application - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/develop/class-player-settings-web-gl",
+     "status": "reachable",
+     "title": "Web Player settings - Web development - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/develop/input",
+     "status": "reachable",
+     "title": "Input in Web - Web development - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/develop/audio",
+     "status": "reachable",
+     "title": "Audio in Web - Web development - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/develop/memory",
+     "status": "reachable",
+     "title": "Memory in Unity Web - Web development - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/intro/browsercompatibility",
+     "status": "reachable",
+     "title": "Web browser compatibility - Web introduction - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/develop/caching",
+     "status": "reachable",
+     "title": "Cache behavior in Web - Web development - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/develop/performance",
+     "status": "reachable",
+     "title": "Web performance considerations - Web development - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/intro/technical-overview",
+     "status": "reachable",
+     "title": "Technical limitations - Web introduction - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/building-distribution/web-optimization-mobile",
+     "status": "reachable",
+     "title": "Optimize Web platform for mobile - Build and distribute a Web application - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/develop/canvas-size",
+     "status": "reachable",
+     "title": "Configure a Web Canvas size - Web development - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/building-distribution/templates/web-templates-intro",
+     "status": "reachable",
+     "title": "Using Web templates - Web templates - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/building-distribution/templates/web-templates-structure",
+     "status": "reachable",
+     "title": "Web template structure and instantiation - Web templates - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/building-distribution/templates/web-templates-build-configuration",
+     "status": "reachable",
+     "title": "Web template build configuration and interaction - Web templates - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/building-distribution/building",
+     "status": "reachable",
+     "title": "Web Build folder - Build and distribute a Web application - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/intro/gettingstarted",
+     "status": "reachable",
+     "title": "Web development and publishing process - Web introduction - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/develop/networking",
+     "status": "reachable",
+     "title": "Web networking - Web development - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/platform-specific/webgl/develop/debugging/web-debugging-troubleshooting",
+     "status": "reachable",
+     "title": "Troubleshoot common Web build errors - Debug and troubleshoot Web builds - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/manual/scripting/managing-time-and-frame-rate/time-per-frame-updates",
+     "status": "reachable",
+     "title": "Per-frame updates - Manage time and frame rate - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/application/systemlanguage",
+     "status": "reachable",
+     "title": "systemLanguage - Application - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/playerprefs",
+     "status": "reachable",
+     "title": "PlayerPrefs - UnityEngine - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/webglinput/captureallkeyboardinput",
+     "status": "reachable",
+     "title": "captureAllKeyboardInput - WebGLInput - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/cursor/lockstate",
+     "status": "reachable",
+     "title": "lockState - Cursor - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/application/runinbackground",
+     "status": "reachable",
+     "title": "runInBackground - Application - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/webglinput/mobilekeyboardsupport",
+     "status": "reachable",
+     "title": "mobileKeyboardSupport - WebGLInput - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/application/ismobileplatform",
+     "status": "reachable",
+     "title": "isMobilePlatform - Application - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/audiolistener/pause",
+     "status": "reachable",
+     "title": "pause - AudioListener - 6000.0 - Unity Editor",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/webgl-browsercompatibility.html",
+     "status": "reachable",
+     "title": "Unity - Manual: WebGL browser compatibility",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/webgl-memory.html",
+     "status": "reachable",
+     "title": "Unity - Manual: Memory in Unity WebGL",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/class-PlayerSettingsSplashScreen.html",
+     "status": "reachable",
+     "title": "Unity - Manual: Splash Image Player settings",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_Lock_API",
+     "status": "reachable",
+     "title": "Pointer Lock API - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Element/requestPointerLock",
+     "status": "reachable",
+     "title": "Element: requestPointerLock() method - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://w3c.github.io/pointerlock/",
+     "status": "reachable",
+     "title": "Pointer Lock 2.0",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API",
+     "status": "reachable",
+     "title": "Page Visibility API - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document/visibilitychange_event",
+     "status": "reachable",
+     "title": "Document: visibilitychange event - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay",
+     "status": "reachable",
+     "title": "Autoplay guide for media and Web Audio APIs - Media | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Best_practices",
+     "status": "reachable",
+     "title": "Web Audio API best practices - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria",
+     "status": "reachable",
+     "title": "Storage quotas and eviction criteria - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+     "status": "reachable",
+     "title": "Window: localStorage property - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API",
+     "status": "reachable",
+     "title": "Fullscreen API - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/touch-action",
+     "status": "reachable",
+     "title": "touch-action CSS property - CSS | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/user-select",
+     "status": "reachable",
+     "title": "user-select CSS property - CSS | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Element/contextmenu_event",
+     "status": "reachable",
+     "title": "Element: contextmenu event - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code",
+     "status": "reachable",
+     "title": "KeyboardEvent: code property - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API",
+     "status": "reachable",
+     "title": "Vibration API - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe",
+     "status": "reachable",
+     "title": "<iframe> HTML inline frame element - HTML | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault",
+     "status": "reachable",
+     "title": "Event: preventDefault() method - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overscroll-behavior",
+     "status": "reachable",
+     "title": "overscroll-behavior CSS property - CSS | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame",
+     "status": "reachable",
+     "title": "Window: requestAnimationFrame() method - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/setTimeout",
+     "status": "reachable",
+     "title": "Window: setTimeout() method - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio",
+     "status": "reachable",
+     "title": "Window: devicePixelRatio property - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/env",
+     "status": "reachable",
+     "title": "env() CSS function - CSS | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/ScreenOrientation/lock",
+     "status": "reachable",
+     "title": "ScreenOrientation: lock() method - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Media_Session_API",
+     "status": "reachable",
+     "title": "Media Session API - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Navigator/language",
+     "status": "reachable",
+     "title": "Navigator: language property - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.chrome.com/blog/autoplay",
+     "status": "reachable",
+     "title": "Autoplay policy in Chrome | Blog | Chrome for DevelopersGitHub",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.chrome.com/blog/timer-throttling-in-chrome-88",
+     "status": "reachable",
+     "title": "Heavy throttling of chained JS timers beginning in Chrome 88 | Blog | Chrome for DevelopersXHomepage",
+     "language": "en"
+    },
+    {
+     "url": "https://webkit.org/blog/14403/updates-to-storage-policy/",
+     "status": "reachable",
+     "title": "Updates to Storage Policy | WebKit",
+     "language": "en"
+    },
+    {
+     "url": "https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/",
+     "status": "reachable",
+     "title": "Full Third-Party Cookie Blocking and More | WebKit",
+     "language": "en"
+    },
+    {
+     "url": "https://webkit.org/blog/6784/new-video-policies-for-ios/",
+     "status": "reachable",
+     "title": "New <video> Policies for iOS | WebKit",
+     "language": "en"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/API/Element/requestFullscreen",
+     "status": "reachable",
+     "title": "Element: requestFullscreen() method - Web APIs | MDNMDNMDNMozilla",
+     "language": "en"
+    },
+    {
+     "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/webgl-input.html",
+     "status": "reachable",
+     "title": "Unity - Manual: Input in WebGL",
+     "language": "en"
+    }
+   ],
+   "missingPublicly": [],
+   "gated": [],
+   "gaps": [
+    {
+     "url": "https://www.w3.org/TR/pointerlock-2/",
+     "reason": "HTTP 403 to fetch_page; the w3c.github.io editor's draft source was used instead."
+    },
+    {
+     "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-PlayerSettingsSplashImage.html",
+     "reason": "HTTP 404; the Unity 6000.0 splash plan restrictions page was not found, only the Web Player settings splash rows."
+    }
+   ]
+  }
+ },
+ "updatedFromLedgersOn": "2026-12-19"
+}
