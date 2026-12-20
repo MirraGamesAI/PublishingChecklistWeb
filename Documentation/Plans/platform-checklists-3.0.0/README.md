@@ -1,7 +1,7 @@
 ### Platform Checklists 3.0.0 Plan
 
-- Status: In Progress (15/31 tasks complete | Next: C6)
-- Total Estimate: 14h 10m (Remaining: 6h 50m)
+- Status: Complete (31/31 tasks complete)
+- Total Estimate: 14h 10m (Remaining: 0m)
 - Execution Mode: Parallel waves via Coordinator (`A1`, `A2`, `A4` start together; `B1`-`B5` and `F1` run in parallel after `A`; `C1`-`C5` in parallel; user review at `C6`; `D1`-`D5` in parallel, then `E1`-`E5` in parallel)
 - Delivery: 1 PR (`refactor: platform lists` -> `A, B, C, D, E, F, G`)
 - Goal: Replace the unified Unity WebGL publishing checklist with one common checklist plus 17 independent platform checklists in English and Russian, where every sourced item carries a reference to an official page proven in a per-platform fact-check report, and unsourced experience rules are tagged `Practice`.
@@ -29,7 +29,7 @@
 12. Review stop (`Question 7`): one user checkpoint at `C6`; `0` files exist under `Checklists/` before it.
 13. Wording: brief points of `<= 220` characters; comments only in `Note:` or `Unity:` lines; item IDs are permanent from `3.0.0`; checklist files follow `clean-markdown` (`###` headings, `0` bold, `0` blockquotes).
 14. PDF (`Question 6`): one PDF per checklist file per language (36) under `Tools/PrintPDF/Output/<Language>/`.
-15. License (`Question 8`): `LICENSE.md` from the private template, all rights reserved, owner `MirraGames`.
+15. License (`Question 8`): `LICENSE.md` from the private template, all rights reserved, owner `MirraGames`; the wording is adapted for a public repository (Note 19).
 16. Line endings: `G1` adds the LF eol rule through `line_endings.py init`; no other repository hardening is included.
 17. Out of Scope: the company knowledge-base pages, GitHub Actions CI, compiler or lint hardening, social preview and README hero image, engines other than Unity, and platforms beyond the 17.
 
@@ -40,9 +40,9 @@
 
 ### Automation Tools
 
-- Tools Used: `solve_together.py`, `fact_check.py`, `clean_markdown.py`, `clean_text.py`, `repository_workflow.py`, `Tools/ValidateChecklists/validate.mjs`, Opus subagents through the agent tool, the built-in browser for JavaScript-rendered documentation, and scratch helpers `fetch_page.py`, `check_ledger.py`, `verify_prepare.py`, `make_parts.py`, `check_verdicts.py`, `merge_verdicts.py`, `render_report.py`
-- Promotion Candidates: `Tools/ValidateChecklists/validate.mjs` ships as a permanent repository tool; the scratch pair `fetch_page.py` plus `verify_prepare.py` (re-fetch every cited page and test every quote verbatim) is a candidate for the `fact-check` skill scripts
-- Bottlenecks and Permission Gaps: `check-permissions --profile delivery` reported `READY` on 2026-12-19; pages rendered by JavaScript, PDF files, and page images cannot be fetched by script and cost one browser pass per agent (VK, Kongregate help center, OK rules, GameDistribution guidelines)
+- Tools Used: `solve_together.py`, `fact_check.py`, `clean_markdown.py`, `clean_text.py`, `repository_workflow.py`, `Tools/ValidateChecklists/validate.mjs`, Opus subagents through the agent tool, the built-in browser for JavaScript-rendered documentation, and scratch helpers `fetch_page.py`, `check_ledger.py`, `verify_prepare.py`, `make_parts.py`, `check_verdicts.py`, `merge_verdicts.py`, `render_report.py`, `check_authoring.mjs`, `check_translation.mjs`, `spot_check.py`, `spot_claims.py`, `render_final.py`, `add_cross_claim.py`, `apply_common_verify.py`
+- Promotion Candidates: `Tools/ValidateChecklists/validate.mjs` ships as a permanent repository tool; the scratch pair `fetch_page.py` plus `verify_prepare.py` (re-fetch every cited page and test every quote verbatim) is a candidate for the `fact-check` skill scripts; `check_authoring.mjs` (every sourced line maps to accepted claims, tag against obligation, platform counts of cross-platform lines) and `check_translation.mjs` (mirror terms, tags, fixed phrases) are candidates for `Tools/ValidateChecklists/` once the claim mapping is kept in the repository
+- Bottlenecks and Permission Gaps: `check-permissions --profile delivery` reported `READY` on 2026-12-19; pages rendered by JavaScript, PDF files, and page images cannot be fetched by script and cost one browser pass per agent (VK, Kongregate help center, OK rules, GameDistribution guidelines); PDF pages cannot be rasterized on this machine (`pdftoppm` and `PIL` are absent), so the visual gate uses headless Chrome screenshots of the generated HTML
 
 ### Priority Scopes
 
@@ -50,11 +50,11 @@
 | --- | --- | --- | --- | --- | --- |
 | `A` | [a-foundation-and-format.md](a-foundation-and-format.md) | `Independent` | `Complete (4/4)` | `1h 45m` | Source probe, format specification, shared parser and validator, `2.0.3` items re-keyed as claims. |
 | `B` | [b-source-research.md](b-source-research.md) | `Depends on: A1, A4` | `Complete (5/5)` | `2h 05m` | 18 research ledgers by Opus subagents in 5 batches. |
-| `C` | [c-fact-check-and-review.md](c-fact-check-and-review.md) | `Depends on: B1, B2, B3, B4, B5` | `In Progress (5/6)` | `2h 45m` | 18 fact-check reports by independent Opus subagents, then the user review stop at `C6`. |
-| `D` | [d-english-checklists.md](d-english-checklists.md) | `Depends on: A3, C6` | `Pending (0/6)` | `3h 25m` | 18 English checklists from approved rows, then a consistency pass. |
-| `E` | [e-russian-checklists.md](e-russian-checklists.md) | `Depends on: D6` | `Pending (0/5)` | `1h 40m` | 18 Russian mirrors with parity checks. |
-| `F` | [f-pdf-builder.md](f-pdf-builder.md) | `Depends on: A3` | `In Progress (1/2)` | `1h 25m` | Builder rewrite on the shared parser, then 36 PDFs and visual inspection. |
-| `G` | [g-release-documentation.md](g-release-documentation.md) | `Depends on: D6` | `Pending (0/3)` | `1h 05m` | README hub, license, `3.0.0` changelog, final gates. |
+| `C` | [c-fact-check-and-review.md](c-fact-check-and-review.md) | `Depends on: B1, B2, B3, B4, B5` | `Complete (6/6)` | `2h 45m` | 18 fact-check reports by independent Opus subagents, then the user review stop at `C6`. |
+| `D` | [d-english-checklists.md](d-english-checklists.md) | `Depends on: A3, C6` | `Complete (6/6)` | `3h 25m` | 18 English checklists from approved rows, then a consistency pass. |
+| `E` | [e-russian-checklists.md](e-russian-checklists.md) | `Depends on: D6` | `Complete (5/5)` | `1h 40m` | 18 Russian mirrors with parity checks. |
+| `F` | [f-pdf-builder.md](f-pdf-builder.md) | `Depends on: A3` | `Complete (2/2)` | `1h 25m` | Builder rewrite on the shared parser, then 36 PDFs and visual inspection. |
+| `G` | [g-release-documentation.md](g-release-documentation.md) | `Depends on: D6` | `Complete (3/3)` | `1h 05m` | README hub, license, `3.0.0` changelog, final gates. |
 
 ### Notes
 
@@ -68,3 +68,13 @@
 8. Findings that change premises: GamePix publishes its guidelines and SDK guides at `partners.gamepix.com` without a login; Pikabu Games has its own SDK, Studio, and public offer at `games.pikabu.ru` beside the GamePush route; OK states that new games are created through VK Mini Apps, so `apiok.ru` governs published games.
 9. Fact-check wave: the Coordinator re-fetches every public source and tests every quote by script before 34 independent Opus verifiers judge the claims in parts of at most 134 claims; verdict files stay in `Assets/Private/Verify/`.
 10. Fact-check wave result on 2026-12-19: 3251 claims judged as 3034 `Verified`, 211 `Needs Qualification`, 6 `Contradicted`, 0 `Unverified`; 3206 public quotes found verbatim on re-fetched pages and 45 private-source claims checked against signed-in pages; verifiers added 335 rules the research missed, which are rechecked in `D6` before they ship. 18 reports pass `fact_check.py check --strict`.
+11. Second and third check on 2026-12-19 and 2026-12-20: the 546 statements written by verifiers (211 corrected claims, 335 added rules) were judged by other verifiers as 481 `Verified`, 62 `Needs Qualification`, 3 `Contradicted`; the 62 narrowed statements were judged once more as 55 `Verified`, 7 `Needs Qualification`. Accepted set for authoring: 3570 claims (3034 original, 208 corrected, 328 added); 16 dropped.
+12. Review stop `C6` on 2026-12-20, answers to `Question 10`, `Question 11`, and `Question 12`: the fact-check results are approved; `common.md` holds engine and browser rules, rules stated by at least 9 of 17 platforms and contradicted by none (each line gives the count and cites every platform page), and unsourced engineering rules tagged `Practice`; the Pikabu Games file covers both routes, GamePush and the direct Pikabu SDK, with every item naming its route.
+13. Authoring contract: `Assets/Research/author-brief.md`. One Opus agent per file writes the checklist and a mapping of every sourced line to accepted claim IDs; a scratch check tool enforces the mapping, the tag against the claim obligation, and coverage of every `required` claim. A second independent agent then compares every line with its mapped claims before the report is rendered at `Remediation Applied`.
+14. Authoring result on 2026-12-20: 18 English files with 2024 items (1935 in 17 platform files, 89 in `common.md`). Every sourced line maps to accepted claims, the scratch check tool reports `0` violations on all 18 files, and a second independent Opus agent compared every line of every file with its mapped claims. About 25 lines were then reworded for clarity from reviewer remarks, each against its stored claim and passage. 18 reports are rendered at `Remediation Applied` with scores from 89 to 100.
+15. Common checklist counts on 2026-12-20: a sweep searched the full claim set of every platform for 22 candidate rules; 2 independent Opus checkers then judged every counted pair (136 pairs, then 60 pairs of 5 reworded items) as stated, entailed, narrower, different, implied, or platform fact, and only stated and entailed pairs count. 6 cross-platform rules remain (`B1`, `C8`, `E1`, `E2`, `E3`, `L1`). 7 candidate rules stated by 5 to 8 platforms left `common.md` and stay in the platform files: SDK loaded at startup (5), interface adapts to the screen size (6), reward only after a completed ad (7), title without unlicensed trademarks (7), play continues without a rewarded ad (8), how-to-play instructions (8), no forced login (8). `common.md` holds 89 items: 24 `Required`, 34 `Recommended`, 31 `Practice`, plus 13 facts and 91 sources. The counting rule is recorded in `Documentation/FORMAT.md`.
+16. Spot check against live pages on 2026-12-20: 51 of 51 drawn platform items (3 per file) and 52 of 52 script-readable sourced items of `common.md` match the stored passages. For the 6 cross-platform items, 49 of 64 platform claims were re-read live (48 by script, 1 in the browser); the other 15 sit on pages a script cannot read (Kongregate help center, VK, 2 PDF files, the WG Playground dashboard) and rest on the fact-check wave.
+17. Russian mirrors: 18 files translated by Sonnet agents under `Assets/Research/translate-brief.md`, then reviewed line by line by independent Opus agents under `Assets/Research/review-brief.md` (17 platform files: 3454 lines checked, 286 changed, of them 63 in meaning and 14 in negation; `common.md`: 269 lines checked, 37 changed, of them 4 in meaning and 2 in negation), then checked once more by other Opus agents for substantive errors only (4 fixes in 3 platform files, 0 in `common.md`). The parity validator reports `0` violations on 18 pairs.
+18. PDF gate on 2026-12-20: the default build writes 36 PDFs of 4 to 16 pages; 10 screenshots at `680 px` (4 covers and 6 inner pages across both languages, the longest and the shortest file, and the lines with up to 13 reference chips) show `0` clipped or overlapping text; all 36 covers read version `3.0.0`.
+19. `LICENSE.md` wording: the private template describes a private repository, so the committed text keeps its all-rights-reserved terms and states that the Materials are published for reading and reference only; the owner's confirmation of this wording is pending.
+20. Source conflicts kept visible in checklist notes and reported to the owner at wrap-up: GameDistribution agreement on in-game purchases; Kongregate browser list (Internet Explorer, Safari); GamePix token verification for Unity plugin builds; WG Playground age rating against its content rules; VK rule on closing and the currency conflict in `E3`; OK scope of `N2`; Y8 banners on Unity and the Game ID source; Portal Games Unity version; CrazyGames payout terms; YouTube Playables and WebAssembly; Playgama covers at submission.

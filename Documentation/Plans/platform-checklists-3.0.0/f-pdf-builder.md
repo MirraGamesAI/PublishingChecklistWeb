@@ -10,7 +10,7 @@
   - Action: Replace the built-in parser with the shared one; discover every `.md` file under `Checklists/<Language>/`; write `Tools/PrintPDF/Output/<Language>/<name>.html` and `.pdf`; render the cover (brand, title, version from `CHANGELOG.md`, `Checked on` date, counts per tag, legend, section contents), tags as chips, reference numbers as links into `Sources`, `Note:` and `Unity:` hints, `Good to know`, and `Sources` with printed URLs; remove automation markers and the platform tag table.
   - Verify: `node Tools/PrintPDF/build.mjs Tools/ValidateChecklists/Fixtures/valid-english.md --output <scratch>` exits `0`, writes 1 HTML and 1 PDF whose largest `/Count` is `>= 2`, and prints `0` warnings.
 
-- [ ] F2. Build and inspect all 36 PDFs (Depends on: F1, E1, E2, E3, E4, E5, G2 | Tier: Middle | Effort: Medium | Est: 25m)
+- [x] F2. Build and inspect all 36 PDFs (Depends on: F1, E1, E2, E3, E4, E5, G2 | Tier: Middle | Effort: Medium | Est: 25m)
   - Context: Output is ignored by git, so this task is the visual gate; PDF pages cannot be rasterized on this machine, so inspection uses the generated HTML at the 180 mm print width.
   - Scope & Entry: `Scope: Tools/PrintPDF/Output/`, `Entry: Tools/PrintPDF/Output/` (git-ignored build output)
   - Action: Run the default build; take headless Chrome screenshots at `680 px` width of 2 covers and 2 inner pages per language, covering the longest and the shortest checklist.

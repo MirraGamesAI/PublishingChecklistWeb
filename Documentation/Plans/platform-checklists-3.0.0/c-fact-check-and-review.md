@@ -41,7 +41,7 @@ Verdict mapping:
   - Action: Dispatch 2 verifier subagents under the `C1` contract.
   - Verify: `fact_check.py check --strict` exits `0` on the 2 reports, and `clean_markdown.py check` plus `clean_text.py check` exit `0` on them.
 
-- [ ] C6. Present review stop and record decisions (Depends on: C1, C2, C3, C4, C5 | Tier: Top | Effort: High | Est: 15m)
+- [x] C6. Present review stop and record decisions (Depends on: C1, C2, C3, C4, C5 | Tier: Top | Effort: High | Est: 15m)
   - Context: The single user checkpoint chosen in `Question 7`; it is the `fact-check` Step-1 review for all 18 reports at once.
   - Scope & Entry: `Scope: Documentation/Plans/platform-checklists-3.0.0/Assets/`, `Entry: Documentation/Plans/platform-checklists-3.0.0/Assets/review-summary.md` (new)
   - Action: Aggregate per platform the `Confidence Score`, verdict counts, contradicted `2.0.3` items, `Manual Download Queue` entries, unsourced `2.0.3` items proposed for the `Practice` tag, and candidate rules for `common.md` with the number of platforms stating each; ask the next `Question <N>` to approve, adjust, or supply gated documents.
