@@ -2,6 +2,8 @@
 
 Fact-checked publishing checklists for Unity WebGL games on 17 web game platforms, plus one common checklist. Every requirement cites the official page it comes from, in English and Russian.
 
+![Logos of the 17 web game platforms around the MirraGames logo](Documentation/Assets/publishing-checklist-web-cover.png)
+
 Each platform file holds what that platform requires, what it recommends, and what is good to know before submission. The common checklist holds the engine and browser rules, the rules that at least 9 of the 17 platforms state, and the team's own practice. Start with the common checklist, then open the file of every platform the game ships to.
 
 ### Features
